@@ -1,11 +1,11 @@
-# Reporte semanal de vulnerabilidades — 2026-11-22 a 2026-11-28
+# Reporte semanal de vulnerabilidades — 2026-11-23 a 2026-11-29
 
 ## Resumen
 
 - KEV agregadas: **18** (catálogo total: 1808; ransomware conocido: 0)
-- CVE nuevos publicados: **2938** (rechazados: 29; registros actualizados: 6679)
-- Por severidad CVSS: {'MEDIUM': 1405, 'HIGH': 992, 'CRITICAL': 239, 'SIN_CVSS': 176, 'LOW': 126}  — con CVSS: 94.0%
-- SSVC (CISA ADP) explotación PoC/activa: 202; automatizable + impacto total: 61
+- CVE nuevos publicados: **2909** (rechazados: 30; registros actualizados: 6753)
+- Por severidad CVSS: {'MEDIUM': 1421, 'HIGH': 946, 'CRITICAL': 255, 'LOW': 121, 'SIN_CVSS': 166}  — con CVSS: 94.3%
+- SSVC (CISA ADP) explotación PoC/activa: 176; automatizable + impacto total: 59
 - EPSS ≥ 10%: 2
 
 ## KEV agregadas en la semana
@@ -56,25 +56,25 @@
 | CVE-2026-137724 | 10 | Mitel | OpenScape 4000 | CWE-306 |  |
 | CVE-2026-138004 | 10 | TRENDnet | TEW-751DR | CWE-77,CWE-78 |  |
 | CVE-2026-138005 | 10 | TRENDnet | TEW-751DR | CWE-77,CWE-78 |  |
+| CVE-2026-138082 | 10 | Tenda | AC10U | CWE-77,CWE-78 |  |
+| CVE-2026-138090 | 10 | Tenda | AC10U | CWE-77,CWE-78 |  |
+| CVE-2026-138091 | 10 | Tenda | AC10U | CWE-287,CWE-306 |  |
+| CVE-2026-138165 | 10 | D-Link | R15 | CWE-77,CWE-78 |  |
+| CVE-2026-138223 | 10 | David-Crty | Databasement | CWE-1336,CWE-791 |  |
+| CVE-2026-138225 | 10 | D-Link | R95 | CWE-77,CWE-78 |  |
+| CVE-2026-138226 | 10 | D-Link | R95 | CWE-77,CWE-78 |  |
+| CVE-2026-138227 | 10 | D-Link | R95 | CWE-77,CWE-78 |  |
+| CVE-2026-138274 | 10 | Tenda | W12 | CWE-287 |  |
+| CVE-2026-138278 | 10 | D-Link | DIR-X1860Z | CWE-119,CWE-121 |  |
+| CVE-2026-138279 | 10 | D-Link | DIR-X1860Z | CWE-77,CWE-78 |  |
+| CVE-2026-138280 | 10 | Tenda | FH1201 | CWE-287 |  |
+| CVE-2026-138286 | 10 | ComputerUseAgent | AutoCua | CWE-287 |  |
+| CVE-2026-138287 | 10 | D-Link | DSL-2640B | CWE-77,CWE-78 |  |
+| CVE-2026-138288 | 10 | D-Link | DSL-2640B | CWE-77,CWE-78 |  |
+| CVE-2026-138290 | 10 | D-Link | DSL-2640B | CWE-77,CWE-78 |  |
 | CVE-2026-59415 | 10 | Spring | Spring AI | CWE-74 | none |
 | CVE-2026-62841 | 10 | Microsoft | Azure Event Grid System | CWE-287 | none |
 | CVE-2026-78114 | 10 | Apache Software Foundation | Apache JSPWiki | CWE-384 |  |
-| CVE-2026-86155 | 10 | Apache Software Foundation | Apache Jena Fuseki | CWE-918 |  |
-| CVE-2026-9790 | 10 | Acer | Connect M6E 5G Portable WiFi Router | CWE-306 | none |
-| CVE-2026-103782 | 9.9 | Dell | Enterprise Sonic Distributio | CWE-88 | none |
-| CVE-2026-123266 | 9.9 | Adobe | Adobe Experience Manager as a Cloud Serv | CWE-94 | none |
-| CVE-2026-123342 | 9.9 | Adobe | Adobe Campaign Classic | CWE-94 | none |
-| CVE-2026-123722 | 9.9 | Adobe | Adobe Campaign Classic | CWE-94 | none |
-| CVE-2026-123723 | 9.9 | Adobe | Adobe Campaign Classic | CWE-94 | none |
-| CVE-2026-123986 | 9.9 | Adobe | Adobe Campaign Classic | CWE-94 |  |
-| CVE-2026-123987 | 9.9 | Adobe | Adobe Campaign Classic | CWE-94 |  |
-| CVE-2026-125675 | 9.9 | Adobe | Adobe Campaign Classic | CWE-94 | none |
-| CVE-2026-125676 | 9.9 | Adobe | Adobe Campaign Classic | CWE-94 | none |
-| CVE-2026-132877 | 9.9 | Adobe | Adobe Experience Manager as a Cloud Serv | CWE-94 | none |
-| CVE-2026-134963 | 9.9 | Webdeclic | WPMasterToolKit | CWE-94 | none |
-| CVE-2026-136835 | 9.9 | Jenkins Project | Jenkins Script Security Plugin | CWE-94 | none |
-| CVE-2026-137498 | 9.9 | budibase | server | CWE-943 |  |
-| CVE-2026-18530 | 9.9 | Lantronix | S2220 Series 2 | CWE-78 | none |
 
 ## Top proveedores (CVE nuevos)
 
@@ -85,22 +85,22 @@
 - Apache Software Foundation: 66
 - Joomla! Project: 58
 - Google: 54
-- FFmpeg: 51
+- FFmpeg: 53
 - Drupal: 50
 - webmin: 47
 
 ## Top CWE
 
-- CWE-79: 516
-- CWE-862: 198
-- CWE-863: 125
-- CWE-22: 91
-- CWE-89: 89
-- CWE-639: 80
-- CWE-416: 77
-- CWE-918: 75
-- CWE-78: 73
-- CWE-74: 61
+- CWE-79: 488
+- CWE-862: 193
+- CWE-863: 124
+- CWE-89: 96
+- CWE-78: 86
+- CWE-22: 84
+- CWE-639: 81
+- CWE-416: 78
+- CWE-74: 75
+- CWE-918: 70
 
 ## Estado de fuentes
 
@@ -114,12 +114,12 @@
   "cvelist": {
     "ok": true,
     "source": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/deltaLog.json",
-    "fetched": 2967,
+    "fetched": 2939,
     "errors": 0
   },
   "epss": {
     "ok": true,
-    "scored": 2923
+    "scored": 2860
   }
 }
 ```
