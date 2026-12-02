@@ -1,53 +1,30 @@
-# Reporte semanal de vulnerabilidades — 2026-11-24 a 2026-11-30
+# Reporte semanal de vulnerabilidades — 2026-11-26 a 2026-12-02
 
 ## Resumen
 
-- KEV agregadas: **16** (catálogo total: 1808; ransomware conocido: 0)
-- CVE nuevos publicados: **4160** (rechazados: 191; registros actualizados: 3686)
-- Por severidad CVSS: {'MEDIUM': 1405, 'CRITICAL': 256, 'HIGH': 917, 'LOW': 139, 'SIN_CVSS': 1443}  — con CVSS: 65.3%
-- SSVC (CISA ADP) explotación PoC/activa: 331; automatizable + impacto total: 67
-- EPSS ≥ 10%: 1
+- KEV agregadas: **5** (catálogo total: 1810; ransomware conocido: 0)
+- CVE nuevos publicados: **3417** (rechazados: 185; registros actualizados: 3280)
+- Por severidad CVSS: {'HIGH': 909, 'MEDIUM': 1041, 'LOW': 138, 'CRITICAL': 195, 'SIN_CVSS': 1134}  — con CVSS: 66.8%
+- SSVC (CISA ADP) explotación PoC/activa: 378; automatizable + impacto total: 68
+- EPSS ≥ 10%: 3
 
 ## KEV agregadas en la semana
 
 | Fecha | CVE | Proveedor / Producto | Vulnerabilidad | Vence (FCEB) | Ransomware |
 |---|---|---|---|---|---|
-| 2026-11-24 | CVE-2026-132224 | Optimizely Web Experimentation | Optimizely Web Experimentation External Control of Critical State Data Vulnerability | 2026-11-27 | Unknown |
-| 2026-11-24 | CVE-2026-131914 | Idunno AntiCsrf | Idunno AntiCsrf Deserialization of Untrusted Data Vulnerability | 2026-11-27 | Unknown |
-| 2026-11-24 | CVE-2026-132165 | Drupal Core | Drupal Core Remote Code Execution Vulnerability | 2026-11-27 | Unknown |
-| 2026-11-25 | CVE-2026-103406 | Hewlett Packard Enterprise (HPE) Juniper Session Smart Conductor and Session Smart Router | Hewlett Packard Enterprise (HPE) Juniper Session Smart Conductor and Session Smart Router OS Command Injection Vulnerability | 2026-11-28 | Unknown |
-| 2026-11-25 | CVE-2026-133469 | Vates Xen Orchestra | Vates Xen Orchestra Improper Validation of Specified Type of Input Vulnerability | 2026-11-28 | Unknown |
-| 2026-11-25 | CVE-2025-41450 | Danfoss AK-SM 800A Series | Danfoss AK-SM 800A Series Improper Authentication Vulnerability | 2026-12-09 | Unknown |
-| 2026-11-25 | CVE-2023-25914 | Danfoss AK-SM 800A Series | Danfoss AK-SM 800A Series Path Traversal Vulnerability | 2026-11-28 | Unknown |
-| 2026-11-25 | CVE-2023-25915 | Danfoss AK-SM 800A Series | Danfoss AK-SM 800A Series Improper Input Validation Vulnerability | 2026-11-28 | Unknown |
-| 2026-11-25 | CVE-2026-133324 | Mitel MiCollab | Mitel MiCollab Not Failing Securely Vulnerability | 2026-11-28 | Unknown |
-| 2026-11-25 | CVE-2026-133275 | Mitel MiCollab | Mitel MiCollab Unrestricted Upload of File with Dangerous Type Vulnerability | 2026-11-28 | Unknown |
-| 2026-11-25 | CVE-2026-133311 | Mitel MiCollab | Mitel MiCollab Weak Authentication Vulnerability | 2026-12-09 | Unknown |
-| 2026-11-25 | CVE-2026-133303 | Mitel MiCollab | Mitel MiCollab XML Injection Vulnerability | 2026-11-28 | Unknown |
-| 2026-11-25 | CVE-2026-133323 | Mitel MiCollab | Mitel MiCollab OS Command Injection Vulnerability | 2026-11-28 | Unknown |
 | 2026-11-27 | CVE-2026-120705 | OSGeo GeoServer | OSGeo GeoServer XML Injection Vulnerability | 2026-11-30 | Unknown |
 | 2026-11-27 | CVE-2026-129243 | OSGeo GeoServer | OSGeo GeoServer Incorrect Authorization Vulnerability | 2026-11-30 | Unknown |
 | 2026-11-27 | CVE-2026-136716 | Drupal Core | Drupal Core Improper Check for Unusual or Exceptional Conditions Vulnerability | 2026-11-30 | Unknown |
+| 2026-11-30 | CVE-2026-125160 | TYPO3 TYPO3 CMS | TYPO3 CMS Information Disclosure Vulnerability | 2026-12-14 | Unknown |
+| 2026-11-30 | CVE-2026-61500 | Rejetto HTTP File Server (HFS) | Rejetto HTTP File Server (HFS) Use of Cryptographically Weak Pseudo-Random Number Generator (PRNG) Vulnerability | 2026-12-03 | Unknown |
 
 ## CVE críticos (CVSS ≥ 9.0) publicados
 
 | CVE | Score | Proveedor | Producto | CWE | SSVC expl. |
 |---|---|---|---|---|---|
-| CVE-2026-109484 | 10 | Microsoft | Azure App Service for Linux | CWE-75 | none |
 | CVE-2026-126984 | 10 | Pulp | pulp_python | CWE-918 | none |
-| CVE-2026-128791 | 10 | Acer | Connect M6E 5G Portable WiFi Router | CWE-306 | none |
-| CVE-2026-128797 | 10 | Acer | Connect M6E 5G Portable WiFi Router | CWE-668 | none |
-| CVE-2026-128798 | 10 | Acer | Connect M6E 5G Portable WiFi Router | CWE-306 | none |
-| CVE-2026-129514 | 10 | hexpm | hexpm | CWE-502 | none |
-| CVE-2026-135792 | 10 | Panabit | Smart Application Gateway | CWE-77,CWE-78 | poc |
-| CVE-2026-135797 | 10 | Volans | NGFW Next-Generation Firewall | CWE-77,CWE-78 | poc |
-| CVE-2026-136136 | 10 | Netis | WF2409E | CWE-287 | none |
-| CVE-2026-136547 | 10 | Tenda | RX3 | CWE-287 | poc |
-| CVE-2026-136548 | 10 | Tenda | RX3 | CWE-119,CWE-121 | poc |
-| CVE-2026-136549 | 10 | Tenda | RX3 | CWE-74,CWE-77 |  |
-| CVE-2026-136553 | 10 | Tenda | RX3 | CWE-287 | poc |
-| CVE-2026-136823 | 10 | D-Link | R32 | CWE-77,CWE-78 |  |
-| CVE-2026-137043 | 10 | TOTOLINK | N350RT | CWE-285,CWE-639 | poc |
+| CVE-2026-137285 | 10 | Hewlett Packard Enterprise (HPE) | Central On-Premises (COP) |  |  |
+| CVE-2026-137286 | 10 | Hewlett Packard Enterprise (HPE) | Central On-Premises (COP) |  |  |
 | CVE-2026-137721 | 10 | Mitel | OpenScape 4000 | CWE-78 | none |
 | CVE-2026-137724 | 10 | Mitel | OpenScape 4000 | CWE-306 | poc |
 | CVE-2026-138004 | 10 | TRENDnet | TEW-751DR | CWE-77,CWE-78 | poc |
@@ -73,32 +50,44 @@
 | CVE-2026-138362 | 10 | D-Link | R18 A1 | CWE-119,CWE-121 | poc |
 | CVE-2026-138365 | 10 | D-Link | R18 A1 | CWE-119,CWE-121 | poc |
 | CVE-2026-138366 | 10 | D-Link | R18 A1 | CWE-119,CWE-121 | poc |
+| CVE-2026-138391 | 10 | D-Link | DI-8100 | CWE-119,CWE-122 |  |
+| CVE-2026-138407 | 10 | Beetel | 777VR1 Broadband Router | CWE-287 |  |
+| CVE-2026-138417 | 10 | Tenda | AX9 | CWE-77,CWE-78 | poc |
+| CVE-2026-138424 | 10 | TOTOLINK | N350RT | CWE-287,CWE-306 | poc |
+| CVE-2026-140263 | 10 | TOTOLINK | X6000R | CWE-287,CWE-306 | poc |
+| CVE-2026-85259 | 10 | Google | Gemini CLI | CWE-78 |  |
+| CVE-2026-134963 | 9.9 | Webdeclic | WPMasterToolKit | CWE-94 | none |
+| CVE-2026-137180 | 9.9 | LanternOps | breeze | CWE-78 |  |
+| CVE-2026-137287 | 9.9 | Hewlett Packard Enterprise (HPE) | Central On-Premises (COP) |  |  |
+| CVE-2026-137288 | 9.9 | Hewlett Packard Enterprise (HPE) | Central On-Premises (COP) |  |  |
+| CVE-2026-137498 | 9.9 | budibase | server | CWE-943 | poc |
+| CVE-2026-140094 | 9.9 | Red Hat | Red Hat OpenShift Container Platform 4 | CWE-842 |  |
 
 ## Top proveedores (CVE nuevos)
 
-- Linux: 1268
-- Dell: 124
-- Mozilla: 120
-- Adobe: 113
-- Apache Software Foundation: 89
-- Wikimedia Foundation: 75
-- Joomla! Project: 58
-- FFmpeg: 53
-- Drupal: 50
-- Red Hat: 47
+- Linux: 1261
+- Spring: 86
+- Google: 86
+- Dell: 85
+- Red Hat: 58
+- Apache Software Foundation: 45
+- Canonical: 43
+- n/a: 35
+- itsourcecode: 33
+- isaacs: 31
 
 ## Top CWE
 
-- CWE-79: 486
-- CWE-862: 183
-- CWE-863: 122
-- CWE-89: 108
-- CWE-74: 90
-- CWE-78: 86
-- CWE-22: 82
-- CWE-918: 68
-- CWE-287: 67
-- CWE-306: 64
+- CWE-79: 276
+- CWE-862: 128
+- CWE-89: 111
+- CWE-74: 86
+- CWE-863: 81
+- CWE-22: 74
+- CWE-639: 61
+- CWE-78: 61
+- CWE-287: 58
+- CWE-306: 53
 
 ## Estado de fuentes
 
@@ -107,17 +96,17 @@
   "kev": {
     "ok": true,
     "source": "https://raw.githubusercontent.com/cisagov/kev-data/main/known_exploited_vulnerabilities.json",
-    "catalogVersion": "2026.11.27"
+    "catalogVersion": "2026.11.30"
   },
   "cvelist": {
     "ok": true,
     "source": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/deltaLog.json",
-    "fetched": 4351,
+    "fetched": 3602,
     "errors": 0
   },
   "epss": {
     "ok": true,
-    "scored": 2688
+    "scored": 2797
   }
 }
 ```
