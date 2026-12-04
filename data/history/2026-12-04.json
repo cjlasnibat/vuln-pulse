@@ -1,0 +1,141 @@
+{
+ "date": "2026-12-04",
+ "window_7d": {
+  "start": "2026-11-28",
+  "end": "2026-12-04",
+  "utc_offset": -3
+ },
+ "sources_status": {
+  "kev": {
+   "ok": true,
+   "source": "https://raw.githubusercontent.com/cisagov/kev-data/main/known_exploited_vulnerabilities.json",
+   "catalogVersion": "2026.12.03"
+  },
+  "cvelist": {
+   "ok": true,
+   "source": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/deltaLog.json",
+   "fetched": 5114,
+   "errors": 0
+  },
+  "epss": {
+   "ok": true,
+   "scored": 4647
+  }
+ },
+ "kev": {
+  "catalog_version": "2026.12.03",
+  "catalog_total": 1811,
+  "added_7d": 3,
+  "added_7d_ids": [
+   "CVE-2026-125160",
+   "CVE-2026-61500",
+   "CVE-2026-87887"
+  ],
+  "ransomware_known_7d": 0,
+  "vendors_7d": {
+   "TYPO3": 1,
+   "Rejetto": 1,
+   "Acronis": 1
+  }
+ },
+ "cve_7d": {
+  "new": 4894,
+  "rejected": 220,
+  "updated": 3660,
+  "by_severity": {
+   "MEDIUM": 1479,
+   "HIGH": 1246,
+   "LOW": 218,
+   "CRITICAL": 268,
+   "SIN_CVSS": 1683
+  },
+  "with_cvss_pct": 65.6,
+  "ssvc_poc_or_active": 486,
+  "ssvc_automatable_total_impact": 98,
+  "epss_ge_10pct": 3,
+  "top_vendors": [
+   [
+    "Linux",
+    1885
+   ],
+   [
+    "Apache Software Foundation",
+    146
+   ],
+   [
+    "Spring",
+    86
+   ],
+   [
+    "Google",
+    86
+   ],
+   [
+    "IBM",
+    83
+   ],
+   [
+    "Dell",
+    79
+   ],
+   [
+    "Red Hat",
+    77
+   ],
+   [
+    "n/a",
+    44
+   ],
+   [
+    "itsourcecode",
+    32
+   ],
+   [
+    "isaacs",
+    32
+   ]
+  ],
+  "top_cwe": [
+   [
+    "CWE-79",
+    238
+   ],
+   [
+    "CWE-862",
+    206
+   ],
+   [
+    "CWE-863",
+    134
+   ],
+   [
+    "CWE-89",
+    126
+   ],
+   [
+    "CWE-639",
+    104
+   ],
+   [
+    "CWE-22",
+    104
+   ],
+   [
+    "CWE-918",
+    99
+   ],
+   [
+    "CWE-78",
+    88
+   ],
+   [
+    "CWE-770",
+    83
+   ],
+   [
+    "CWE-74",
+    82
+   ]
+  ]
+ }
+}

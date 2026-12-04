@@ -1,33 +1,30 @@
-# Reporte semanal de vulnerabilidades — 2026-11-27 a 2026-12-03
+# Reporte semanal de vulnerabilidades — 2026-11-28 a 2026-12-04
 
 ## Resumen
 
-- KEV agregadas: **5** (catálogo total: 1810; ransomware conocido: 0)
-- CVE nuevos publicados: **4484** (rechazados: 205; registros actualizados: 3474)
-- Por severidad CVSS: {'HIGH': 1044, 'MEDIUM': 1254, 'LOW': 181, 'CRITICAL': 227, 'SIN_CVSS': 1778}  — con CVSS: 60.3%
-- SSVC (CISA ADP) explotación PoC/activa: 377; automatizable + impacto total: 79
-- EPSS ≥ 10%: 2
+- KEV agregadas: **3** (catálogo total: 1811; ransomware conocido: 0)
+- CVE nuevos publicados: **4894** (rechazados: 220; registros actualizados: 3660)
+- Por severidad CVSS: {'MEDIUM': 1479, 'HIGH': 1246, 'LOW': 218, 'CRITICAL': 268, 'SIN_CVSS': 1683}  — con CVSS: 65.6%
+- SSVC (CISA ADP) explotación PoC/activa: 486; automatizable + impacto total: 98
+- EPSS ≥ 10%: 3
 
 ## KEV agregadas en la semana
 
 | Fecha | CVE | Proveedor / Producto | Vulnerabilidad | Vence (FCEB) | Ransomware |
 |---|---|---|---|---|---|
-| 2026-11-27 | CVE-2026-120705 | OSGeo GeoServer | OSGeo GeoServer XML Injection Vulnerability | 2026-11-30 | Unknown |
-| 2026-11-27 | CVE-2026-129243 | OSGeo GeoServer | OSGeo GeoServer Incorrect Authorization Vulnerability | 2026-11-30 | Unknown |
-| 2026-11-27 | CVE-2026-136716 | Drupal Core | Drupal Core Improper Check for Unusual or Exceptional Conditions Vulnerability | 2026-11-30 | Unknown |
 | 2026-11-30 | CVE-2026-125160 | TYPO3 TYPO3 CMS | TYPO3 CMS Information Disclosure Vulnerability | 2026-12-14 | Unknown |
 | 2026-11-30 | CVE-2026-61500 | Rejetto HTTP File Server (HFS) | Rejetto HTTP File Server (HFS) Use of Cryptographically Weak Pseudo-Random Number Generator (PRNG) Vulnerability | 2026-12-03 | Unknown |
+| 2026-12-03 | CVE-2026-87887 | Acronis Acronis Backup | Acronis Acronis Backup Incorrect Authorization Vulnerability | 2026-12-17 | Unknown |
 
 ## CVE críticos (CVSS ≥ 9.0) publicados
 
 | CVE | Score | Proveedor | Producto | CWE | SSVC expl. |
 |---|---|---|---|---|---|
+| CVE-2026-130609 | 10 | DİA Yazılım Sanayi ve Ticaret A.Ş. | DİA ERP | CWE-502 |  |
 | CVE-2026-13136 | 10 | Synology | Synology MailPlus Server | CWE-863 |  |
+| CVE-2026-133300 | 10 | Microsoft | Azure Center for SAP Solutions | CWE-863 | none |
 | CVE-2026-137285 | 10 | Hewlett Packard Enterprise (HPE) | Central On-Premises (COP) |  |  |
 | CVE-2026-137286 | 10 | Hewlett Packard Enterprise (HPE) | Central On-Premises (COP) |  |  |
-| CVE-2026-137721 | 10 | Mitel | OpenScape 4000 | CWE-78 | none |
-| CVE-2026-137724 | 10 | Mitel | OpenScape 4000 | CWE-306 | poc |
-| CVE-2026-138004 | 10 | TRENDnet | TEW-751DR | CWE-77,CWE-78 | poc |
 | CVE-2026-138005 | 10 | TRENDnet | TEW-751DR | CWE-77,CWE-78 | poc |
 | CVE-2026-138082 | 10 | Tenda | AC10U | CWE-77,CWE-78 | poc |
 | CVE-2026-138090 | 10 | Tenda | AC10U | CWE-77,CWE-78 | poc |
@@ -57,37 +54,38 @@
 | CVE-2026-140263 | 10 | TOTOLINK | X6000R | CWE-287,CWE-306 | poc |
 | CVE-2026-141353 | 10 | National Aeronautics and Space Administration (NASA) | Trick Simulation Environment | CWE-306 | none |
 | CVE-2026-85259 | 10 | Google | Gemini CLI | CWE-78 | none |
-| CVE-2026-115550 | 9.9 | IBM | Langflow OSS | CWE-94 |  |
-| CVE-2026-115555 | 9.9 | IBM | Langflow OSS | CWE-94 |  |
-| CVE-2026-134963 | 9.9 | Webdeclic | WPMasterToolKit | CWE-94 | none |
-| CVE-2026-137180 | 9.9 | LanternOps | breeze | CWE-78 |  |
+| CVE-2026-115550 | 9.9 | IBM | Langflow OSS | CWE-94 | none |
+| CVE-2026-115555 | 9.9 | IBM | Langflow OSS | CWE-94 | none |
+| CVE-2026-137180 | 9.9 | LanternOps | breeze | CWE-78 | none |
 | CVE-2026-137287 | 9.9 | Hewlett Packard Enterprise (HPE) | Central On-Premises (COP) |  |  |
+| CVE-2026-137288 | 9.9 | Hewlett Packard Enterprise (HPE) | Central On-Premises (COP) |  |  |
+| CVE-2026-140094 | 9.9 | Red Hat | Red Hat OpenShift Container Platform 4 | CWE-842 | none |
 
 ## Top proveedores (CVE nuevos)
 
 - Linux: 1885
-- Dell: 123
-- Apache Software Foundation: 115
+- Apache Software Foundation: 146
 - Spring: 86
 - Google: 86
-- Red Hat: 78
-- IBM: 74
-- n/a: 39
-- isaacs: 31
-- itsourcecode: 31
+- IBM: 83
+- Dell: 79
+- Red Hat: 77
+- n/a: 44
+- itsourcecode: 32
+- isaacs: 32
 
 ## Top CWE
 
-- CWE-79: 241
-- CWE-862: 147
-- CWE-863: 107
-- CWE-89: 105
-- CWE-22: 89
-- CWE-918: 87
-- CWE-78: 84
-- CWE-639: 82
-- CWE-74: 77
-- CWE-306: 74
+- CWE-79: 238
+- CWE-862: 206
+- CWE-863: 134
+- CWE-89: 126
+- CWE-639: 104
+- CWE-22: 104
+- CWE-918: 99
+- CWE-78: 88
+- CWE-770: 83
+- CWE-74: 82
 
 ## Estado de fuentes
 
@@ -96,17 +94,17 @@
   "kev": {
     "ok": true,
     "source": "https://raw.githubusercontent.com/cisagov/kev-data/main/known_exploited_vulnerabilities.json",
-    "catalogVersion": "2026.11.30"
+    "catalogVersion": "2026.12.03"
   },
   "cvelist": {
     "ok": true,
     "source": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/deltaLog.json",
-    "fetched": 4689,
+    "fetched": 5114,
     "errors": 0
   },
   "epss": {
     "ok": true,
-    "scored": 2978
+    "scored": 4647
   }
 }
 ```
