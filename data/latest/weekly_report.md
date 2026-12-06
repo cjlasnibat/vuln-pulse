@@ -1,11 +1,11 @@
-# Reporte semanal de vulnerabilidades — 2026-11-29 a 2026-12-05
+# Reporte semanal de vulnerabilidades — 2026-11-30 a 2026-12-06
 
 ## Resumen
 
 - KEV agregadas: **6** (catálogo total: 1814; ransomware conocido: 0)
-- CVE nuevos publicados: **5595** (rechazados: 226; registros actualizados: 3682)
-- Por severidad CVSS: {'MEDIUM': 1805, 'CRITICAL': 312, 'HIGH': 1466, 'LOW': 248, 'SIN_CVSS': 1764}  — con CVSS: 68.5%
-- SSVC (CISA ADP) explotación PoC/activa: 501; automatizable + impacto total: 117
+- CVE nuevos publicados: **5627** (rechazados: 226; registros actualizados: 3900)
+- Por severidad CVSS: {'HIGH': 1536, 'LOW': 247, 'MEDIUM': 1792, 'CRITICAL': 295, 'SIN_CVSS': 1757}  — con CVSS: 68.8%
+- SSVC (CISA ADP) explotación PoC/activa: 413; automatizable + impacto total: 99
 - EPSS ≥ 10%: 3
 
 ## KEV agregadas en la semana
@@ -28,22 +28,6 @@
 | CVE-2026-133300 | 10 | Microsoft | Azure Center for SAP Solutions | CWE-863 | none |
 | CVE-2026-137285 | 10 | Hewlett Packard Enterprise (HPE) | Central On-Premises (COP) |  |  |
 | CVE-2026-137286 | 10 | Hewlett Packard Enterprise (HPE) | Central On-Premises (COP) |  |  |
-| CVE-2026-138165 | 10 | D-Link | R15 | CWE-77,CWE-78 | poc |
-| CVE-2026-138223 | 10 | David-Crty | Databasement | CWE-1336,CWE-791 | none |
-| CVE-2026-138225 | 10 | D-Link | R95 | CWE-77,CWE-78 | poc |
-| CVE-2026-138226 | 10 | D-Link | R95 | CWE-77,CWE-78 | poc |
-| CVE-2026-138227 | 10 | D-Link | R95 | CWE-77,CWE-78 | poc |
-| CVE-2026-138274 | 10 | Tenda | W12 | CWE-287 | poc |
-| CVE-2026-138278 | 10 | D-Link | DIR-X1860Z | CWE-119,CWE-121 | poc |
-| CVE-2026-138279 | 10 | D-Link | DIR-X1860Z | CWE-77,CWE-78 | poc |
-| CVE-2026-138280 | 10 | Tenda | FH1201 | CWE-287 | poc |
-| CVE-2026-138286 | 10 | ComputerUseAgent | AutoCua | CWE-287 | none |
-| CVE-2026-138287 | 10 | D-Link | DSL-2640B | CWE-77,CWE-78 | poc |
-| CVE-2026-138288 | 10 | D-Link | DSL-2640B | CWE-77,CWE-78 | poc |
-| CVE-2026-138290 | 10 | D-Link | DSL-2640B | CWE-77,CWE-78 | poc |
-| CVE-2026-138355 | 10 | D-Link | R95 | CWE-77,CWE-78 | poc |
-| CVE-2026-138361 | 10 | D-Link | R18 | CWE-119,CWE-121 | poc |
-| CVE-2026-138362 | 10 | D-Link | R18 A1 | CWE-119,CWE-121 | poc |
 | CVE-2026-138365 | 10 | D-Link | R18 A1 | CWE-119,CWE-121 | poc |
 | CVE-2026-138366 | 10 | D-Link | R18 A1 | CWE-119,CWE-121 | poc |
 | CVE-2026-138391 | 10 | D-Link | DI-8100 | CWE-119,CWE-122 | poc |
@@ -56,6 +40,8 @@
 | CVE-2026-144988 | 10 | TOTOLINK | CA1200-PoE | CWE-287 |  |
 | CVE-2026-144990 | 10 | TOTOLINK | CA1200-PoE | CWE-77,CWE-78 |  |
 | CVE-2026-144994 | 10 | TOTOLINK | CA1200-PoE | CWE-77,CWE-78 |  |
+| CVE-2026-145650 | 10 | pnpm | pnpm | CWE-22 |  |
+| CVE-2026-145672 | 10 | BerriAI | litellm | CWE-73 |  |
 | CVE-2026-85259 | 10 | Google | Gemini CLI | CWE-78 | none |
 | CVE-2026-115550 | 9.9 | IBM | Langflow OSS | CWE-94 | none |
 | CVE-2026-115555 | 9.9 | IBM | Langflow OSS | CWE-94 | none |
@@ -63,6 +49,20 @@
 | CVE-2026-137287 | 9.9 | Hewlett Packard Enterprise (HPE) | Central On-Premises (COP) |  |  |
 | CVE-2026-137288 | 9.9 | Hewlett Packard Enterprise (HPE) | Central On-Premises (COP) |  |  |
 | CVE-2026-140094 | 9.9 | Red Hat | Red Hat OpenShift Container Platform 4 | CWE-842 | none |
+| CVE-2026-18919 | 9.9 | Synology | Central Management System | CWE-89 |  |
+| CVE-2026-19214 | 9.9 | Synology | Central Management System | CWE-89 | none |
+| CVE-2026-19215 | 9.9 | Synology | Central Management System | CWE-89 | none |
+| CVE-2026-19216 | 9.9 | Synology | Central Management System | CWE-89 | none |
+| CVE-2026-45262 | 9.9 | NeoRazorX | facturascripts | CWE-89,CWE-918 | poc |
+| CVE-2026-77526 | 9.9 | NeoRazorX | facturascripts | CWE-22,CWE-434 | poc |
+| CVE-2026-100051 | 9.8 | Linux | Linux |  |  |
+| CVE-2026-100100 | 9.8 | Linux | Linux |  |  |
+| CVE-2026-104695 | 9.8 | 3K Yazılım ve Bilişim Sistemleri | Smart Mite Web Konsol | CWE-89 | none |
+| CVE-2026-105103 | 9.8 | Elinktek | UZ801 4G LTE USB Dongle | CWE-912 |  |
+| CVE-2026-105104 | 9.8 | Elinktek | UZ801 4G LTE USB Dongle | CWE-798 |  |
+| CVE-2026-108122 | 9.8 | Red Hat | Red Hat Enterprise Linux 10 | CWE-798 | none |
+| CVE-2026-108183 | 9.8 | IBM | i | CWE-862 | none |
+| CVE-2026-112162 | 9.8 | Apache Software Foundation | Apache OpenMeetings | CWE-288 | none |
 
 ## Top proveedores (CVE nuevos)
 
@@ -71,24 +71,24 @@
 - dotCMS: 107
 - Dell: 106
 - Spring: 86
-- Google: 86
+- Google: 85
 - IBM: 83
 - Red Hat: 81
-- n/a: 46
 - Drupal: 45
+- n/a: 37
 
 ## Top CWE
 
-- CWE-79: 435
-- CWE-862: 309
-- CWE-863: 169
-- CWE-89: 136
-- CWE-639: 115
-- CWE-22: 112
-- CWE-918: 104
-- CWE-78: 91
+- CWE-79: 458
+- CWE-862: 320
+- CWE-863: 182
+- CWE-89: 126
+- CWE-639: 125
+- CWE-22: 114
+- CWE-918: 111
 - CWE-770: 89
-- CWE-74: 79
+- CWE-78: 80
+- CWE-200: 76
 
 ## Estado de fuentes
 
@@ -102,12 +102,12 @@
   "cvelist": {
     "ok": true,
     "source": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/deltaLog.json",
-    "fetched": 5821,
+    "fetched": 5853,
     "errors": 0
   },
   "epss": {
     "ok": true,
-    "scored": 4582
+    "scored": 4421
   }
 }
 ```

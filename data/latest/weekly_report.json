@@ -1,10 +1,10 @@
 {
   "window": {
-    "start": "2026-11-29",
-    "end": "2026-12-05",
+    "start": "2026-11-30",
+    "end": "2026-12-06",
     "utc_offset": -3
   },
-  "generated_at": "2026-12-05T18:48:57.987500+00:00",
+  "generated_at": "2026-12-06T18:46:14.517348+00:00",
   "sources_status": {
     "kev": {
       "ok": true,
@@ -14,12 +14,12 @@
     "cvelist": {
       "ok": true,
       "source": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/deltaLog.json",
-      "fetched": 5821,
+      "fetched": 5853,
       "errors": 0
     },
     "epss": {
       "ok": true,
-      "scored": 4582
+      "scored": 4421
     }
   },
   "summary": {
@@ -33,19 +33,19 @@
       "Acronis": 1,
       "Microsoft": 1
     },
-    "cve_new": 5595,
+    "cve_new": 5627,
     "cve_rejected": 226,
-    "cve_updated": 3682,
+    "cve_updated": 3900,
     "cve_by_severity": {
-      "MEDIUM": 1805,
-      "CRITICAL": 312,
-      "HIGH": 1466,
-      "LOW": 248,
-      "SIN_CVSS": 1764
+      "HIGH": 1536,
+      "LOW": 247,
+      "MEDIUM": 1792,
+      "CRITICAL": 295,
+      "SIN_CVSS": 1757
     },
-    "cve_with_cvss_pct": 68.5,
-    "ssvc_poc_or_active": 501,
-    "ssvc_automatable_total_impact": 117,
+    "cve_with_cvss_pct": 68.8,
+    "ssvc_poc_or_active": 413,
+    "ssvc_automatable_total_impact": 99,
     "epss_ge_10pct": 3,
     "top_vendors": [
       [
@@ -70,7 +70,7 @@
       ],
       [
         "Google",
-        86
+        85
       ],
       [
         "IBM",
@@ -81,27 +81,27 @@
         81
       ],
       [
-        "n/a",
-        46
-      ],
-      [
         "Drupal",
         45
+      ],
+      [
+        "n/a",
+        37
+      ],
+      [
+        "siyuan-note",
+        36
+      ],
+      [
+        "grokability",
+        35
       ],
       [
         "isaacs",
         32
       ],
       [
-        "itsourcecode",
-        31
-      ],
-      [
         "tox-dev",
-        31
-      ],
-      [
-        "n/d",
         31
       ],
       [
@@ -112,43 +112,43 @@
     "top_cwe": [
       [
         "CWE-79",
-        435
+        458
       ],
       [
         "CWE-862",
-        309
+        320
       ],
       [
         "CWE-863",
-        169
+        182
       ],
       [
         "CWE-89",
-        136
+        126
       ],
       [
         "CWE-639",
-        115
+        125
       ],
       [
         "CWE-22",
-        112
+        114
       ],
       [
         "CWE-918",
-        104
-      ],
-      [
-        "CWE-78",
-        91
+        111
       ],
       [
         "CWE-770",
         89
       ],
       [
-        "CWE-74",
-        79
+        "CWE-78",
+        80
+      ],
+      [
+        "CWE-200",
+        76
       ]
     ],
     "top_cna": [
@@ -158,19 +158,19 @@
       ],
       [
         "VulnCheck",
-        779
+        896
       ],
       [
         "Patchstack",
-        358
-      ],
-      [
-        "VulDB",
-        352
+        383
       ],
       [
         "GitHub_M",
         282
+      ],
+      [
+        "VulDB",
+        261
       ],
       [
         "Wordfence",
@@ -430,451 +430,6 @@
       "epss": {
         "epss": 0.00674,
         "percentile": 0.53544
-      }
-    },
-    {
-      "cve_id": "CVE-2026-138165",
-      "state": "PUBLISHED",
-      "assigner": "VulDB",
-      "date_published": "2026-11-29T04:30:18.693Z",
-      "vendor": "D-Link",
-      "product": "R15",
-      "cvss": {
-        "version": "cvssV4_0",
-        "score": 10,
-        "severity": "CRITICAL",
-        "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H/E:P"
-      },
-      "cwe": [
-        "CWE-77",
-        "CWE-78"
-      ],
-      "ssvc": {
-        "exploitation": "poc",
-        "automatable": "yes",
-        "technical_impact": "total"
-      },
-      "description": "A flaw has been found in D-Link R15 up to 1.22. Affected is an unknown function of the file /flupl/nodered of the component Upload Handler. Executing a manipulation of the argument filename can lead to os command injection. The attack may be performed from remote. The exploit has been published and may be used.",
-      "epss": {
-        "epss": 0.02517,
-        "percentile": 0.85349
-      }
-    },
-    {
-      "cve_id": "CVE-2026-138223",
-      "state": "PUBLISHED",
-      "assigner": "VulDB",
-      "date_published": "2026-11-29T12:15:20.827Z",
-      "vendor": "David-Crty",
-      "product": "Databasement",
-      "cvss": {
-        "version": "cvssV4_0",
-        "score": 10,
-        "severity": "CRITICAL",
-        "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H/E:X"
-      },
-      "cwe": [
-        "CWE-1336",
-        "CWE-791"
-      ],
-      "ssvc": {
-        "exploitation": "none",
-        "automatable": "yes",
-        "technical_impact": "total"
-      },
-      "description": "A security vulnerability has been detected in David-Crty Databasement up to 1.7.12. This impacts the function toast of the file app/Traits/Toast.php of the component Toast Notification Helper. The manipulation of the argument icon leads to improper neutralization of special elements used in a template engine. The attack can be initiated remotely. Upgrading to version 1.7.13 will fix this issue. Th",
-      "epss": {
-        "epss": 0.01192,
-        "percentile": 0.69026
-      }
-    },
-    {
-      "cve_id": "CVE-2026-138225",
-      "state": "PUBLISHED",
-      "assigner": "VulDB",
-      "date_published": "2026-11-29T12:45:16.711Z",
-      "vendor": "D-Link",
-      "product": "R95",
-      "cvss": {
-        "version": "cvssV4_0",
-        "score": 10,
-        "severity": "CRITICAL",
-        "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H/E:P"
-      },
-      "cwe": [
-        "CWE-77",
-        "CWE-78"
-      ],
-      "ssvc": {
-        "exploitation": "poc",
-        "automatable": "yes",
-        "technical_impact": "total"
-      },
-      "description": "A flaw has been found in D-Link R95 1.04B04Beta. Affected by this vulnerability is the function SetQoSHostInfo of the file /bin/ssi of the component DHMAPI SOAP Interface. This manipulation of the argument Hostname causes os command injection. The attack may be initiated remotely. The exploit has been published and may be used.",
-      "epss": {
-        "epss": 0.02466,
-        "percentile": 0.85012
-      }
-    },
-    {
-      "cve_id": "CVE-2026-138226",
-      "state": "PUBLISHED",
-      "assigner": "VulDB",
-      "date_published": "2026-11-29T13:00:20.536Z",
-      "vendor": "D-Link",
-      "product": "R95",
-      "cvss": {
-        "version": "cvssV4_0",
-        "score": 10,
-        "severity": "CRITICAL",
-        "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H/E:P"
-      },
-      "cwe": [
-        "CWE-77",
-        "CWE-78"
-      ],
-      "ssvc": {
-        "exploitation": "poc",
-        "automatable": "yes",
-        "technical_impact": "total"
-      },
-      "description": "A vulnerability has been found in D-Link R95 1.04B04Beta. Affected by this issue is the function SetSecureDNSSettings of the file /bin/ssi of the component DHMAPI SOAP interface. Such manipulation of the argument URI leads to os command injection. The attack may be launched remotely. The exploit has been disclosed to the public and may be used.",
-      "epss": {
-        "epss": 0.02466,
-        "percentile": 0.85011
-      }
-    },
-    {
-      "cve_id": "CVE-2026-138227",
-      "state": "PUBLISHED",
-      "assigner": "VulDB",
-      "date_published": "2026-11-29T13:15:19.496Z",
-      "vendor": "D-Link",
-      "product": "R95",
-      "cvss": {
-        "version": "cvssV4_0",
-        "score": 10,
-        "severity": "CRITICAL",
-        "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H/E:P"
-      },
-      "cwe": [
-        "CWE-77",
-        "CWE-78"
-      ],
-      "ssvc": {
-        "exploitation": "poc",
-        "automatable": "yes",
-        "technical_impact": "total"
-      },
-      "description": "A vulnerability was found in D-Link R95 1.04B04Beta. This affects the function SetTimeSettings of the file /bin/ssi of the component DHMAPI. Performing a manipulation of the argument TZLocation results in os command injection. Remote exploitation of the attack is possible. The exploit has been made public and could be used.",
-      "epss": {
-        "epss": 0.02517,
-        "percentile": 0.85349
-      }
-    },
-    {
-      "cve_id": "CVE-2026-138274",
-      "state": "PUBLISHED",
-      "assigner": "VulDB",
-      "date_published": "2026-11-29T13:30:19.530Z",
-      "vendor": "Tenda",
-      "product": "W12",
-      "cvss": {
-        "version": "cvssV4_0",
-        "score": 10,
-        "severity": "CRITICAL",
-        "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H/E:P"
-      },
-      "cwe": [
-        "CWE-287"
-      ],
-      "ssvc": {
-        "exploitation": "poc",
-        "automatable": "yes",
-        "technical_impact": "total"
-      },
-      "description": "A weakness has been identified in Tenda W12 3.0.0.7. The affected element is the function loginCheck of the file /bin/httpd of the component Web Management Interface. This manipulation causes improper authentication. It is possible to initiate the attack remotely. The exploit has been made available to the public and could be used for attacks.",
-      "epss": {
-        "epss": 0.00948,
-        "percentile": 0.6236
-      }
-    },
-    {
-      "cve_id": "CVE-2026-138278",
-      "state": "PUBLISHED",
-      "assigner": "VulDB",
-      "date_published": "2026-11-29T14:15:20.056Z",
-      "vendor": "D-Link",
-      "product": "DIR-X1860Z",
-      "cvss": {
-        "version": "cvssV4_0",
-        "score": 10,
-        "severity": "CRITICAL",
-        "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H/E:P"
-      },
-      "cwe": [
-        "CWE-119",
-        "CWE-121"
-      ],
-      "ssvc": {
-        "exploitation": "poc",
-        "automatable": "yes",
-        "technical_impact": "total"
-      },
-      "description": "A flaw has been found in D-Link DIR-X1860Z 1.0.7.260821.161908. This impacts the function hexString2bin of the file liblubus.so of the component routerd. Executing a manipulation of the argument key_index can lead to stack-based buffer overflow. The attack can be launched remotely. The exploit has been published and may be used.",
-      "epss": {
-        "epss": 0.00879,
-        "percentile": 0.60318
-      }
-    },
-    {
-      "cve_id": "CVE-2026-138279",
-      "state": "PUBLISHED",
-      "assigner": "VulDB",
-      "date_published": "2026-11-29T14:30:15.101Z",
-      "vendor": "D-Link",
-      "product": "DIR-X1860Z",
-      "cvss": {
-        "version": "cvssV4_0",
-        "score": 10,
-        "severity": "CRITICAL",
-        "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H/E:P"
-      },
-      "cwe": [
-        "CWE-77",
-        "CWE-78"
-      ],
-      "ssvc": {
-        "exploitation": "poc",
-        "automatable": "yes",
-        "technical_impact": "total"
-      },
-      "description": "A vulnerability has been found in D-Link DIR-X1860Z 1.0.7.260821.161908. Affected is an unknown function of the file /www/cgi-bin/telnet. The manipulation of the argument x leads to os command injection. The attack may be initiated remotely. The exploit has been disclosed to the public and may be used.",
-      "epss": {
-        "epss": 0.02466,
-        "percentile": 0.85011
-      }
-    },
-    {
-      "cve_id": "CVE-2026-138280",
-      "state": "PUBLISHED",
-      "assigner": "VulDB",
-      "date_published": "2026-11-29T14:45:17.830Z",
-      "vendor": "Tenda",
-      "product": "FH1201",
-      "cvss": {
-        "version": "cvssV4_0",
-        "score": 10,
-        "severity": "CRITICAL",
-        "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H/E:P"
-      },
-      "cwe": [
-        "CWE-287"
-      ],
-      "ssvc": {
-        "exploitation": "poc",
-        "automatable": "yes",
-        "technical_impact": "total"
-      },
-      "description": "A vulnerability was found in Tenda FH1201 1.2.0.19(946). Affected by this vulnerability is the function authSecurityHandler of the file /login.asp. The manipulation results in improper authentication. The attack may be launched remotely. The exploit has been made public and could be used.",
-      "epss": {
-        "epss": 0.00923,
-        "percentile": 0.61597
-      }
-    },
-    {
-      "cve_id": "CVE-2026-138286",
-      "state": "PUBLISHED",
-      "assigner": "VulDB",
-      "date_published": "2026-11-29T16:15:16.553Z",
-      "vendor": "ComputerUseAgent",
-      "product": "AutoCua",
-      "cvss": {
-        "version": "cvssV4_0",
-        "score": 10,
-        "severity": "CRITICAL",
-        "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H/E:X"
-      },
-      "cwe": [
-        "CWE-287"
-      ],
-      "ssvc": {
-        "exploitation": "none",
-        "automatable": "yes",
-        "technical_impact": "total"
-      },
-      "description": "A vulnerability was detected in ComputerUseAgent AutoCua up to 0.1.9. The affected element is the function _is_owner_chat of the file AutoCua/mac/remote_connection/telegram/service.py of the component Telegram Remote-Control Service. The manipulation results in improper authentication. It is possible to launch the attack remotely. Upgrading to version 0.2.0 is sufficient to fix this issue. The pat",
-      "epss": {
-        "epss": 0.01728,
-        "percentile": 0.78372
-      }
-    },
-    {
-      "cve_id": "CVE-2026-138287",
-      "state": "PUBLISHED",
-      "assigner": "VulDB",
-      "date_published": "2026-11-29T16:30:18.639Z",
-      "vendor": "D-Link",
-      "product": "DSL-2640B",
-      "cvss": {
-        "version": "cvssV4_0",
-        "score": 10,
-        "severity": "CRITICAL",
-        "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H/E:P"
-      },
-      "cwe": [
-        "CWE-77",
-        "CWE-78"
-      ],
-      "ssvc": {
-        "exploitation": "poc",
-        "automatable": "yes",
-        "technical_impact": "total"
-      },
-      "description": "A flaw has been found in D-Link DSL-2640B 3.0.6.0.41. The impacted element is the function cgiPortMapQrySwitch of the file portmapcfg.cmd of the component Endpoint. This manipulation of the argument pmapCfgName causes os command injection. The attack can be initiated remotely. The exploit has been published and may be used.",
-      "epss": {
-        "epss": 0.03032,
-        "percentile": 0.87919
-      }
-    },
-    {
-      "cve_id": "CVE-2026-138288",
-      "state": "PUBLISHED",
-      "assigner": "VulDB",
-      "date_published": "2026-11-29T16:45:20.683Z",
-      "vendor": "D-Link",
-      "product": "DSL-2640B",
-      "cvss": {
-        "version": "cvssV4_0",
-        "score": 10,
-        "severity": "CRITICAL",
-        "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H/E:P"
-      },
-      "cwe": [
-        "CWE-77",
-        "CWE-78"
-      ],
-      "ssvc": {
-        "exploitation": "poc",
-        "automatable": "yes",
-        "technical_impact": "total"
-      },
-      "description": "A vulnerability has been found in D-Link DSL-2640B 3.0.6.0.41. This affects the function cgiWanCfg of the file /wancfg.cmd. Such manipulation of the argument ifname leads to os command injection. The attack can be launched remotely. The exploit has been disclosed to the public and may be used.",
-      "epss": {
-        "epss": 0.02517,
-        "percentile": 0.85349
-      }
-    },
-    {
-      "cve_id": "CVE-2026-138290",
-      "state": "PUBLISHED",
-      "assigner": "VulDB",
-      "date_published": "2026-11-29T17:15:12.649Z",
-      "vendor": "D-Link",
-      "product": "DSL-2640B",
-      "cvss": {
-        "version": "cvssV4_0",
-        "score": 10,
-        "severity": "CRITICAL",
-        "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H/E:P"
-      },
-      "cwe": [
-        "CWE-77",
-        "CWE-78"
-      ],
-      "ssvc": {
-        "exploitation": "poc",
-        "automatable": "yes",
-        "technical_impact": "total"
-      },
-      "description": "A vulnerability was determined in D-Link DSL-2640B 3.0.6.0.41. Affected is the function scoutflt/scinflt of the component IP Filter. Executing a manipulation of the argument srcAddr can lead to os command injection. The attack may be launched remotely. The exploit has been publicly disclosed and may be utilized.",
-      "epss": {
-        "epss": 0.02517,
-        "percentile": 0.85349
-      }
-    },
-    {
-      "cve_id": "CVE-2026-138355",
-      "state": "PUBLISHED",
-      "assigner": "VulDB",
-      "date_published": "2026-11-30T01:00:27.356Z",
-      "vendor": "D-Link",
-      "product": "R95",
-      "cvss": {
-        "version": "cvssV4_0",
-        "score": 10,
-        "severity": "CRITICAL",
-        "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H/E:P"
-      },
-      "cwe": [
-        "CWE-77",
-        "CWE-78"
-      ],
-      "ssvc": {
-        "exploitation": "poc",
-        "automatable": "yes",
-        "technical_impact": "total"
-      },
-      "description": "A vulnerability has been found in D-Link R95 1.04B04Beta. This impacts the function SetTriggerPPPoEValidate of the file /bin/ssi of the component DHMAPI SOAP Handler. The manipulation of the argument Username leads to os command injection. The attack is possible to be carried out remotely. The exploit has been disclosed to the public and may be used.",
-      "epss": {
-        "epss": 0.02517,
-        "percentile": 0.85348
-      }
-    },
-    {
-      "cve_id": "CVE-2026-138361",
-      "state": "PUBLISHED",
-      "assigner": "VulDB",
-      "date_published": "2026-11-30T02:30:24.552Z",
-      "vendor": "D-Link",
-      "product": "R18",
-      "cvss": {
-        "version": "cvssV4_0",
-        "score": 10,
-        "severity": "CRITICAL",
-        "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H/E:P"
-      },
-      "cwe": [
-        "CWE-119",
-        "CWE-121"
-      ],
-      "ssvc": {
-        "exploitation": "poc",
-        "automatable": "yes",
-        "technical_impact": "total"
-      },
-      "description": "A security vulnerability has been detected in D-Link R18 1.20.B01. This issue affects the function is_session_valid of the file /bin/httpd of the component DHMAPI. The manipulation of the argument API-AUTH leads to stack-based buffer overflow. The attack may be initiated remotely. The exploit has been disclosed publicly and may be used.",
-      "epss": {
-        "epss": 0.01052,
-        "percentile": 0.65444
-      }
-    },
-    {
-      "cve_id": "CVE-2026-138362",
-      "state": "PUBLISHED",
-      "assigner": "VulDB",
-      "date_published": "2026-11-30T02:45:23.577Z",
-      "vendor": "D-Link",
-      "product": "R18 A1",
-      "cvss": {
-        "version": "cvssV4_0",
-        "score": 10,
-        "severity": "CRITICAL",
-        "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H/E:P"
-      },
-      "cwe": [
-        "CWE-119",
-        "CWE-121"
-      ],
-      "ssvc": {
-        "exploitation": "poc",
-        "automatable": "yes",
-        "technical_impact": "total"
-      },
-      "description": "A vulnerability was detected in D-Link R18 A1 1.20.B01. Impacted is the function GetDeviceSettings of the component httpd. The manipulation results in stack-based buffer overflow. The attack may be launched remotely. The exploit is now public and may be used.",
-      "epss": {
-        "epss": 0.01052,
-        "percentile": 0.65445
       }
     },
     {
@@ -1179,6 +734,44 @@
       "description": "A security flaw has been discovered in TOTOLINK CA1200-PoE 5.9c.3994_B20190326. Affected by this issue is some unknown functionality of the file web_cste/cgi-bin/downloadFlile.cgi. Performing a manipulation of the argument QUERY_STRING results in os command injection. It is possible to initiate the attack remotely. The exploit has been released to the public and may be used for attacks."
     },
     {
+      "cve_id": "CVE-2026-145650",
+      "state": "PUBLISHED",
+      "assigner": "VulnCheck",
+      "date_published": "2026-12-06T00:16:47.442Z",
+      "vendor": "pnpm",
+      "product": "pnpm",
+      "cvss": {
+        "version": "cvssV4_0",
+        "score": 10,
+        "severity": "CRITICAL",
+        "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H"
+      },
+      "cwe": [
+        "CWE-22"
+      ],
+      "ssvc": null,
+      "description": "pnpm from 12.0.0 before 12.10.0 contains a path traversal vulnerability that allows malicious dependencies to write files outside the store via a crafted manifest version string. When enable-global-virtual-store is enabled, fresh or resolving installs build slot paths from the unvalidated version, letting attackers overwrite files such as git hooks for code execution."
+    },
+    {
+      "cve_id": "CVE-2026-145672",
+      "state": "PUBLISHED",
+      "assigner": "VulnCheck",
+      "date_published": "2026-12-06T00:16:24.452Z",
+      "vendor": "BerriAI",
+      "product": "litellm",
+      "cvss": {
+        "version": "cvssV4_0",
+        "score": 10,
+        "severity": "CRITICAL",
+        "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H"
+      },
+      "cwe": [
+        "CWE-73"
+      ],
+      "ssvc": null,
+      "description": "BerriAI LiteLLM before 1.103.10, 1.104.x before 1.104.8, 1.105.x before 1.105.6, and 1.106.x before 1.106.5 contains an unauthenticated file read vulnerability on Enterprise-licensed proxies, where callback parameters such as gcs_path_service_account in requests to LLM routes control a local file path that the proxy reads and sends to an attacker-chosen URL. Remote attackers can exfiltrate /proc/s"
+    },
+    {
       "cve_id": "CVE-2026-85259",
       "state": "PUBLISHED",
       "assigner": "GoogleCloud",
@@ -1353,6 +946,354 @@
       "epss": {
         "epss": 0.00309,
         "percentile": 0.25584
+      }
+    },
+    {
+      "cve_id": "CVE-2026-18919",
+      "state": "PUBLISHED",
+      "assigner": "synology",
+      "date_published": "2026-12-03T06:58:48.022Z",
+      "vendor": "Synology",
+      "product": "Central Management System",
+      "cvss": {
+        "version": "cvssV3_1",
+        "score": 9.9,
+        "severity": "CRITICAL",
+        "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H"
+      },
+      "cwe": [
+        "CWE-89"
+      ],
+      "ssvc": null,
+      "description": "An improper neutralization of special elements used in an SQL command vulnerability in Central Management System package in DSM before 2.1.5-0744, 3.1.2-1025, and 3.2.1-1259 allows remote authenticated users to read or write arbitrary files and conduct denial-of-service attacks in DSM.",
+      "epss": {
+        "epss": 0.00779,
+        "percentile": 0.57243
+      }
+    },
+    {
+      "cve_id": "CVE-2026-19214",
+      "state": "PUBLISHED",
+      "assigner": "synology",
+      "date_published": "2026-12-03T06:58:40.167Z",
+      "vendor": "Synology",
+      "product": "Central Management System",
+      "cvss": {
+        "version": "cvssV3_1",
+        "score": 9.9,
+        "severity": "CRITICAL",
+        "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H"
+      },
+      "cwe": [
+        "CWE-89"
+      ],
+      "ssvc": {
+        "exploitation": "none",
+        "automatable": "no",
+        "technical_impact": "total"
+      },
+      "description": "An improper neutralization of special elements used in an SQL command vulnerability in Central Management System package in DSM before 2.1.5-0744, 3.1.2-1025, and 3.2.1-1259 allows remote authenticated users to read or write arbitrary files and conduct denial-of-service attacks in DSM.",
+      "epss": {
+        "epss": 0.00886,
+        "percentile": 0.60507
+      }
+    },
+    {
+      "cve_id": "CVE-2026-19215",
+      "state": "PUBLISHED",
+      "assigner": "synology",
+      "date_published": "2026-12-03T06:58:33.423Z",
+      "vendor": "Synology",
+      "product": "Central Management System",
+      "cvss": {
+        "version": "cvssV3_1",
+        "score": 9.9,
+        "severity": "CRITICAL",
+        "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H"
+      },
+      "cwe": [
+        "CWE-89"
+      ],
+      "ssvc": {
+        "exploitation": "none",
+        "automatable": "no",
+        "technical_impact": "total"
+      },
+      "description": "An improper neutralization of special elements used in an SQL command vulnerability in Central Management System package in DSM before 2.1.5-0744, 3.1.2-1025, and 3.2.1-1259 allows remote authenticated users to read or write arbitrary files and conduct denial-of-service attacks in DSM.",
+      "epss": {
+        "epss": 0.00886,
+        "percentile": 0.60508
+      }
+    },
+    {
+      "cve_id": "CVE-2026-19216",
+      "state": "PUBLISHED",
+      "assigner": "synology",
+      "date_published": "2026-12-03T06:58:26.816Z",
+      "vendor": "Synology",
+      "product": "Central Management System",
+      "cvss": {
+        "version": "cvssV3_1",
+        "score": 9.9,
+        "severity": "CRITICAL",
+        "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H"
+      },
+      "cwe": [
+        "CWE-89"
+      ],
+      "ssvc": {
+        "exploitation": "none",
+        "automatable": "no",
+        "technical_impact": "total"
+      },
+      "description": "An improper neutralization of special elements used in an SQL command vulnerability in Central Management System package in DSM before 2.1.5-0744, 3.1.2-1025, and 3.2.1-1259 allows remote authenticated users to read or write arbitrary files and conduct denial-of-service attacks in DSM.",
+      "epss": {
+        "epss": 0.00886,
+        "percentile": 0.60508
+      }
+    },
+    {
+      "cve_id": "CVE-2026-45262",
+      "state": "PUBLISHED",
+      "assigner": "GitHub_M",
+      "date_published": "2026-12-04T17:13:53.849Z",
+      "vendor": "NeoRazorX",
+      "product": "facturascripts",
+      "cvss": {
+        "version": "cvssV3_1",
+        "score": 9.9,
+        "severity": "CRITICAL",
+        "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H"
+      },
+      "cwe": [
+        "CWE-89",
+        "CWE-918"
+      ],
+      "ssvc": {
+        "exploitation": "poc",
+        "automatable": "no",
+        "technical_impact": "total"
+      },
+      "description": "FacturaScripts is an open source accounting and invoicing software. Prior to version 2026.2, Core/Where.php::sqlColumn() exempts any field name that contains both ( and ) from identifier escaping. The two API filter builders (APIModel::getWhereValues and ApiAttachedFiles::getWhereValues) feed the raw request key ($_GET['filter'][$key]) straight into new DataBaseWhere($key, $value, '=', ...). When "
+    },
+    {
+      "cve_id": "CVE-2026-77526",
+      "state": "PUBLISHED",
+      "assigner": "GitHub_M",
+      "date_published": "2026-12-04T17:18:33.608Z",
+      "vendor": "NeoRazorX",
+      "product": "facturascripts",
+      "cvss": {
+        "version": "cvssV3_1",
+        "score": 9.9,
+        "severity": "CRITICAL",
+        "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H"
+      },
+      "cwe": [
+        "CWE-22",
+        "CWE-434"
+      ],
+      "ssvc": {
+        "exploitation": "poc",
+        "automatable": "no",
+        "technical_impact": "total"
+      },
+      "description": "FacturaScripts is an open source accounting and invoicing software. From version 2025 to before version 2026.3, FacturaScripts\\Core\\UploadedFile::move($destiny, $destinyName) concatenates $destiny and $destinyName without normalizing the resulting path. Every caller in the codebase passes UploadedFile::getClientOriginalName() — the unsanitized client-supplied filename — as $destinyName, so an auth"
+    },
+    {
+      "cve_id": "CVE-2026-100051",
+      "state": "PUBLISHED",
+      "assigner": "Linux",
+      "date_published": "2026-11-30T13:23:25.856Z",
+      "vendor": "Linux",
+      "product": "Linux",
+      "cvss": {
+        "version": "cvssV3_1",
+        "score": 9.8,
+        "severity": "CRITICAL",
+        "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H"
+      },
+      "cwe": [],
+      "ssvc": null,
+      "description": "In the Linux kernel, the following vulnerability has been resolved:\n\nrds: fix out-of-bounds conn_path walks via handshake exthdrs\n\nBoth the lane and the connection-generation negotiation are driven by\nextension headers in handshake packets, and both are processed\nunconditionally, even on transports that are not multipath capable.\nA non-MP connection (t_mp_capable unset) owns exactly one\nrds_conn_p",
+      "epss": {
+        "epss": 0.01104,
+        "percentile": 0.6687
+      }
+    },
+    {
+      "cve_id": "CVE-2026-100100",
+      "state": "PUBLISHED",
+      "assigner": "Linux",
+      "date_published": "2026-11-30T13:23:46.595Z",
+      "vendor": "Linux",
+      "product": "Linux",
+      "cvss": {
+        "version": "cvssV3_1",
+        "score": 9.8,
+        "severity": "CRITICAL",
+        "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H"
+      },
+      "cwe": [],
+      "ssvc": null,
+      "description": "In the Linux kernel, the following vulnerability has been resolved:\n\nnvmet: require authentication before property set\n\nI/O queues do not perform independent DH-HMAC-CHAP authentication.  They\ninstead rely on authentication of the controller's admin queue.  Fabrics\nproperty commands, however, are dispatched before the general admin command\nauthentication check.\n\nAn unauthenticated peer can consequ",
+      "epss": {
+        "epss": 0.01373,
+        "percentile": 0.7292
+      }
+    },
+    {
+      "cve_id": "CVE-2026-104695",
+      "state": "PUBLISHED",
+      "assigner": "TR-CERT",
+      "date_published": "2026-12-02T13:27:22.426Z",
+      "vendor": "3K Yazılım ve Bilişim Sistemleri",
+      "product": "Smart Mite Web Konsol",
+      "cvss": {
+        "version": "cvssV3_1",
+        "score": 9.8,
+        "severity": "CRITICAL",
+        "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H"
+      },
+      "cwe": [
+        "CWE-89"
+      ],
+      "ssvc": {
+        "exploitation": "none",
+        "automatable": "yes",
+        "technical_impact": "total"
+      },
+      "description": "Improper neutralization of special elements used in an SQL command ('SQL injection') vulnerability in 3K Yazılım ve Bilişim Sistemleri Smart Mite Web Konsol allows SQL Injection.\n\nThis issue affects Smart Mite Web Konsol: before v1.1.0.",
+      "epss": {
+        "epss": 0.00458,
+        "percentile": 0.41436
+      }
+    },
+    {
+      "cve_id": "CVE-2026-105103",
+      "state": "PUBLISHED",
+      "assigner": "TuranSec",
+      "date_published": "2026-12-04T02:10:33.128Z",
+      "vendor": "Elinktek",
+      "product": "UZ801 4G LTE USB Dongle",
+      "cvss": {
+        "version": "cvssV3_1",
+        "score": 9.8,
+        "severity": "CRITICAL",
+        "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H"
+      },
+      "cwe": [
+        "CWE-912"
+      ],
+      "ssvc": null,
+      "description": "A backdoor in Elinktek UZ801 4G LTE USB Dongle firmware UFI003S_V03_ZX_DD_250226 and earlier allows the manufacturer to maintain persistent remote control over all sold devices via a Command and Control server (imei.elinktek.cn:8090). The device automatically connects to the C2 server every 24 hours and transmits device telemetry including IMEI, ICCID, MAC address, serial number, firmware version,",
+      "epss": {
+        "epss": 0.00808,
+        "percentile": 0.5817
+      }
+    },
+    {
+      "cve_id": "CVE-2026-105104",
+      "state": "PUBLISHED",
+      "assigner": "TuranSec",
+      "date_published": "2026-12-04T02:13:14.233Z",
+      "vendor": "Elinktek",
+      "product": "UZ801 4G LTE USB Dongle",
+      "cvss": {
+        "version": "cvssV3_1",
+        "score": 9.8,
+        "severity": "CRITICAL",
+        "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H"
+      },
+      "cwe": [
+        "CWE-798"
+      ],
+      "ssvc": null,
+      "description": "Use of hard-coded credentials in Elinktek UZ801 4G LTE USB Dongle firmware UFI003S_V03_ZX_DD_250226 and earlier allows unauthenticated attackers to gain administrative access to any device. The firmware contains multiple hard-coded passwords for web administration, WiFi access, IMEI modification, and SIM switching functions. These credentials are identical across all manufactured devices and canno",
+      "epss": {
+        "epss": 0.0078,
+        "percentile": 0.57275
+      }
+    },
+    {
+      "cve_id": "CVE-2026-108122",
+      "state": "PUBLISHED",
+      "assigner": "redhat",
+      "date_published": "2026-11-30T22:53:55.975Z",
+      "vendor": "Red Hat",
+      "product": "Red Hat Enterprise Linux 10",
+      "cvss": {
+        "version": "cvssV3_1",
+        "score": 9.8,
+        "severity": "CRITICAL",
+        "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H"
+      },
+      "cwe": [
+        "CWE-798"
+      ],
+      "ssvc": {
+        "exploitation": "none",
+        "automatable": "yes",
+        "technical_impact": "total"
+      },
+      "description": "A flaw was found in FreeIPA. When NT hash generation is disabled, the `ipaNTHash` attribute written on the next password change is a predictable all-zero value instead of being left unset. FreeIPA's Samba passdb backend accepts this value without validating its contents, allowing a remote attacker who knows a valid username to authenticate as that user via Samba NTLM pass-the-hash, without a passw",
+      "epss": {
+        "epss": 0.00946,
+        "percentile": 0.62284
+      }
+    },
+    {
+      "cve_id": "CVE-2026-108183",
+      "state": "PUBLISHED",
+      "assigner": "ibm",
+      "date_published": "2026-12-03T20:48:20.700Z",
+      "vendor": "IBM",
+      "product": "i",
+      "cvss": {
+        "version": "cvssV3_1",
+        "score": 9.8,
+        "severity": "CRITICAL",
+        "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H"
+      },
+      "cwe": [
+        "CWE-862"
+      ],
+      "ssvc": {
+        "exploitation": "none",
+        "automatable": "yes",
+        "technical_impact": "total"
+      },
+      "description": "IBM i 7.3, 7.4, 7.5, and 7.6 could allow an unauthenticated remote attacker to execute arbitrary commands in Advanced Job Scheduler for i. By sending specially crafted network requests to the service, a bad actor could exploit this vulnerability to execute arbitrary operating system commands.",
+      "epss": {
+        "epss": 0.01198,
+        "percentile": 0.69154
+      }
+    },
+    {
+      "cve_id": "CVE-2026-112162",
+      "state": "PUBLISHED",
+      "assigner": "apache",
+      "date_published": "2026-11-30T07:19:57.973Z",
+      "vendor": "Apache Software Foundation",
+      "product": "Apache OpenMeetings",
+      "cvss": {
+        "version": "cvssV3_1",
+        "score": 9.8,
+        "severity": "CRITICAL",
+        "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H"
+      },
+      "cwe": [
+        "CWE-288"
+      ],
+      "ssvc": {
+        "exploitation": "none",
+        "automatable": "yes",
+        "technical_impact": "total"
+      },
+      "description": "Authentication bypass using an alternate path or channel vulnerability in Apache OpenMeetings.\n\n\n\nThis issue affects Apache OpenMeetings: from 4.0.0 before 9.2.0. Apache OpenMeetings Docker: from 5.1.0 before 9.2.0.\n\n\n\nPrecondition: this works only against a directory that accepts an unauthenticated bind (RFC 4513 5.1.2 - simple bind, non-empty DN, zero-length password). An unauthenticated remote ",
+      "epss": {
+        "epss": 0.00474,
+        "percentile": 0.42599
       }
     }
   ],
