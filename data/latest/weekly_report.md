@@ -1,12 +1,12 @@
-# Reporte semanal de vulnerabilidades — 2026-12-01 a 2026-12-07
+# Reporte semanal de vulnerabilidades — 2026-12-02 a 2026-12-08
 
 ## Resumen
 
-- KEV agregadas: **4** (catálogo total: 1814; ransomware conocido: 0)
-- CVE nuevos publicados: **4815** (rechazados: 70; registros actualizados: 3407)
-- Por severidad CVSS: {'MEDIUM': 1898, 'HIGH': 1472, 'LOW': 231, 'CRITICAL': 280, 'SIN_CVSS': 934}  — con CVSS: 80.6%
-- SSVC (CISA ADP) explotación PoC/activa: 437; automatizable + impacto total: 109
-- EPSS ≥ 10%: 1
+- KEV agregadas: **5** (catálogo total: 1815; ransomware conocido: 0)
+- CVE nuevos publicados: **6527** (rechazados: 62; registros actualizados: 3586)
+- Por severidad CVSS: {'MEDIUM': 2383, 'HIGH': 2543, 'CRITICAL': 384, 'LOW': 231, 'SIN_CVSS': 986}  — con CVSS: 84.9%
+- SSVC (CISA ADP) explotación PoC/activa: 409; automatizable + impacto total: 136
+- EPSS ≥ 10%: 3
 
 ## KEV agregadas en la semana
 
@@ -16,18 +16,26 @@
 | 2026-12-04 | CVE-2026-139934 | Microsoft Azure API Management (APIM) | Microsoft Azure API Management Incorrect Authorization Vulnerability | 2026-12-07 | Unknown |
 | 2026-12-04 | CVE-2026-80325 | Ping Identity PingIDM | Ping Identity PingIDM Incorrect Permission Assignment for Critical Resource Vulnerability | 2026-12-07 | Unknown |
 | 2026-12-04 | CVE-2026-80326 | Ping Identity PingIDM | Ping Identity PingIDM Improper Preservation of Permissions Vulnerability | 2026-12-07 | Unknown |
+| 2026-12-07 | CVE-2026-145693 | Microsoft Exchange Server | Microsoft Exchange Server Improper Neutralization of Input During Web Page Generation (Cross-site Scripting) Vulnerability | 2026-12-10 | Unknown |
 
 ## CVE críticos (CVSS ≥ 9.0) publicados
 
 | CVE | Score | Proveedor | Producto | CWE | SSVC expl. |
 |---|---|---|---|---|---|
-| CVE-2026-125690 | 10 | TeamViewer | Full Client |  |  |
+| CVE-2026-103934 | 10 | agentfront | enclave | CWE-693 | poc |
+| CVE-2026-120164 | 10 | SAP_SE | SAP Kyma API Gateway | CWE-863 | none |
+| CVE-2026-120171 | 10 | SAP_SE | SAP Commerce Cloud (yForms) | CWE-494 |  |
+| CVE-2026-125690 | 10 | TeamViewer | Full Client |  | none |
+| CVE-2026-126124 | 10 | Ivanti | IT Service Management | CWE-502 |  |
+| CVE-2026-129311 | 10 | agentfront | enclave | CWE-693 |  |
+| CVE-2026-129558 | 10 | Hitachi | JP1/IT Desktop Management 2 - Manager | CWE-121 |  |
+| CVE-2026-129559 | 10 | Hitachi | JP1/IT Desktop Management 2 - Manager | CWE-121 |  |
+| CVE-2026-129560 | 10 | Hitachi | JP1/IT Desktop Management 2 - Manager | CWE-73 |  |
+| CVE-2026-129561 | 10 | Hitachi | JP1/IT Desktop Management 2 - Manager | CWE-89 |  |
+| CVE-2026-130526 | 10 | Adobe | ColdFusion 2025 | CWE-611 | none |
 | CVE-2026-130609 | 10 | DİA Yazılım Sanayi ve Ticaret A.Ş. | DİA ERP | CWE-502 | none |
-| CVE-2026-13136 | 10 | Synology | Synology MailPlus Server | CWE-863 |  |
+| CVE-2026-13136 | 10 | Synology | Synology MailPlus Server | CWE-863 | none |
 | CVE-2026-133300 | 10 | Microsoft | Azure Center for SAP Solutions | CWE-863 | none |
-| CVE-2026-137285 | 10 | Hewlett Packard Enterprise (HPE) | Central On-Premises (COP) | CWE-798 | none |
-| CVE-2026-137286 | 10 | Hewlett Packard Enterprise (HPE) | Central On-Premises (COP) | CWE-798 | none |
-| CVE-2026-140263 | 10 | TOTOLINK | X6000R | CWE-287,CWE-306 | poc |
 | CVE-2026-141353 | 10 | National Aeronautics and Space Administration (NASA) | Trick Simulation Environment | CWE-306 | none |
 | CVE-2026-144884 | 10 | D-Link | DIR-505 | CWE-119,CWE-121 |  |
 | CVE-2026-144988 | 10 | TOTOLINK | CA1200-PoE | CWE-287 | poc |
@@ -44,49 +52,42 @@
 | CVE-2026-145892 | 10 | D-Link | DCS-6501LH | CWE-119,CWE-121 | poc |
 | CVE-2026-145893 | 10 | D-Link | DCS-6501LH | CWE-119,CWE-121 |  |
 | CVE-2026-145894 | 10 | D-Link | DCS-6501LH | CWE-119,CWE-121 | poc |
-| CVE-2026-85259 | 10 | Google | Gemini CLI | CWE-78 | none |
+| CVE-2026-146731 | 10 | D-Link | DCS-931L | CWE-77,CWE-78 | poc |
+| CVE-2026-146998 | 10 | MISP | MISP | CWE-787 | none |
+| CVE-2026-85282 | 10 | agentfront | enclave | CWE-693,CWE-94 |  |
+| CVE-2026-85283 | 10 | agentfront | enclave | CWE-693,CWE-94 |  |
 | CVE-2026-96783 | 10 | dromara | MaxKey | CWE-321 |  |
-| CVE-2026-96784 | 10 | dromara | MaxKey | CWE-287 |  |
+| CVE-2026-96784 | 10 | dromara | MaxKey | CWE-287 | none |
 | CVE-2026-97388 | 10 | Sylius | PayPalPlugin | CWE-918 | none |
+| CVE-2026-107473 | 9.9 | Hitachi | JP1/Integrated Management 3 - Manager | CWE-918 |  |
+| CVE-2026-114765 | 9.9 | Hitachi | Hitachi Advanced Database | CWE-787 |  |
 | CVE-2026-115550 | 9.9 | IBM | Langflow OSS | CWE-94 | none |
-| CVE-2026-115555 | 9.9 | IBM | Langflow OSS | CWE-94 | none |
-| CVE-2026-137287 | 9.9 | Hewlett Packard Enterprise (HPE) | Central On-Premises (COP) | CWE-269 | none |
-| CVE-2026-137288 | 9.9 | Hewlett Packard Enterprise (HPE) | Central On-Premises (COP) | CWE-77 | none |
-| CVE-2026-18919 | 9.9 | Synology | Central Management System | CWE-89 |  |
-| CVE-2026-19214 | 9.9 | Synology | Central Management System | CWE-89 | none |
-| CVE-2026-19215 | 9.9 | Synology | Central Management System | CWE-89 | none |
-| CVE-2026-19216 | 9.9 | Synology | Central Management System | CWE-89 | none |
-| CVE-2026-45262 | 9.9 | NeoRazorX | facturascripts | CWE-89,CWE-918 | poc |
-| CVE-2026-77526 | 9.9 | NeoRazorX | facturascripts | CWE-22,CWE-434 | poc |
-| CVE-2026-104695 | 9.8 | 3K Yazılım ve Bilişim Sistemleri | Smart Mite Web Konsol | CWE-89 | none |
-| CVE-2026-105103 | 9.8 | Elinktek | UZ801 4G LTE USB Dongle | CWE-912 |  |
-| CVE-2026-105104 | 9.8 | Elinktek | UZ801 4G LTE USB Dongle | CWE-798 |  |
 
 ## Top proveedores (CVE nuevos)
 
+- Microsoft: 1329
 - Linux: 1037
-- Apache Software Foundation: 118
-- Google: 114
+- Hitachi: 132
+- Mozilla: 126
+- Apache Software Foundation: 114
 - dotCMS: 107
-- Dell: 92
 - Spring: 85
-- IBM: 83
+- Dell: 83
+- IBM: 82
 - MediaTek, Inc.: 79
-- Red Hat: 61
-- joomboost.com: 49
 
 ## Top CWE
 
-- CWE-79: 471
-- CWE-862: 340
-- CWE-863: 180
-- CWE-639: 131
-- CWE-22: 130
-- CWE-89: 115
-- CWE-918: 113
-- CWE-770: 88
-- CWE-787: 80
-- CWE-200: 77
+- CWE-79: 508
+- CWE-416: 374
+- CWE-862: 371
+- CWE-122: 362
+- CWE-863: 243
+- CWE-125: 198
+- CWE-787: 145
+- CWE-22: 145
+- CWE-89: 145
+- CWE-639: 141
 
 ## Estado de fuentes
 
@@ -95,17 +96,17 @@
   "kev": {
     "ok": true,
     "source": "https://raw.githubusercontent.com/cisagov/kev-data/main/known_exploited_vulnerabilities.json",
-    "catalogVersion": "2026.12.04"
+    "catalogVersion": "2026.12.07"
   },
   "cvelist": {
     "ok": true,
     "source": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/deltaLog.json",
-    "fetched": 4885,
+    "fetched": 6589,
     "errors": 0
   },
   "epss": {
     "ok": true,
-    "scored": 4501
+    "scored": 4423
   }
 }
 ```
