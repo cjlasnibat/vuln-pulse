@@ -1,12 +1,12 @@
-# Reporte semanal de vulnerabilidades — 2026-12-05 a 2026-12-11
+# Reporte semanal de vulnerabilidades — 2026-12-06 a 2026-12-12
 
 ## Resumen
 
 - KEV agregadas: **11** (catálogo total: 1825; ransomware conocido: 1)
-- CVE nuevos publicados: **6233** (rechazados: 43; registros actualizados: 6879)
-- Por severidad CVSS: {'SIN_CVSS': 591, 'HIGH': 2688, 'MEDIUM': 2280, 'CRITICAL': 486, 'LOW': 188}  — con CVSS: 90.5%
-- SSVC (CISA ADP) explotación PoC/activa: 419; automatizable + impacto total: 185
-- EPSS ≥ 10%: 4
+- CVE nuevos publicados: **6063** (rechazados: 45; registros actualizados: 6544)
+- Por severidad CVSS: {'SIN_CVSS': 591, 'MEDIUM': 2109, 'HIGH': 2688, 'CRITICAL': 500, 'LOW': 175}  — con CVSS: 90.3%
+- SSVC (CISA ADP) explotación PoC/activa: 420; automatizable + impacto total: 189
+- EPSS ≥ 10%: 6
 
 ## KEV agregadas en la semana
 
@@ -40,11 +40,6 @@
 | CVE-2026-129560 | 10 | Hitachi | JP1/IT Desktop Management 2 - Manager | CWE-73 | none |
 | CVE-2026-129561 | 10 | Hitachi | JP1/IT Desktop Management 2 - Manager | CWE-89 | none |
 | CVE-2026-130526 | 10 | Adobe | ColdFusion 2025 | CWE-611 | none |
-| CVE-2026-144988 | 10 | TOTOLINK | CA1200-PoE | CWE-287 | poc |
-| CVE-2026-144990 | 10 | TOTOLINK | CA1200-PoE | CWE-77,CWE-78 | poc |
-| CVE-2026-144994 | 10 | TOTOLINK | CA1200-PoE | CWE-77,CWE-78 | poc |
-| CVE-2026-145650 | 10 | pnpm | pnpm | CWE-22 | poc |
-| CVE-2026-145672 | 10 | BerriAI | litellm | CWE-73 | none |
 | CVE-2026-145767 | 10 | Edimax | BR-6288ACL | CWE-74,CWE-77 | poc |
 | CVE-2026-145768 | 10 | Edimax | BR-6288ACL | CWE-77,CWE-78 | poc |
 | CVE-2026-145769 | 10 | Edimax | BR-6288ACL | CWE-77,CWE-78 | poc |
@@ -59,7 +54,7 @@
 | CVE-2026-147482 | 10 | ABUS | Secvest | CWE-119,CWE-121 | poc |
 | CVE-2026-148955 | 10 | D-Link | DIR-2150 | CWE-77,CWE-78 | poc |
 | CVE-2026-149307 | 10 | D-Link | DIR-868L | CWE-77,CWE-78 |  |
-| CVE-2026-149308 | 10 | D-Link | DIR-868L | CWE-77,CWE-78 |  |
+| CVE-2026-149308 | 10 | D-Link | DIR-868L | CWE-77,CWE-78 | poc |
 | CVE-2026-149309 | 10 | D-Link | DIR-868L | CWE-77,CWE-78 |  |
 | CVE-2026-85282 | 10 | agentfront | enclave | CWE-693,CWE-94 | none |
 | CVE-2026-85283 | 10 | agentfront | enclave | CWE-693,CWE-94 | none |
@@ -67,7 +62,12 @@
 | CVE-2026-96784 | 10 | dromara | MaxKey | CWE-287 | none |
 | CVE-2026-96785 | 10 | dromara | MaxKey | CWE-287 |  |
 | CVE-2026-97388 | 10 | Sylius | PayPalPlugin | CWE-918 | none |
-| CVE-2026-107473 | 9.9 | Hitachi | JP1/Integrated Management 3 - Manager | CWE-918 |  |
+| CVE-2026-107473 | 9.9 | Hitachi | JP1/Integrated Management 3 - Manager | CWE-918 | none |
+| CVE-2026-114765 | 9.9 | Hitachi | Hitachi Advanced Database | CWE-787 | none |
+| CVE-2026-125938 | 9.9 | Sungrow | Logger1000A | CWE-321 |  |
+| CVE-2026-128839 | 9.9 | Unknown | Sirat Demo Importer | CWE-94 | none |
+| CVE-2026-133354 | 9.9 | Red Hat | Red Hat OpenShift Container Platform 5.0 | CWE-266 | none |
+| CVE-2026-136494 | 9.9 | DALIBO | PostgreSQL Anonymizer | CWE-250 |  |
 
 ## Top proveedores (CVE nuevos)
 
@@ -77,22 +77,22 @@
 - Hitachi: 137
 - Adobe: 130
 - Mozilla: 124
-- Unknown: 123
-- openemr: 85
+- Unknown: 118
+- openemr: 84
+- Red Hat: 83
 - MediaTek, Inc.: 79
-- Red Hat: 73
 
 ## Top CWE
 
-- CWE-79: 587
-- CWE-416: 557
-- CWE-862: 400
+- CWE-416: 562
+- CWE-79: 463
 - CWE-122: 391
-- CWE-863: 273
-- CWE-125: 233
-- CWE-787: 172
-- CWE-22: 153
-- CWE-639: 145
+- CWE-862: 338
+- CWE-863: 289
+- CWE-125: 236
+- CWE-787: 173
+- CWE-22: 162
+- CWE-639: 147
 - CWE-200: 124
 
 ## Estado de fuentes
@@ -107,12 +107,12 @@
   "cvelist": {
     "ok": true,
     "source": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/deltaLog.json",
-    "fetched": 6276,
+    "fetched": 6108,
     "errors": 0
   },
   "epss": {
     "ok": true,
-    "scored": 5580
+    "scored": 5753
   }
 }
 ```

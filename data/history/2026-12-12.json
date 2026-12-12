@@ -1,0 +1,154 @@
+{
+ "date": "2026-12-12",
+ "window_7d": {
+  "start": "2026-12-06",
+  "end": "2026-12-12",
+  "utc_offset": -3
+ },
+ "sources_status": {
+  "kev": {
+   "ok": true,
+   "source": "https://raw.githubusercontent.com/cisagov/kev-data/main/known_exploited_vulnerabilities.json",
+   "catalogVersion": "2026.12.10"
+  },
+  "cvelist": {
+   "ok": true,
+   "source": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/deltaLog.json",
+   "fetched": 6108,
+   "errors": 0
+  },
+  "epss": {
+   "ok": true,
+   "scored": 5753
+  }
+ },
+ "kev": {
+  "catalog_version": "2026.12.10",
+  "catalog_total": 1825,
+  "added_7d": 11,
+  "added_7d_ids": [
+   "CVE-2026-145693",
+   "CVE-2026-23871",
+   "CVE-2026-52910",
+   "CVE-2026-142748",
+   "CVE-2026-145717",
+   "CVE-2026-144435",
+   "CVE-2026-131530",
+   "CVE-2026-136858",
+   "CVE-2026-147577",
+   "CVE-2026-0342",
+   "CVE-2026-105519"
+  ],
+  "ransomware_known_7d": 1,
+  "vendors_7d": {
+   "Microsoft": 3,
+   "F5": 2,
+   "Meta Platforms": 1,
+   "Linux": 1,
+   "Cisco": 1,
+   "JetBrains": 1,
+   "Fortinet": 1,
+   "Palo Alto Networks": 1
+  }
+ },
+ "cve_7d": {
+  "new": 6063,
+  "rejected": 45,
+  "updated": 6544,
+  "by_severity": {
+   "SIN_CVSS": 591,
+   "MEDIUM": 2109,
+   "HIGH": 2688,
+   "CRITICAL": 500,
+   "LOW": 175
+  },
+  "with_cvss_pct": 90.3,
+  "ssvc_poc_or_active": 420,
+  "ssvc_automatable_total_impact": 189,
+  "epss_ge_10pct": 6,
+  "top_vendors": [
+   [
+    "Microsoft",
+    1328
+   ],
+   [
+    "Google",
+    547
+   ],
+   [
+    "Linux",
+    356
+   ],
+   [
+    "Hitachi",
+    137
+   ],
+   [
+    "Adobe",
+    130
+   ],
+   [
+    "Mozilla",
+    124
+   ],
+   [
+    "Unknown",
+    118
+   ],
+   [
+    "openemr",
+    84
+   ],
+   [
+    "Red Hat",
+    83
+   ],
+   [
+    "MediaTek, Inc.",
+    79
+   ]
+  ],
+  "top_cwe": [
+   [
+    "CWE-416",
+    562
+   ],
+   [
+    "CWE-79",
+    463
+   ],
+   [
+    "CWE-122",
+    391
+   ],
+   [
+    "CWE-862",
+    338
+   ],
+   [
+    "CWE-863",
+    289
+   ],
+   [
+    "CWE-125",
+    236
+   ],
+   [
+    "CWE-787",
+    173
+   ],
+   [
+    "CWE-22",
+    162
+   ],
+   [
+    "CWE-639",
+    147
+   ],
+   [
+    "CWE-200",
+    124
+   ]
+  ]
+ }
+}
