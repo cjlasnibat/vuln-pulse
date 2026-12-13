@@ -4,27 +4,27 @@
     "end": "2026-12-12",
     "utc_offset": -3
   },
-  "generated_at": "2026-12-12T03:28:14.854707+00:00",
+  "generated_at": "2026-12-13T02:04:19.729641+00:00",
   "sources_status": {
     "kev": {
       "ok": true,
       "source": "https://raw.githubusercontent.com/cisagov/kev-data/main/known_exploited_vulnerabilities.json",
-      "catalogVersion": "2026.12.10"
+      "catalogVersion": "2026.12.11"
     },
     "cvelist": {
       "ok": true,
       "source": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/deltaLog.json",
-      "fetched": 6108,
+      "fetched": 6326,
       "errors": 0
     },
     "epss": {
       "ok": true,
-      "scored": 5753
+      "scored": 6117
     }
   },
   "summary": {
-    "kev_added": 11,
-    "kev_catalog_total": 1825,
+    "kev_added": 12,
+    "kev_catalog_total": 1826,
     "kev_ransomware_known": 1,
     "kev_vendors": {
       "Microsoft": 3,
@@ -34,22 +34,23 @@
       "Cisco": 1,
       "JetBrains": 1,
       "Fortinet": 1,
-      "Palo Alto Networks": 1
+      "Palo Alto Networks": 1,
+      "Vite": 1
     },
-    "cve_new": 6063,
-    "cve_rejected": 45,
-    "cve_updated": 6544,
+    "cve_new": 6282,
+    "cve_rejected": 44,
+    "cve_updated": 6583,
     "cve_by_severity": {
-      "SIN_CVSS": 591,
-      "MEDIUM": 2109,
-      "HIGH": 2688,
-      "CRITICAL": 500,
-      "LOW": 175
+      "HIGH": 2754,
+      "MEDIUM": 2227,
+      "LOW": 189,
+      "CRITICAL": 517,
+      "SIN_CVSS": 595
     },
-    "cve_with_cvss_pct": 90.3,
-    "ssvc_poc_or_active": 420,
+    "cve_with_cvss_pct": 90.5,
+    "ssvc_poc_or_active": 439,
     "ssvc_automatable_total_impact": 189,
-    "epss_ge_10pct": 6,
+    "epss_ge_10pct": 7,
     "top_vendors": [
       [
         "Microsoft",
@@ -77,27 +78,27 @@
       ],
       [
         "Unknown",
-        118
-      ],
-      [
-        "openemr",
-        84
+        122
       ],
       [
         "Red Hat",
-        83
+        95
+      ],
+      [
+        "openemr",
+        88
       ],
       [
         "MediaTek, Inc.",
         79
       ],
       [
-        "WatchGuard",
-        46
+        "lxc",
+        48
       ],
       [
-        "lxc",
-        42
+        "WatchGuard",
+        46
       ],
       [
         "n/d",
@@ -115,43 +116,43 @@
     "top_cwe": [
       [
         "CWE-416",
-        562
+        563
       ],
       [
         "CWE-79",
-        463
+        499
       ],
       [
         "CWE-122",
-        391
+        393
       ],
       [
         "CWE-862",
-        338
+        350
       ],
       [
         "CWE-863",
-        289
+        303
       ],
       [
         "CWE-125",
-        236
+        249
       ],
       [
         "CWE-787",
-        173
+        183
       ],
       [
         "CWE-22",
-        162
+        172
       ],
       [
         "CWE-639",
-        147
+        152
       ],
       [
         "CWE-200",
-        124
+        129
       ]
     ],
     "top_cna": [
@@ -161,7 +162,7 @@
       ],
       [
         "VulnCheck",
-        906
+        972
       ],
       [
         "Chrome",
@@ -177,19 +178,19 @@
       ],
       [
         "Patchstack",
-        263
+        289
       ],
       [
         "Wordfence",
-        196
+        219
+      ],
+      [
+        "VulDB",
+        169
       ],
       [
         "Hitachi",
         137
-      ],
-      [
-        "VulDB",
-        131
       ],
       [
         "adobe",
@@ -215,7 +216,7 @@
       ],
       "epss": {
         "epss": 0.23785,
-        "percentile": 0.97943
+        "percentile": 0.97946
       }
     },
     {
@@ -235,7 +236,7 @@
       ],
       "epss": {
         "epss": 0.01586,
-        "percentile": 0.76825
+        "percentile": 0.76846
       }
     },
     {
@@ -254,8 +255,8 @@
         "CWE-362"
       ],
       "epss": {
-        "epss": 0.0036,
-        "percentile": 0.31764
+        "epss": 0.00665,
+        "percentile": 0.53499
       }
     },
     {
@@ -295,7 +296,7 @@
       ],
       "epss": {
         "epss": 0.1246,
-        "percentile": 0.96446
+        "percentile": 0.9645
       }
     },
     {
@@ -315,7 +316,7 @@
       ],
       "epss": {
         "epss": 0.0249,
-        "percentile": 0.85427
+        "percentile": 0.85449
       }
     },
     {
@@ -335,7 +336,7 @@
       ],
       "epss": {
         "epss": 0.09974,
-        "percentile": 0.95845
+        "percentile": 0.9585
       }
     },
     {
@@ -355,7 +356,7 @@
       ],
       "epss": {
         "epss": 0.10789,
-        "percentile": 0.96078
+        "percentile": 0.96083
       }
     },
     {
@@ -375,7 +376,7 @@
       ],
       "epss": {
         "epss": 0.04002,
-        "percentile": 0.91046
+        "percentile": 0.91062
       }
     },
     {
@@ -395,7 +396,7 @@
       ],
       "epss": {
         "epss": 0.01611,
-        "percentile": 0.77164
+        "percentile": 0.77186
       }
     },
     {
@@ -414,8 +415,28 @@
         "CWE-41"
       ],
       "epss": {
-        "epss": 0.09476,
-        "percentile": 0.95683
+        "epss": 0.55467,
+        "percentile": 0.99101
+      }
+    },
+    {
+      "cveID": "CVE-2026-140097",
+      "vendorProject": "Vite",
+      "product": "Vite",
+      "vulnerabilityName": "Vite Improper Encoding or Escaping of Output Vulnerability",
+      "dateAdded": "2026-12-11",
+      "shortDescription": "Vite contains an improper encoding or escaping of output vulnerability that allows an unauthenticated remote attacker to inject code through crafted module identifiers. Successful exploitation can result in arbitrary code execution.",
+      "requiredAction": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+      "dueDate": "2026-12-14",
+      "knownRansomwareCampaignUse": "Unknown",
+      "forensicTriage": "Yes",
+      "notes": "This vulnerability could affect an open-source component, third-party library, protocol, or proprietary implementation that could be used by different products. For more information, please see: ; https://github.com/vitejs/vite/security/advisories/GHSA-p4f5-76q4-ffq7 ; BOD 26-04: https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk ; Forensics Triage Requirements: https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk ; https://nvd.nist.gov/vuln/detail/CVE-2026-140097",
+      "cwes": [
+        "CWE-116"
+      ],
+      "epss": {
+        "epss": 0.04621,
+        "percentile": 0.92145
       }
     }
   ],
@@ -444,7 +465,7 @@
       "description": "Enclave is a secure JavaScript sandbox designed for safe AI agent code execution. Prior to 2.15.1, two weaknesses in the sandbox could be combined to escape it. Property names computed at runtime, such as a constructor string built with String.fromCharCode, were not checked by the static property access rules, and the secure proxy that wraps host values returned the raw underlying object once its ",
       "epss": {
         "epss": 0.00525,
-        "percentile": 0.46138
+        "percentile": 0.46119
       }
     },
     {
@@ -471,7 +492,7 @@
       "description": "The Black-Desk WordPress plugin before 1.10.14 does not perform capability or nonce checks on a request handler and does not validate the database identifiers it receives before using them in schema-altering SQL statements, allowing unauthenticated attackers to delete columns from and rename arbitrary database tables, including WordPress core tables, resulting in data loss and site unavailability.",
       "epss": {
         "epss": 0.01045,
-        "percentile": 0.6569
+        "percentile": 0.65701
       }
     },
     {
@@ -498,7 +519,7 @@
       "description": "SAP Kyma API Gateway does not correctly enforce authorization rules when certain routing configurations overlap. An unauthenticated attacker could send specially crafted requests to reach protected functionality that should otherwise require authentication. Successful exploitation could allow the attacker to read sensitive backend data and modify records, resulting in a high impact on confidential",
       "epss": {
         "epss": 0.01243,
-        "percentile": 0.70676
+        "percentile": 0.70696
       }
     },
     {
@@ -525,7 +546,7 @@
       "description": "A configuration issue in affected SAP Commerce Cloud deployments resulted in unintended external access to a component within the environment. An unauthenticated attacker could use this access to perform unauthorized operations, including modifications to content, potentially resulting in a high impact on the Confidentiality, Integrity, and Availability of the application.",
       "epss": {
         "epss": 0.00598,
-        "percentile": 0.50301
+        "percentile": 0.50289
       }
     },
     {
@@ -550,7 +571,7 @@
       "description": "A chain of vulnerabilities in TeamViewer Remote,\nTensor and ONE clients could allow an unauthenticated attacker to achieve\nremote code execution (RCE). Fixed versions are available for all affected\nproducts and platforms. Users are strongly advised to update immediately.\nFurther technical details are withheld temporarily to reduce the risk of\nexploitation.",
       "epss": {
         "epss": 0.0742,
-        "percentile": 0.9473
+        "percentile": 0.9474
       }
     },
     {
@@ -577,7 +598,7 @@
       "description": "Deserialization of untrusted data in Ivanti IT Service Management before version 2026.3.1.3, and Ivanti IT Service Management (On-Prem) before version 2025.3 Nov 2026 Security Patch, 2025.4 Nov 2026 Security Patch, 2026.1 Nov 2026 Security Patch, and 2026.2 Nov 2026 Security Patch allows a remote unauthenticated attacker to achieve remote code execution.",
       "epss": {
         "epss": 0.0386,
-        "percentile": 0.90702
+        "percentile": 0.90721
       }
     },
     {
@@ -604,7 +625,7 @@
       "description": "Enclave is a secure JavaScript sandbox designed for safe AI agent code execution. Prior to 2.19.0, in the default configuration and at every security level, a sandboxed script could obtain a function object of the host realm and from it reach a working Function constructor. The membrane, implemented by createSecureProxy in libs/core/src/double-vm/parent-vm-bootstrap.ts and by libs/core/src/secure-",
       "epss": {
         "epss": 0.00362,
-        "percentile": 0.3203
+        "percentile": 0.32
       }
     },
     {
@@ -631,7 +652,7 @@
       "description": "Stack-based Buffer Overflow Vulnerability in JP1/IT Desktop Management 2.\n\nThis issue affects JP1/IT Desktop Management 2 - Manager: from 10-50 before 13-50-07; JP1/IT Desktop Management 2 - Operations Director: from 11-01 before 13-50-07; Job Management Partner 1/IT Desktop Management 2 - Manager: from 10-50 through 10-50-11.",
       "epss": {
         "epss": 0.00469,
-        "percentile": 0.42307
+        "percentile": 0.42287
       }
     },
     {
@@ -658,7 +679,7 @@
       "description": "Stack-based Buffer Overflow Vulnerability in JP1/IT Desktop Management 2.\n\nThis issue affects JP1/IT Desktop Management 2 - Manager: from 10-50 before 13-50-07; JP1/IT Desktop Management 2 - Operations Director: from 11-01 before 13-50-07; Job Management Partner 1/IT Desktop Management 2 - Manager: from 10-50 through 10-50-11.",
       "epss": {
         "epss": 0.00518,
-        "percentile": 0.45731
+        "percentile": 0.45714
       }
     },
     {
@@ -685,7 +706,7 @@
       "description": "External Control of File Name or Path Vulnerability in JP1/IT Desktop Management 2.\n\nThis issue affects JP1/IT Desktop Management 2 - Manager: from 10-50 before 13-50-07; JP1/IT Desktop Management 2 - Operations Director: from 11-01 before 13-50-07; Job Management Partner 1/IT Desktop Management 2 - Manager: from 10-50 through 10-50-11.",
       "epss": {
         "epss": 0.0051,
-        "percentile": 0.45226
+        "percentile": 0.45207
       }
     },
     {
@@ -712,7 +733,7 @@
       "description": "SQL Injection Vulnerability in JP1/IT Desktop Management 2.\n\nThis issue affects JP1/IT Desktop Management 2 - Manager: from 10-50 before 13-50-07; JP1/IT Desktop Management 2 - Operations Director: from 11-01 before 13-50-07; Job Management Partner 1/IT Desktop Management 2 - Manager: from 10-50 through 10-50-11.",
       "epss": {
         "epss": 0.00458,
-        "percentile": 0.41488
+        "percentile": 0.41466
       }
     },
     {
@@ -739,7 +760,7 @@
       "description": "ColdFusion is affected by an Improper Restriction of XML External Entity Reference ('XXE') vulnerability that could result in arbitrary code execution in the context of the current user. An attacker could exploit this vulnerability to execute arbitrary code. Exploitation of this issue does not require user interaction. Scope is changed.",
       "epss": {
         "epss": 0.01817,
-        "percentile": 0.79796
+        "percentile": 0.79815
       }
     },
     {
@@ -767,7 +788,7 @@
       "description": "A vulnerability has been found in Edimax BR-6288ACL 1.12. Impacted is the function formAccept of the file /goform/formAccept. Such manipulation of the argument submit-url leads to command injection. The attack may be performed from remote. The exploit has been disclosed to the public and may be used.",
       "epss": {
         "epss": 0.02101,
-        "percentile": 0.82651
+        "percentile": 0.82664
       }
     },
     {
@@ -795,7 +816,7 @@
       "description": "A vulnerability was found in Edimax BR-6288ACL 1.12. The affected element is an unknown function of the file /goform/formAutoFWupgrade. Performing a manipulation of the argument tftpsIP results in os command injection. It is possible to initiate the attack remotely. The exploit has been made public and could be used.",
       "epss": {
         "epss": 0.02584,
-        "percentile": 0.86014
+        "percentile": 0.86033
       }
     },
     {
@@ -823,7 +844,7 @@
       "description": "A vulnerability was determined in Edimax BR-6288ACL up to 1.12. The impacted element is an unknown function of the file /goform/formWlanMP. Executing a manipulation of the argument e2pTxFreqOffset can lead to os command injection. It is possible to launch the attack remotely. The exploit has been publicly disclosed and may be utilized.",
       "epss": {
         "epss": 0.02563,
-        "percentile": 0.85891
+        "percentile": 0.85909
       }
     },
     {
@@ -851,7 +872,7 @@
       "description": "A vulnerability was identified in Edimax BR-6288ACL 1.12. This affects the function formWlbasic of the file /goform/formWlbasic of the component POST Request Handler. The manipulation of the argument repeaterSSID leads to command injection. The attack can be initiated remotely. The exploit is publicly available and might be used.",
       "epss": {
         "epss": 0.03077,
-        "percentile": 0.88325
+        "percentile": 0.88345
       }
     },
     {
@@ -879,7 +900,7 @@
       "description": "A security flaw has been discovered in Edimax BR-6288ACL up to 1.12. This impacts the function wlgetHiddenSSIDinfo5g of the file /goform/formWlbasic5G. The manipulation of the argument repeaterSSID results in os command injection. The attack can be launched remotely. The exploit has been released to the public and may be used for attacks.",
       "epss": {
         "epss": 0.02616,
-        "percentile": 0.86202
+        "percentile": 0.8622
       }
     },
     {
@@ -907,7 +928,7 @@
       "description": "A flaw has been found in Edimax BR-6288ACL 1.12. Affected by this issue is the function mp of the file /goform/mp. Executing a manipulation of the argument command can lead to os command injection. It is possible to launch the attack remotely. The exploit has been published and may be used.",
       "epss": {
         "epss": 0.02101,
-        "percentile": 0.82651
+        "percentile": 0.82664
       }
     },
     {
@@ -935,7 +956,7 @@
       "description": "A security vulnerability has been detected in D-Link DCS-6501LH 3.03.02. This affects the function ValidateAuthorizationHeader of the component RTSP Server. Such manipulation of the argument Username leads to stack-based buffer overflow. The attack may be launched remotely. The exploit has been disclosed publicly and may be used.",
       "epss": {
         "epss": 0.01271,
-        "percentile": 0.71247
+        "percentile": 0.71265
       }
     },
     {
@@ -963,7 +984,7 @@
       "description": "A vulnerability was detected in D-Link DCS-6501LH 3.03.02. This vulnerability affects the function ExecuteOneAccept of the file aoni_ipc of the component mydlink StreamProxy. Performing a manipulation of the argument Content-Length results in stack-based buffer overflow. Remote exploitation of the attack is possible. The exploit is now public and may be used.",
       "epss": {
         "epss": 0.01002,
-        "percentile": 0.64454
+        "percentile": 0.64465
       }
     },
     {
@@ -991,7 +1012,7 @@
       "description": "A flaw has been found in D-Link DCS-6501LH 3.03.02. This issue affects the function GetContentlen of the file aoni_ipc of the component mydlink StreamProxy. Executing a manipulation can lead to stack-based buffer overflow. The attack can be executed remotely. The exploit has been published and may be used.",
       "epss": {
         "epss": 0.01174,
-        "percentile": 0.69018
+        "percentile": 0.69036
       }
     },
     {
@@ -1019,7 +1040,7 @@
       "description": "A vulnerability was detected in D-Link DCS-931L 1.12.03. Affected by this issue is the function setSystemWizard of the file alphapd of the component Web interface. The manipulation of the argument BonjourName results in os command injection. The attack may be performed from remote. The exploit is now public and may be used. This vulnerability only affects products that are no longer supported by t",
       "epss": {
         "epss": 0.02971,
-        "percentile": 0.87916
+        "percentile": 0.87934
       }
     },
     {
@@ -1046,7 +1067,7 @@
       "description": "MISP delegates JSON encoding to the simdjson_plus PHP extension (version 1.0.0) when it is installed. That extension's encoder contains a buffer overflow: it writes past its allocated buffer when encoding certain double-precision floating-point values.\n\nRequest-supplied input reaches the encoding path without requiring authentication, allowing an unauthenticated remote attacker to trigger the over",
       "epss": {
         "epss": 0.00691,
-        "percentile": 0.54568
+        "percentile": 0.5456
       }
     },
     {
@@ -1074,7 +1095,7 @@
       "description": "A security vulnerability has been detected in ABUS Secvest up to 3.01.31. Affected is an unknown function of the component Integrated Web Server. The manipulation leads to stack-based buffer overflow. The attack may be initiated remotely. The exploit has been disclosed publicly and may be used. Upgrading to version 3.01.32 is able to address this issue. You should upgrade the affected component.",
       "epss": {
         "epss": 0.01073,
-        "percentile": 0.66486
+        "percentile": 0.66501
       }
     },
     {
@@ -1102,7 +1123,7 @@
       "description": "A security flaw has been discovered in D-Link DIR-2150 1.06B01. This affects the function wfaStaCliCommand of the file /sbin/wfa_dut. Performing a manipulation results in os command injection. The attack may be initiated remotely. The exploit has been released to the public and may be used for attacks.",
       "epss": {
         "epss": 0.02971,
-        "percentile": 0.87915
+        "percentile": 0.87934
       }
     },
     {
@@ -1126,7 +1147,7 @@
       "description": "A vulnerability was found in D-Link DIR-868L 2.01b05/2.03b01/2.05/2.05WW/2.05b01. This issue affects some unknown processing of the file /etc/scripts/mydlink/MYDLINKMAIL.php of the component E-Mail Settings Handler. The manipulation of the argument config.smtp_email_from_email_addr results in os command injection. The attack may be performed from remote. The exploit has been made public and could ",
       "epss": {
         "epss": 0.03322,
-        "percentile": 0.89206
+        "percentile": 0.89225
       }
     },
     {
@@ -1154,7 +1175,7 @@
       "description": "A vulnerability was identified in D-Link DIR-868L 2.03b01. The affected element is an unknown function of the file /htdocs/cgibin of the component ssdpcgi. Such manipulation of the argument ST leads to os command injection. It is possible to launch the attack remotely. The exploit is publicly available and might be used.",
       "epss": {
         "epss": 0.02466,
-        "percentile": 0.85276
+        "percentile": 0.85296
       }
     },
     {
@@ -1178,8 +1199,67 @@
       "description": "A vulnerability was determined in D-Link DIR-868L 2.03b01. Impacted is the function SetMACFilters2 of the component HNAP. This manipulation of the argument MacAddress causes os command injection. It is possible to initiate the attack remotely. The exploit has been publicly disclosed and may be utilized.",
       "epss": {
         "epss": 0.02566,
-        "percentile": 0.85908
+        "percentile": 0.85926
       }
+    },
+    {
+      "cve_id": "CVE-2026-150421",
+      "state": "PUBLISHED",
+      "assigner": "VulDB",
+      "date_published": "2026-12-12T14:00:25.771Z",
+      "vendor": "WAVLINK",
+      "product": "WL-WN570HA1-B",
+      "cvss": {
+        "version": "cvssV4_0",
+        "score": 10,
+        "severity": "CRITICAL",
+        "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H/E:P"
+      },
+      "cwe": [
+        "CWE-287",
+        "CWE-306"
+      ],
+      "ssvc": null,
+      "description": "A vulnerability was found in WAVLINK WL-WN570HA1-B and WL-WN570HA2 M_V260622. This impacts an unknown function of the file /protocol.csp of the component Login Handler. The manipulation results in missing authentication. The attack can be executed remotely. The exploit has been made public and could be used. The vendor was contacted early about this disclosure but did not respond in any way."
+    },
+    {
+      "cve_id": "CVE-2026-150454",
+      "state": "PUBLISHED",
+      "assigner": "VulDB",
+      "date_published": "2026-12-12T21:45:15.350Z",
+      "vendor": "NASA",
+      "product": "Core Flight System",
+      "cvss": {
+        "version": "cvssV4_0",
+        "score": 10,
+        "severity": "CRITICAL",
+        "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H/E:P"
+      },
+      "cwe": [
+        "CWE-20"
+      ],
+      "ssvc": null,
+      "description": "A vulnerability has been found in NASA Core Flight System up to 7.0.2-rc2-oss. Affected by this issue is the function TO_LAB_ProcessGroundCommand of the file apps/to_lab/fsw/src/to_lab_dispatch.c. Such manipulation leads to improper input validation. The attack can be executed remotely. The exploit has been disclosed to the public and may be used. The vendor was contacted early about this disclosu"
+    },
+    {
+      "cve_id": "CVE-2026-150458",
+      "state": "PUBLISHED",
+      "assigner": "VulDB",
+      "date_published": "2026-12-12T23:00:30.184Z",
+      "vendor": "BlackVue",
+      "product": "K970X Plus",
+      "cvss": {
+        "version": "cvssV4_0",
+        "score": 10,
+        "severity": "CRITICAL",
+        "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H/E:P"
+      },
+      "cwe": [
+        "CWE-119",
+        "CWE-121"
+      ],
+      "ssvc": null,
+      "description": "A security flaw has been discovered in BlackVue K970X Plus 1.003. Impacted is the function main of the file /res/System/www/blackvue_gps.cgi. The manipulation of the argument del results in stack-based buffer overflow. It is possible to launch the attack remotely. The exploit has been released to the public and may be used for attacks. The vendor was contacted early about this disclosure but did n"
     },
     {
       "cve_id": "CVE-2026-85282",
@@ -1206,7 +1286,7 @@
       "description": "Enclave is a secure JavaScript sandbox designed for safe AI agent code execution. Prior to 2.15.0, createSecureProxy in libs/core/src/double-vm/parent-vm-bootstrap.ts re-wrapped values obtained through its get trap but defined no apply trap, so the return value of a call to a wrapped function reached the sandbox without being wrapped. Calling .then() on the secure proxy returned by callTool() ther",
       "epss": {
         "epss": 0.00861,
-        "percentile": 0.60198
+        "percentile": 0.60205
       }
     },
     {
@@ -1234,7 +1314,7 @@
       "description": "Enclave is a secure JavaScript sandbox designed for safe AI agent code execution. Prior to 2.15.0, sanitizeValue in libs/core/src/value-sanitizer.ts handled an array returned by sandboxed code by calling .map() on the untrusted value with a callback from the host realm. A script could return a Proxy over an empty array, which still passes Array.isArray, whose map trap receives the host callback an",
       "epss": {
         "epss": 0.01332,
-        "percentile": 0.72487
+        "percentile": 0.72505
       }
     },
     {
@@ -1261,7 +1341,7 @@
       "description": "MaxKey is a single sign-on and identity and access management (IAM) product that supports standard protocols such as OAuth 2.x, OpenID Connect, SAML 2.0, CAS, JWT, and SCIM. In 4.1.12 and earlier, the official MaxKey images ship a fixed loginjwkkeystore.jwks key store that contains the full default maxkey_rsa RSA private key rather than only the public key, and the key is not regenerated during de",
       "epss": {
         "epss": 0.01047,
-        "percentile": 0.65738
+        "percentile": 0.6575
       }
     },
     {
@@ -1288,7 +1368,7 @@
       "description": "MaxKey is a single sign-on and identity and access management (IAM) product that supports standard protocols such as OAuth 2.x, OpenID Connect, SAML 2.0, CAS, JWT, and SCIM. Prior to 4.2.0, the passkey registration interface, which is enabled by default, does not verify that the requester is logged in or is the owner of the target account. The registration start request accepts userId, username, a",
       "epss": {
         "epss": 0.00832,
-        "percentile": 0.5929
+        "percentile": 0.59295
       }
     },
     {
@@ -1311,7 +1391,7 @@
       "description": "MaxKey is a single sign-on and identity and access management (IAM) product that supports standard protocols such as OAuth 2.x, OpenID Connect, SAML 2.0, CAS, JWT, and SCIM. Prior to 4.2.0, the mobile number login flow does not verify the SMS verification code when two-factor authentication is disabled with LOGIN_MFA_ENABLED=false. The SMS code check for mobile login is placed behind the global tw",
       "epss": {
         "epss": 0.0065,
-        "percentile": 0.52881
+        "percentile": 0.52871
       }
     },
     {
@@ -1338,7 +1418,7 @@
       "description": "The Syliud PayPal Plugin is the Sylius Core Team’s plugin for the PayPal Commerce Platform. Prior to 1.7.9 and 2.0.11, the unauthenticated refund webhook POST /paypal-webhook/api/, route sylius_paypal_webhook_refund_order, accepts a resource URL from resource.links[rel=\"up\"].href without verifying that the request originated from PayPal. The server fetches that URL with the merchant PayPal OAuth a",
       "epss": {
         "epss": 0.00788,
-        "percentile": 0.57946
+        "percentile": 0.5795
       }
     },
     {
@@ -1365,7 +1445,7 @@
       "description": "Server-Side Request Forgery Vulnerability in JP1/Integrated Management 3 - Manager and JP1/Integrated Management 2 - Manager.\n\nThis issue affects JP1/Integrated Management 3 - Manager: from 13-00 before 13-50-32; JP1/Integrated Management 2 - Manager: from 12-50 before 12-50-71.",
       "epss": {
         "epss": 0.00503,
-        "percentile": 0.4477
+        "percentile": 0.4475
       }
     },
     {
@@ -1392,62 +1472,16 @@
       "description": "Out-of-bounds Write Vulnerability in Hitachi Advanced Database and Hitachi Advanced Data Binder.\n\nThis issue affects Hitachi Advanced Database: from 06-00 before 06-03-/A; Hitachi Advanced Data Binder: from 02-02 before 05-10-/F.",
       "epss": {
         "epss": 0.00469,
-        "percentile": 0.42306
+        "percentile": 0.42285
       }
     },
     {
-      "cve_id": "CVE-2026-125938",
-      "state": "PUBLISHED",
-      "assigner": "icscert",
-      "date_published": "2026-12-11T17:09:21.708Z",
-      "vendor": "Sungrow",
-      "product": "Logger1000A",
-      "cvss": {
-        "version": "cvssV4_0",
-        "score": 9.9,
-        "severity": "CRITICAL",
-        "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:H/SI:L/SA:L"
-      },
-      "cwe": [
-        "CWE-321"
-      ],
-      "ssvc": null,
-      "description": "In Sungrow Logger1000A, the password recovery mechanism relies on hardcoded cryptographic material and predictable inputs. An attacker with knowledge of device-specific information may be able to generate valid password reset credentials and gain unauthorized access to privileged accounts."
-    },
-    {
-      "cve_id": "CVE-2026-128839",
-      "state": "PUBLISHED",
-      "assigner": "WPScan",
-      "date_published": "2026-12-09T06:00:16.808Z",
-      "vendor": "Unknown",
-      "product": "Sirat Demo Importer",
-      "cvss": {
-        "version": "cvssV3_1",
-        "score": 9.9,
-        "severity": "CRITICAL",
-        "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H"
-      },
-      "cwe": [
-        "CWE-94"
-      ],
-      "ssvc": {
-        "exploitation": "none",
-        "automatable": "no",
-        "technical_impact": "total"
-      },
-      "description": "The Sirat Demo Importer WordPress plugin before 0.0.2 does not have authorisation and CSRF checks in an AJAX action, nor does it restrict where Sirat Demo Importer WordPress plugin before 0.0.2 archives are downloaded from, allowing any authenticated user, such as subscriber, to install an archive from an arbitrary URL and achieve remote code execution.",
-      "epss": {
-        "epss": 0.00678,
-        "percentile": 0.54054
-      }
-    },
-    {
-      "cve_id": "CVE-2026-133354",
+      "cve_id": "CVE-2026-124957",
       "state": "PUBLISHED",
       "assigner": "redhat",
-      "date_published": "2026-12-08T10:22:33.543Z",
+      "date_published": "2026-12-12T17:38:45.227Z",
       "vendor": "Red Hat",
-      "product": "Red Hat OpenShift Container Platform 5.0",
+      "product": "Migration Toolkit for Virtualization",
       "cvss": {
         "version": "cvssV3_1",
         "score": 9.9,
@@ -1455,37 +1489,10 @@
         "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H"
       },
       "cwe": [
-        "CWE-266"
-      ],
-      "ssvc": {
-        "exploitation": "none",
-        "automatable": "no",
-        "technical_impact": "total"
-      },
-      "description": "A privilege escalation flaw was found in Operator Lifecycle Manager v0 (OLMv0). OLMv0 automatically aggregates permissions for operator-owned custom resources into built-in Kubernetes roles. A user granted an affected role through a namespace RoleBinding can consequently gain access to operator custom resources within that namespace. If an installed operator processes those resources using broader",
-      "epss": {
-        "epss": 0.00687,
-        "percentile": 0.54435
-      }
-    },
-    {
-      "cve_id": "CVE-2026-136494",
-      "state": "PUBLISHED",
-      "assigner": "PostgreSQL",
-      "date_published": "2026-12-11T17:09:03.798Z",
-      "vendor": "DALIBO",
-      "product": "PostgreSQL Anonymizer",
-      "cvss": {
-        "version": "cvssV3_1",
-        "score": 9.9,
-        "severity": "CRITICAL",
-        "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H"
-      },
-      "cwe": [
-        "CWE-250"
+        "CWE-863"
       ],
       "ssvc": null,
-      "description": "PostgreSQL Anonymizer contains a vulnerability that allows any login role to execute arbitrary code with the privileges of the PostgreSQL superuser who installed the extension. The eight anon.pseudo_*() pseudonymization functions are declared SECURITY DEFINER, are executable by PUBLIC, and accept a polymorphic seed argument of type ANYELEMENT. Inside the superuser security context, that seed is ca"
+      "description": "A flaw was found in forklift-controller's handling of Conversion resources. A user permitted to create a Conversion can select a target namespace, Secret reference and container image. The controller creates the requested Pod using its own privileges without checking the user's authority over the selected resources. An attacker can use the resulting workload to disclose credentials from a protecte"
     }
   ],
   "ssvc_poc_or_active": [
@@ -1511,7 +1518,11 @@
         "automatable": "yes",
         "technical_impact": "partial"
       },
-      "description": "A security vulnerability has been detected in Imou LC-TA4D 3.010.0000000.1.R.250704. Affected by this vulnerability is an unknown functionality of the component RTSP OPTION Request Handler. The manipulation leads to resource consumption. Remote exploitation of the attack is possible. The exploit has been disclosed publicly and may be used. The vendor was contacted early about this disclosure but d"
+      "description": "A security vulnerability has been detected in Imou LC-TA4D 3.010.0000000.1.R.250704. Affected by this vulnerability is an unknown functionality of the component RTSP OPTION Request Handler. The manipulation leads to resource consumption. Remote exploitation of the attack is possible. The exploit has been disclosed publicly and may be used. The vendor was contacted early about this disclosure but d",
+      "epss": {
+        "epss": 0.00836,
+        "percentile": 0.59423
+      }
     },
     {
       "cve_id": "CVE-2026-102338",
@@ -1535,7 +1546,11 @@
         "automatable": "yes",
         "technical_impact": "partial"
       },
-      "description": "uhttpd is a small HTTP server. Prior to commit f6c2fcfa539de49ddf6de8f805110c8804602e98, client_parse_header in client.c imposes neither a header-count limit nor a cumulative-header-byte budget before blobmsg_add_string appends headers to the heap-backed cl->hdr buffer. An unauthenticated attacker with network access to the service can keep concurrent requests in the header phase by streaming head"
+      "description": "uhttpd is a small HTTP server. Prior to commit f6c2fcfa539de49ddf6de8f805110c8804602e98, client_parse_header in client.c imposes neither a header-count limit nor a cumulative-header-byte budget before blobmsg_add_string appends headers to the heap-backed cl->hdr buffer. An unauthenticated attacker with network access to the service can keep concurrent requests in the header phase by streaming head",
+      "epss": {
+        "epss": 0.00684,
+        "percentile": 0.54279
+      }
     },
     {
       "cve_id": "CVE-2026-102347",
@@ -1560,7 +1575,11 @@
         "automatable": "no",
         "technical_impact": "partial"
       },
-      "description": "NextCRM is open-source customer relationship management (CRM) software. Prior to 0.18.0, MCP project tools in lib/mcp/tools/projects.ts incorrectly use the read-like userBoardWhere() predicate, including sharedWith, to authorize board writes, and omit parent board or task authorization for several section, task, comment, and document-link operations. A low-privileged authenticated user with an MCP"
+      "description": "NextCRM is open-source customer relationship management (CRM) software. Prior to 0.18.0, MCP project tools in lib/mcp/tools/projects.ts incorrectly use the read-like userBoardWhere() predicate, including sharedWith, to authorize board writes, and omit parent board or task authorization for several section, task, comment, and document-link operations. A low-privileged authenticated user with an MCP",
+      "epss": {
+        "epss": 0.00403,
+        "percentile": 0.36604
+      }
     },
     {
       "cve_id": "CVE-2026-102343",
@@ -1586,7 +1605,11 @@
         "automatable": "no",
         "technical_impact": "total"
       },
-      "description": "chrome-devtools-axi is an AXI-compliant wrapper for chrome-devtools-mcp. Prior to 0.1.27, the persistent loopback HTTP bridge in src/bridge.ts exposes Chrome DevTools Protocol tools without authentication or Host or Origin validation. createBridgeServer forwards requests directly to handleBridgeRequest, which routes by method and path; GET /health and GET /tools are unprotected, and POST /call rea"
+      "description": "chrome-devtools-axi is an AXI-compliant wrapper for chrome-devtools-mcp. Prior to 0.1.27, the persistent loopback HTTP bridge in src/bridge.ts exposes Chrome DevTools Protocol tools without authentication or Host or Origin validation. createBridgeServer forwards requests directly to handleBridgeRequest, which routes by method and path; GET /health and GET /tools are unprotected, and POST /call rea",
+      "epss": {
+        "epss": 0.00489,
+        "percentile": 0.43739
+      }
     },
     {
       "cve_id": "CVE-2026-86021",
@@ -1609,7 +1632,11 @@
         "automatable": "no",
         "technical_impact": "partial"
       },
-      "description": "Receipt Wrangler is an application for managing receipts. Prior to 7.1.0, POST /api/group/ accepts an unsanitized group name that internal/utils/files.go incorporates into a storage path using filepath.Join. Relative traversal components can move the group directory outside the data directory. Any authenticated account with app.groups.create, granted to the default Legacy User role, can create dir"
+      "description": "Receipt Wrangler is an application for managing receipts. Prior to 7.1.0, POST /api/group/ accepts an unsanitized group name that internal/utils/files.go incorporates into a storage path using filepath.Join. Relative traversal components can move the group directory outside the data directory. Any authenticated account with app.groups.create, granted to the default Legacy User role, can create dir",
+      "epss": {
+        "epss": 0.01105,
+        "percentile": 0.67342
+      }
     },
     {
       "cve_id": "CVE-2026-137010",
@@ -1632,7 +1659,11 @@
         "automatable": "no",
         "technical_impact": "partial"
       },
-      "description": "Hestia Control Panel is a lightweight and powerful control panel for the modern web. From 1.6.0 until 1.9.8, web/inc/main.php initializes a missing $_SESSION[\"look\"] value to an empty string, making the !isset branch in web/edit/user/index.php unreachable while the alternate impersonation branch is also false in a normal administrator session. A non-ROOT_USER administrator can consequently open an"
+      "description": "Hestia Control Panel is a lightweight and powerful control panel for the modern web. From 1.6.0 until 1.9.8, web/inc/main.php initializes a missing $_SESSION[\"look\"] value to an empty string, making the !isset branch in web/edit/user/index.php unreachable while the alternate impersonation branch is also false in a normal administrator session. A non-ROOT_USER administrator can consequently open an",
+      "epss": {
+        "epss": 0.00912,
+        "percentile": 0.61721
+      }
     },
     {
       "cve_id": "CVE-2026-84982",
@@ -1655,7 +1686,11 @@
         "automatable": "no",
         "technical_impact": "total"
       },
-      "description": "Hestia Control Panel is a lightweight and powerful control panel for the modern web. Prior to 1.9.7, the HestiaCP web/edit/server/hestiaweb/index.php authorization condition combines a non-admin check with an undefined ROOT_USER comparison, causing the rejection branch to remain false for low-privilege authenticated users. An attacker can submit the panel crontab form and add a privileged schedule"
+      "description": "Hestia Control Panel is a lightweight and powerful control panel for the modern web. Prior to 1.9.7, the HestiaCP web/edit/server/hestiaweb/index.php authorization condition combines a non-admin check with an undefined ROOT_USER comparison, causing the rejection branch to remain false for low-privilege authenticated users. An attacker can submit the panel crontab form and add a privileged schedule",
+      "epss": {
+        "epss": 0.00938,
+        "percentile": 0.6254
+      }
     },
     {
       "cve_id": "CVE-2026-150359",
@@ -1678,7 +1713,11 @@
         "automatable": "no",
         "technical_impact": "partial"
       },
-      "description": "freeDiameter 1.1.0 before 2.0.1 contains a stack-based buffer over-read in the app_radgw auth_diam_ans() function when formatting the Error-Reporting-Host AVP. A Diameter server or agent can send an Error-Reporting-Host value of 233 bytes or more to leak stack memory into RADIUS Reply-Message attributes or crash the daemon."
+      "description": "freeDiameter 1.1.0 before 2.0.1 contains a stack-based buffer over-read in the app_radgw auth_diam_ans() function when formatting the Error-Reporting-Host AVP. A Diameter server or agent can send an Error-Reporting-Host value of 233 bytes or more to leak stack memory into RADIUS Reply-Message attributes or crash the daemon.",
+      "epss": {
+        "epss": 0.00942,
+        "percentile": 0.6265
+      }
     },
     {
       "cve_id": "CVE-2026-150459",
@@ -1701,7 +1740,11 @@
         "automatable": "no",
         "technical_impact": "partial"
       },
-      "description": "TurboGears tg2 through 2.5.1 contains an eval injection vulnerability in the TGFlash JavaScript flash renderer in tg/flash.py, which passes the unsigned webflash cookie to eval without validation. Attackers able to set cookies for the application origin, such as via cookie tossing from a sibling subdomain, can run script on pages rendering flash messages."
+      "description": "TurboGears tg2 through 2.5.1 contains an eval injection vulnerability in the TGFlash JavaScript flash renderer in tg/flash.py, which passes the unsigned webflash cookie to eval without validation. Attackers able to set cookies for the application origin, such as via cookie tossing from a sibling subdomain, can run script on pages rendering flash messages.",
+      "epss": {
+        "epss": 0.00466,
+        "percentile": 0.42119
+      }
     },
     {
       "cve_id": "CVE-2026-84980",
@@ -1726,7 +1769,11 @@
         "automatable": "no",
         "technical_impact": "total"
       },
-      "description": "Hestia Control Panel is a lightweight and powerful control panel for the modern web. Prior to 1.9.7, an authenticated HestiaCP user can place shell metacharacters in backup restore parameters handled by web/schedule/restore/index.php. bin/v-schedule-user-restore wraps the already shell-quoted values in an additional layer of single quotes when writing the restore command to the root-executed $HEST"
+      "description": "Hestia Control Panel is a lightweight and powerful control panel for the modern web. Prior to 1.9.7, an authenticated HestiaCP user can place shell metacharacters in backup restore parameters handled by web/schedule/restore/index.php. bin/v-schedule-user-restore wraps the already shell-quoted values in an additional layer of single quotes when writing the restore command to the root-executed $HEST",
+      "epss": {
+        "epss": 0.01329,
+        "percentile": 0.72445
+      }
     },
     {
       "cve_id": "CVE-2026-150295",
@@ -1749,7 +1796,11 @@
         "automatable": "no",
         "technical_impact": "partial"
       },
-      "description": "WWBN AVideo before 29.10.0 contains a cross-site request forgery vulnerability in CSRF-exempted encoder endpoints because useVideoHashOrLogin() falls back to session cookie authentication. Attackers can lure logged-in uploaders to submit cross-origin POSTs to aVideoEncoderNotifyIsDone.json.php or aVideoEncoderReceiveImage.json.php, activating draft videos, deleting source files, or replacing thumb"
+      "description": "WWBN AVideo before 29.10.0 contains a cross-site request forgery vulnerability in CSRF-exempted encoder endpoints because useVideoHashOrLogin() falls back to session cookie authentication. Attackers can lure logged-in uploaders to submit cross-origin POSTs to aVideoEncoderNotifyIsDone.json.php or aVideoEncoderReceiveImage.json.php, activating draft videos, deleting source files, or replacing thumb",
+      "epss": {
+        "epss": 0.00284,
+        "percentile": 0.22273
+      }
     },
     {
       "cve_id": "CVE-2026-150303",
@@ -1772,7 +1823,11 @@
         "automatable": "no",
         "technical_impact": "partial"
       },
-      "description": "Actix-http before 3.21.1 contains an HTTP request smuggling vulnerability in the read_trailer function of chunked.rs that accepts bare LF-terminated trailer lines instead of requiring CRLF. Attackers can pipeline a request after a bare-LF trailer line behind a lenient proxy, desynchronizing framing to poison caches or bypass front-end access controls."
+      "description": "Actix-http before 3.21.1 contains an HTTP request smuggling vulnerability in the read_trailer function of chunked.rs that accepts bare LF-terminated trailer lines instead of requiring CRLF. Attackers can pipeline a request after a bare-LF trailer line behind a lenient proxy, desynchronizing framing to poison caches or bypass front-end access controls.",
+      "epss": {
+        "epss": 0.00642,
+        "percentile": 0.52489
+      }
     },
     {
       "cve_id": "CVE-2026-150307",
@@ -1795,7 +1850,11 @@
         "automatable": "no",
         "technical_impact": "partial"
       },
-      "description": "Nezha before 2.8.0 contains an observable response discrepancy vulnerability that allows authenticated RoleMember users to enumerate other tenants' server IDs, including servers marked hide_for_guest. Attackers can probe the terminal, file manager, server edit, batch-delete, NAT and server-group endpoints to distinguish unknown from foreign IDs and track agent online state."
+      "description": "Nezha before 2.8.0 contains an observable response discrepancy vulnerability that allows authenticated RoleMember users to enumerate other tenants' server IDs, including servers marked hide_for_guest. Attackers can probe the terminal, file manager, server edit, batch-delete, NAT and server-group endpoints to distinguish unknown from foreign IDs and track agent online state.",
+      "epss": {
+        "epss": 0.00622,
+        "percentile": 0.5153
+      }
     },
     {
       "cve_id": "CVE-2026-150355",
@@ -1818,7 +1877,11 @@
         "automatable": "no",
         "technical_impact": "partial"
       },
-      "description": "pyLoad before 0.5.0b3.dev103 contains a newline injection vulnerability in /json/save_config that allows non-admin users with SETTINGS permission to overwrite admin-only configuration options. Attackers can embed newlines and forged section headers in the webui.theme value so pyload.cfg reloads attacker-chosen storage_folder or reconnect.script values after restart."
+      "description": "pyLoad before 0.5.0b3.dev103 contains a newline injection vulnerability in /json/save_config that allows non-admin users with SETTINGS permission to overwrite admin-only configuration options. Attackers can embed newlines and forged section headers in the webui.theme value so pyload.cfg reloads attacker-chosen storage_folder or reconnect.script values after restart.",
+      "epss": {
+        "epss": 0.00666,
+        "percentile": 0.53528
+      }
     },
     {
       "cve_id": "CVE-2026-85735",
@@ -1843,7 +1906,11 @@
         "automatable": "no",
         "technical_impact": "total"
       },
-      "description": "mcp-shell-server provides an MCP server for allowlisted shell command execution with argument validation and audit logging. Prior to 1.1.2, the Git-specific policy in src/mcp_shell_server/command_validator.py rejects only selected execution-capable git -c configuration keys, allowing other keys such as core.fsmonitor and diff.external to launch external commands. When git is permitted by ALLOW_COM"
+      "description": "mcp-shell-server provides an MCP server for allowlisted shell command execution with argument validation and audit logging. Prior to 1.1.2, the Git-specific policy in src/mcp_shell_server/command_validator.py rejects only selected execution-capable git -c configuration keys, allowing other keys such as core.fsmonitor and diff.external to launch external commands. When git is permitted by ALLOW_COM",
+      "epss": {
+        "epss": 0.01182,
+        "percentile": 0.69253
+      }
     },
     {
       "cve_id": "CVE-2026-150203",
@@ -1866,7 +1933,11 @@
         "automatable": "no",
         "technical_impact": "partial"
       },
-      "description": "Avo before 3.35.7 and 4.0.0.beta.1 before 4.5.11 contains an uncontrolled resource consumption vulnerability that allows authenticated users to exhaust server resources via an unbounded per_page parameter. Attackers can request resource index or association tables with huge per_page values, persisted in cookie or session, forcing full-table rendering that exhausts memory or request time."
+      "description": "Avo before 3.35.7 and 4.0.0.beta.1 before 4.5.11 contains an uncontrolled resource consumption vulnerability that allows authenticated users to exhaust server resources via an unbounded per_page parameter. Attackers can request resource index or association tables with huge per_page values, persisted in cookie or session, forcing full-table rendering that exhausts memory or request time.",
+      "epss": {
+        "epss": 0.01053,
+        "percentile": 0.6591
+      }
     },
     {
       "cve_id": "CVE-2026-150205",
@@ -1889,7 +1960,11 @@
         "automatable": "yes",
         "technical_impact": "partial"
       },
-      "description": "Tinyhttp @tinyhttp/res before 2.3.3 and @tinyhttp/app before 3.0.19 contain a path traversal vulnerability in res.download() because path.resolve() runs before the sendFile() '..' check. Unauthenticated remote attackers can supply '../' or '%2e%2e%2f' sequences in request values concatenated into download() paths to read arbitrary server-readable files."
+      "description": "Tinyhttp @tinyhttp/res before 2.3.3 and @tinyhttp/app before 3.0.19 contain a path traversal vulnerability in res.download() because path.resolve() runs before the sendFile() '..' check. Unauthenticated remote attackers can supply '../' or '%2e%2e%2f' sequences in request values concatenated into download() paths to read arbitrary server-readable files.",
+      "epss": {
+        "epss": 0.01506,
+        "percentile": 0.75656
+      }
     },
     {
       "cve_id": "CVE-2026-150008",
@@ -1912,7 +1987,11 @@
         "automatable": "no",
         "technical_impact": "partial"
       },
-      "description": "Open5GS through 2.8.0 contains a use-after-free vulnerability in the PCF that allows SBI network function peers to corrupt PCF memory by answering requests after session removal. A UDR peer delaying nudr-dr sm-data replies past pcf_sess_remove() triggers an 8-byte write into freed session memory, corrupting transaction lists and terminating the PCF."
+      "description": "Open5GS through 2.8.0 contains a use-after-free vulnerability in the PCF that allows SBI network function peers to corrupt PCF memory by answering requests after session removal. A UDR peer delaying nudr-dr sm-data replies past pcf_sess_remove() triggers an 8-byte write into freed session memory, corrupting transaction lists and terminating the PCF.",
+      "epss": {
+        "epss": 0.00771,
+        "percentile": 0.57395
+      }
     },
     {
       "cve_id": "CVE-2026-150131",
@@ -1935,7 +2014,11 @@
         "automatable": "no",
         "technical_impact": "partial"
       },
-      "description": "GLPI 11.0.0 through 11.0.14 and 12.0.0 through 12.0.3 contains a missing authorization vulnerability in the form destination 'Supervisor of the user who filled the form' actor strategy. Authenticated Self-Service users can post an arbitrary delegation_users_id to SubmitAnswerController to make another user's supervisor the ticket requester or observer, triggering notifications, SLAs and approvals."
+      "description": "GLPI 11.0.0 through 11.0.14 and 12.0.0 through 12.0.3 contains a missing authorization vulnerability in the form destination 'Supervisor of the user who filled the form' actor strategy. Authenticated Self-Service users can post an arbitrary delegation_users_id to SubmitAnswerController to make another user's supervisor the ticket requester or observer, triggering notifications, SLAs and approvals.",
+      "epss": {
+        "epss": 0.00676,
+        "percentile": 0.53969
+      }
     },
     {
       "cve_id": "CVE-2026-150133",
@@ -1958,7 +2041,11 @@
         "automatable": "no",
         "technical_impact": "partial"
       },
-      "description": "libcaca through 0.99.beta20 contains an integer overflow vulnerability in import_caca() in caca/codec/import.c that allows attackers to trigger an out-of-bounds read via crafted .caca files. Attackers can supply frame dimensions whose 32-bit width * height * 8 product wraps to zero, crashing applications or disclosing memory through exported canvases."
+      "description": "libcaca through 0.99.beta20 contains an integer overflow vulnerability in import_caca() in caca/codec/import.c that allows attackers to trigger an out-of-bounds read via crafted .caca files. Attackers can supply frame dimensions whose 32-bit width * height * 8 product wraps to zero, crashing applications or disclosing memory through exported canvases.",
+      "epss": {
+        "epss": 0.00469,
+        "percentile": 0.42334
+      }
     },
     {
       "cve_id": "CVE-2026-150137",
@@ -1981,7 +2068,11 @@
         "automatable": "no",
         "technical_impact": "partial"
       },
-      "description": "CESNET libnetconf2 2.0.1 through 4.6.4 contains a type confusion vulnerability in nc_server_recv_hello_io() and nc_client_recv_hello_io() that allows heap out-of-bounds reads by never validating the hello root element. Authenticated SSH clients can send a known data tree such as yang-library on the netconf subsystem to crash the server, and malicious servers can crash connecting clients."
+      "description": "CESNET libnetconf2 2.0.1 through 4.6.4 contains a type confusion vulnerability in nc_server_recv_hello_io() and nc_client_recv_hello_io() that allows heap out-of-bounds reads by never validating the hello root element. Authenticated SSH clients can send a known data tree such as yang-library on the netconf subsystem to crash the server, and malicious servers can crash connecting clients.",
+      "epss": {
+        "epss": 0.01103,
+        "percentile": 0.67273
+      }
     },
     {
       "cve_id": "CVE-2026-22667",
@@ -2004,7 +2095,11 @@
         "automatable": "no",
         "technical_impact": "total"
       },
-      "description": "Iocharger firmware before 20261027 contains an unauthenticated OS command injection vulnerability in the Bluetooth LE user registration handler on factory-default chargers. Attackers within Bluetooth range can register with crafted account details to execute commands as root and steal OCPP backend credentials to impersonate the charger."
+      "description": "Iocharger firmware before 20261027 contains an unauthenticated OS command injection vulnerability in the Bluetooth LE user registration handler on factory-default chargers. Attackers within Bluetooth range can register with crafted account details to execute commands as root and steal OCPP backend credentials to impersonate the charger.",
+      "epss": {
+        "epss": 0.04664,
+        "percentile": 0.92201
+      }
     },
     {
       "cve_id": "CVE-2026-22671",
@@ -2027,7 +2122,11 @@
         "automatable": "no",
         "technical_impact": "total"
       },
-      "description": "Iocharger firmware before 20261027 contains a path traversal vulnerability that allows authenticated Bluetooth users to write arbitrary files by supplying crafted upload filenames. Attackers within Bluetooth range can register as administrator on factory-default chargers, then overwrite scripts or binaries to execute commands or render the device inoperable."
+      "description": "Iocharger firmware before 20261027 contains a path traversal vulnerability that allows authenticated Bluetooth users to write arbitrary files by supplying crafted upload filenames. Attackers within Bluetooth range can register as administrator on factory-default chargers, then overwrite scripts or binaries to execute commands or render the device inoperable.",
+      "epss": {
+        "epss": 0.01402,
+        "percentile": 0.73885
+      }
     },
     {
       "cve_id": "CVE-2026-56107",
@@ -2050,7 +2149,11 @@
         "automatable": "no",
         "technical_impact": "partial"
       },
-      "description": "Iocharger firmware before 20261027 contains a missing authentication vulnerability that allows unauthenticated network attackers to enable the ctrl202 manufacturing test mode via a crafted UDP message. Attackers on the charger network or default Wi-Fi hotspot can control power relays, protective earth, cable lock, Control Pilot, and energy meter values, endangering vehicles and users."
+      "description": "Iocharger firmware before 20261027 contains a missing authentication vulnerability that allows unauthenticated network attackers to enable the ctrl202 manufacturing test mode via a crafted UDP message. Attackers on the charger network or default Wi-Fi hotspot can control power relays, protective earth, cable lock, Control Pilot, and energy meter values, endangering vehicles and users.",
+      "epss": {
+        "epss": 0.0164,
+        "percentile": 0.77612
+      }
     },
     {
       "cve_id": "CVE-2026-126983",
@@ -2073,7 +2176,11 @@
         "automatable": "no",
         "technical_impact": "total"
       },
-      "description": "A **nonce reuse** flaw has been found in the smb2_signing_calc_signature() function in libcli/smb/smb2_signing.c of SMB3 signing in the **Samba** package. AES-128-GMAC builds its signature nonce from the SMB message id. Those ids are unique on one connection and start again when the session is bound to another connection, while the binding exchange stays on the existing session's signing key. The "
+      "description": "A **nonce reuse** flaw has been found in the smb2_signing_calc_signature() function in libcli/smb/smb2_signing.c of SMB3 signing in the **Samba** package. AES-128-GMAC builds its signature nonce from the SMB message id. Those ids are unique on one connection and start again when the session is bound to another connection, while the binding exchange stays on the existing session's signing key. The ",
+      "epss": {
+        "epss": 0.00809,
+        "percentile": 0.58587
+      }
     },
     {
       "cve_id": "CVE-2026-149952",
@@ -2098,8 +2205,8 @@
       },
       "description": "Pangolin 1.19.3 before 1.27.2 contains a missing authorization vulnerability in the /rdp, /ssh and /vnc browser gateway pages that trusts the client-supplied p-host header. Unauthenticated attackers who know a resource's domain can request the /rdp page with p-host set to it to obtain the decrypted gateway authToken, internal IP and port.",
       "epss": {
-        "epss": 0.0079,
-        "percentile": 0.57986
+        "epss": 0.01187,
+        "percentile": 0.69376
       }
     },
     {
@@ -2125,8 +2232,8 @@
       },
       "description": "aiortc before 1.17.0 contains an infinite loop vulnerability in decode_params() that allows remote WebRTC peers to exhaust memory by sending zero-length SCTP chunk parameters. Attackers completing the DTLS handshake can send a single INIT or RE-CONFIG packet with a zero-length parameter to block the asyncio event loop and deny service to all connections.",
       "epss": {
-        "epss": 0.00833,
-        "percentile": 0.59314
+        "epss": 0.0116,
+        "percentile": 0.68651
       }
     },
     {
@@ -2152,8 +2259,8 @@
       },
       "description": "Exarch 0.2.4 before 0.8.0 contains a link following vulnerability in TAR and ZIP extraction because DirCache::ensure_dir() trusts pre-existing directory symlinks and skips path canonicalization. Attackers can supply archives with a directory entry and nested file matching an existing destination symlink to write or replace files outside the extraction root.",
       "epss": {
-        "epss": 0.00697,
-        "percentile": 0.54782
+        "epss": 0.00865,
+        "percentile": 0.60311
       }
     },
     {
@@ -2179,8 +2286,8 @@
       },
       "description": "ProjectSend 2.5.0 before 2.8.0 contains a missing authorization vulnerability that allows authenticated client users to access and revoke staff-created public share links on files they uploaded. Clients with edit_files but without upload_public can read the /s/{token} bearer URL from GET /my-files/{file}/edit to distribute it, or call DELETE /share-links/{shareLink} to cut off intended recipients.",
       "epss": {
-        "epss": 0.00539,
-        "percentile": 0.4706
+        "epss": 0.00651,
+        "percentile": 0.52898
       }
     },
     {
@@ -2206,8 +2313,8 @@
       },
       "description": "Semaphore UI before 2.19.20 contains an authorization bypass vulnerability that allows authenticated Manager-role users to hijack other projects' template vault bindings by supplying foreign binding IDs. Attackers can send POST /api/project/{project_id}/templates or update their own templates with another project's vault binding ID, moving it into their template and removing it from the victim's.",
       "epss": {
-        "epss": 0.00717,
-        "percentile": 0.55514
+        "epss": 0.00856,
+        "percentile": 0.60065
       }
     },
     {
@@ -2233,8 +2340,8 @@
       },
       "description": "AdventureLog 0.12.1 before 0.14.0 contains an improper authentication vulnerability that allows deactivated users to keep authenticating because APIKey.authenticate() skips the is_active check. Deactivated users can present API keys issued before deactivation to read and modify account data through IsAuthenticated-protected API views and create replacement keys.",
       "epss": {
-        "epss": 0.00664,
-        "percentile": 0.53452
+        "epss": 0.00771,
+        "percentile": 0.57384
       }
     },
     {
@@ -2260,8 +2367,8 @@
       },
       "description": "Pangolin before 1.27.0 contains an incorrect authorization vulnerability in createTarget() and updateTarget() that fails to verify the supplied site belongs to the resource's organization. Attackers holding an API key with target creation rights can bind a resource to another organization's site via PUT /v1/resource/:resourceId/target, routing traffic through its tunnel to reach private hosts.",
       "epss": {
-        "epss": 0.0069,
-        "percentile": 0.54545
+        "epss": 0.00785,
+        "percentile": 0.57838
       }
     },
     {
@@ -2287,8 +2394,8 @@
       },
       "description": "Ryot before 10.6.0 contains a server-side request forgery vulnerability that allows authenticated users to make the server send requests by supplying an unchecked notification platform base_url. Attackers, including self-registered accounts, can create a Discord notification platform targeting loopback or internal addresses and invoke the testUserNotificationPlatforms mutation to send blind POST r",
       "epss": {
-        "epss": 0.00469,
-        "percentile": 0.42301
+        "epss": 0.00595,
+        "percentile": 0.50079
       }
     },
     {
@@ -2314,8 +2421,8 @@
       },
       "description": "LibrePhotos 1.5.0 before 1.6.0 contains an incorrect authorization vulnerability in the GET /api/sync/photos/ endpoint that exposes withheld photo metadata to share recipients. Authenticated users directly shared a photo can read GPS coordinates, search location, rating and favorite status despite restrictive library shares, and keep receiving hidden or trashed photo metadata.",
       "epss": {
-        "epss": 0.00501,
-        "percentile": 0.44614
+        "epss": 0.00692,
+        "percentile": 0.54586
       }
     },
     {
@@ -2341,8 +2448,8 @@
       },
       "description": "AdventureLog before 0.14.0 contains an authorization bypass vulnerability in ItineraryViewSet.create() that allows authenticated attackers to modify other users' collections by supplying a foreign collection id to POST /api/itinerary/. Attackers can insert itinerary items into another user's collection and pass a numeric content_type id to skip permission checks and link records they do not own.",
       "epss": {
-        "epss": 0.00455,
-        "percentile": 0.41266
+        "epss": 0.00518,
+        "percentile": 0.45669
       }
     },
     {
@@ -2368,8 +2475,8 @@
       },
       "description": "gptme before 0.38.0 contains a stored cross-site scripting vulnerability in the GET /api/v2/conversations/<id>/files/<path> endpoint, which serves workspace files inline without a sandboxing Content-Security-Policy. Attackers who place HTML or SVG files into a conversation workspace can execute script on the server origin when users open them, calling protected /api/ routes with the gptme_auth coo",
       "epss": {
-        "epss": 0.00461,
-        "percentile": 0.4174
+        "epss": 0.00548,
+        "percentile": 0.47524
       }
     },
     {
@@ -2395,8 +2502,8 @@
       },
       "description": "Worklenz before 3.4.1 contains an authorization bypass vulnerability in the GET /api/v1/task-comments/download endpoint that lacks task access middleware and project access checks. Authenticated team members or guests who know an attachment UUID can obtain presigned download URLs to read task comment attachments from private projects.",
       "epss": {
-        "epss": 0.00538,
-        "percentile": 0.4696
+        "epss": 0.00743,
+        "percentile": 0.56437
       }
     },
     {
@@ -2422,8 +2529,8 @@
       },
       "description": "Modoboa before 2.13.0 contains an incorrect authorization vulnerability in the quarantine mark_selection API that allows domain administrators or resellers to train the global SpamAssassin Bayesian database. Attackers can POST to /api/v2/amavis/quarantine/mark_selection/ with database set to global or omitted to alter spam filtering for other hosted domains.",
       "epss": {
-        "epss": 0.00519,
-        "percentile": 0.45742
+        "epss": 0.00687,
+        "percentile": 0.54425
       }
     },
     {
@@ -2449,8 +2556,8 @@
       },
       "description": "Worklenz before 3.4.3 contains an authorization bypass vulnerability that allows authenticated guests to modify or delete tasks because verifyBulkTaskAccess ignores guest roles and project membership. Attackers who know a task UUID can call PUT /api/v1/tasks/bulk/start-date or /api/v1/tasks/bulk/delete to alter or permanently delete tasks in uninvited same-team projects.",
       "epss": {
-        "epss": 0.0062,
-        "percentile": 0.51437
+        "epss": 0.00706,
+        "percentile": 0.55086
       }
     },
     {
@@ -2479,7 +2586,7 @@
       "description": "deja-vu is a local memory and search tool for coding-agent session histories. Prior to 0.13.0, backupOnce and writeIfChanged in cmd/deja/install.go create credentials-bearing agent configuration backups and new configuration files with mode 0644, allowing other local users on multi-user Unix systems to read secrets stored in MCP environment blocks. Separately, resumeCommand, runResume, and formatR",
       "epss": {
         "epss": 0.00346,
-        "percentile": 0.30033
+        "percentile": 0.30004
       }
     }
   ],
@@ -2512,6 +2619,33 @@
       }
     },
     {
+      "cve_id": "CVE-2026-105519",
+      "state": "PUBLISHED",
+      "assigner": "microsoft",
+      "date_published": "2026-12-10T19:17:29.320Z",
+      "vendor": "Microsoft",
+      "product": "Microsoft Visual Studio 2017 version 15.9",
+      "cvss": {
+        "version": "cvssV3_1",
+        "score": 8.1,
+        "severity": "HIGH",
+        "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:H/E:F/RL:O/RC:C"
+      },
+      "cwe": [
+        "CWE-41"
+      ],
+      "ssvc": {
+        "exploitation": "active",
+        "automatable": "no",
+        "technical_impact": "total"
+      },
+      "description": "Improper resolution of path equivalence in Microsoft Internet Information Services allows an unauthorized attacker to execute code over a network.",
+      "epss": {
+        "epss": 0.55467,
+        "percentile": 0.99101
+      }
+    },
+    {
       "cve_id": "CVE-2026-145693",
       "state": "PUBLISHED",
       "assigner": "microsoft",
@@ -2535,7 +2669,7 @@
       "description": "Improper neutralization of input during web page generation ('cross-site scripting') in Microsoft Exchange Server allows an unauthorized attacker to perform spoofing over a network.",
       "epss": {
         "epss": 0.23785,
-        "percentile": 0.97943
+        "percentile": 0.97946
       }
     },
     {
@@ -2568,7 +2702,7 @@
       "description": "GeoServer is an open source server that allows users to share and edit geospatial data. Prior to versions 2.27.7, 2.28.6, and 3.0.2, GeoServer's remember-me cookie signature used the key from the rememberMeService section of security/config.xml, and the release data directory supplied the predictable value geoserver. GeoServerTokenBasedRememberMeServices signed the user name, expiration time, and ",
       "epss": {
         "epss": 0.21634,
-        "percentile": 0.97765
+        "percentile": 0.97769
       }
     },
     {
@@ -2595,7 +2729,7 @@
       "description": "Out-of-bounds read in Windows HTTP.sys allows an unauthorized attacker to disclose information over a network.",
       "epss": {
         "epss": 0.12928,
-        "percentile": 0.96536
+        "percentile": 0.96541
       }
     },
     {
@@ -2622,7 +2756,7 @@
       "description": "When BIG-IP APM is provisioned and a Virtual Desktop Infrastructure (VDI) profile is configured, undisclosed requests may lead to remote code execution (RCE). \n\nImpact:\nAn unauthenticated remote attacker can make the Traffic Management Microkernel (TMM) run attacker-supplied code. There is no control plane exposure; this is a data plane issue only.\n\n\n\n\nNote: Software versions which have reached En",
       "epss": {
         "epss": 0.1246,
-        "percentile": 0.96446
+        "percentile": 0.9645
       }
     },
     {
@@ -2649,7 +2783,7 @@
       "description": "Deserialization of untrusted data in Microsoft Office SharePoint allows an unauthorized attacker to execute code over a network.",
       "epss": {
         "epss": 0.10783,
-        "percentile": 0.96076
+        "percentile": 0.96081
       }
     }
   ]
