@@ -1,11 +1,11 @@
-# Reporte semanal de vulnerabilidades — 2026-12-06 a 2026-12-12
+# Reporte semanal de vulnerabilidades — 2026-12-07 a 2026-12-13
 
 ## Resumen
 
 - KEV agregadas: **12** (catálogo total: 1826; ransomware conocido: 1)
-- CVE nuevos publicados: **6282** (rechazados: 44; registros actualizados: 6583)
-- Por severidad CVSS: {'HIGH': 2754, 'MEDIUM': 2227, 'LOW': 189, 'CRITICAL': 517, 'SIN_CVSS': 595}  — con CVSS: 90.5%
-- SSVC (CISA ADP) explotación PoC/activa: 439; automatizable + impacto total: 189
+- CVE nuevos publicados: **5892** (rechazados: 43; registros actualizados: 6751)
+- Por severidad CVSS: {'MEDIUM': 2230, 'LOW': 187, 'SIN_CVSS': 327, 'HIGH': 2643, 'CRITICAL': 505}  — con CVSS: 94.5%
+- SSVC (CISA ADP) explotación PoC/activa: 419; automatizable + impacto total: 180
 - EPSS ≥ 10%: 7
 
 ## KEV agregadas en la semana
@@ -41,11 +41,6 @@
 | CVE-2026-129560 | 10 | Hitachi | JP1/IT Desktop Management 2 - Manager | CWE-73 | none |
 | CVE-2026-129561 | 10 | Hitachi | JP1/IT Desktop Management 2 - Manager | CWE-89 | none |
 | CVE-2026-130526 | 10 | Adobe | ColdFusion 2025 | CWE-611 | none |
-| CVE-2026-145767 | 10 | Edimax | BR-6288ACL | CWE-74,CWE-77 | poc |
-| CVE-2026-145768 | 10 | Edimax | BR-6288ACL | CWE-77,CWE-78 | poc |
-| CVE-2026-145769 | 10 | Edimax | BR-6288ACL | CWE-77,CWE-78 | poc |
-| CVE-2026-145770 | 10 | Edimax | BR-6288ACL | CWE-74,CWE-77 | poc |
-| CVE-2026-145771 | 10 | Edimax | BR-6288ACL | CWE-77,CWE-78 | poc |
 | CVE-2026-145858 | 10 | Edimax | BR-6288ACL | CWE-77,CWE-78 | poc |
 | CVE-2026-145892 | 10 | D-Link | DCS-6501LH | CWE-119,CWE-121 | poc |
 | CVE-2026-145893 | 10 | D-Link | DCS-6501LH | CWE-119,CWE-121 | poc |
@@ -69,30 +64,35 @@
 | CVE-2026-107473 | 9.9 | Hitachi | JP1/Integrated Management 3 - Manager | CWE-918 | none |
 | CVE-2026-114765 | 9.9 | Hitachi | Hitachi Advanced Database | CWE-787 | none |
 | CVE-2026-124957 | 9.9 | Red Hat | Migration Toolkit for Virtualization | CWE-863 |  |
+| CVE-2026-125938 | 9.9 | Sungrow | Logger1000A | CWE-321 |  |
+| CVE-2026-128839 | 9.9 | Unknown | Sirat Demo Importer | CWE-94 | none |
+| CVE-2026-130877 | 9.9 | Red Hat | External Secrets Operator for Red Hat Op | CWE-200 |  |
+| CVE-2026-133354 | 9.9 | Red Hat | Red Hat OpenShift Container Platform 5.0 | CWE-266 | none |
+| CVE-2026-136494 | 9.9 | DALIBO | PostgreSQL Anonymizer | CWE-250 |  |
 
 ## Top proveedores (CVE nuevos)
 
 - Microsoft: 1328
 - Google: 547
-- Linux: 356
 - Hitachi: 137
 - Adobe: 130
 - Mozilla: 124
-- Unknown: 122
+- Unknown: 114
 - Red Hat: 95
 - openemr: 88
-- MediaTek, Inc.: 79
+- n/d: 52
+- lxc: 48
 
 ## Top CWE
 
-- CWE-416: 563
-- CWE-79: 499
-- CWE-122: 393
-- CWE-862: 350
-- CWE-863: 303
-- CWE-125: 249
-- CWE-787: 183
-- CWE-22: 172
+- CWE-416: 549
+- CWE-79: 504
+- CWE-122: 390
+- CWE-862: 349
+- CWE-863: 302
+- CWE-125: 247
+- CWE-22: 171
+- CWE-787: 155
 - CWE-639: 152
 - CWE-200: 129
 
@@ -108,12 +108,12 @@
   "cvelist": {
     "ok": true,
     "source": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/deltaLog.json",
-    "fetched": 6326,
+    "fetched": 5935,
     "errors": 0
   },
   "epss": {
     "ok": true,
-    "scored": 6117
+    "scored": 5787
   }
 }
 ```
