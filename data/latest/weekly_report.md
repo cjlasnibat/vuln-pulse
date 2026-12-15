@@ -1,18 +1,17 @@
-# Reporte semanal de vulnerabilidades — 2026-12-07 a 2026-12-13
+# Reporte semanal de vulnerabilidades — 2026-12-09 a 2026-12-15
 
 ## Resumen
 
-- KEV agregadas: **12** (catálogo total: 1826; ransomware conocido: 1)
-- CVE nuevos publicados: **5892** (rechazados: 43; registros actualizados: 6751)
-- Por severidad CVSS: {'MEDIUM': 2230, 'LOW': 187, 'SIN_CVSS': 327, 'HIGH': 2643, 'CRITICAL': 505}  — con CVSS: 94.5%
-- SSVC (CISA ADP) explotación PoC/activa: 419; automatizable + impacto total: 180
-- EPSS ≥ 10%: 7
+- KEV agregadas: **11** (catálogo total: 1826; ransomware conocido: 1)
+- CVE nuevos publicados: **3377** (rechazados: 38; registros actualizados: 7524)
+- Por severidad CVSS: {'MEDIUM': 1394, 'HIGH': 1160, 'CRITICAL': 250, 'LOW': 151, 'SIN_CVSS': 422}  — con CVSS: 87.5%
+- SSVC (CISA ADP) explotación PoC/activa: 339; automatizable + impacto total: 77
+- EPSS ≥ 10%: 3
 
 ## KEV agregadas en la semana
 
 | Fecha | CVE | Proveedor / Producto | Vulnerabilidad | Vence (FCEB) | Ransomware |
 |---|---|---|---|---|---|
-| 2026-12-07 | CVE-2026-145693 | Microsoft Exchange Server | Microsoft Exchange Server Improper Neutralization of Input During Web Page Generation (Cross-site Scripting) Vulnerability | 2026-12-10 | Unknown |
 | 2026-12-09 | CVE-2026-23871 | Meta Platforms WhatsApp | Meta Platforms WhatsApp Improper Input Validation Vulnerability | 2026-12-23 | Unknown |
 | 2026-12-09 | CVE-2026-52910 | Linux Kernel | Linux Kernel BPF Reuseport Race Condition Vulnerability | 2026-12-12 | Unknown |
 | 2026-12-09 | CVE-2026-142748 | Microsoft .NET Framework | Microsoft .NET Framework Code Injection Vulnerability | 2026-12-12 | Known |
@@ -29,72 +28,72 @@
 
 | CVE | Score | Proveedor | Producto | CWE | SSVC expl. |
 |---|---|---|---|---|---|
-| CVE-2026-103934 | 10 | agentfront | enclave | CWE-693 | poc |
 | CVE-2026-118044 | 10 | Unknown | Black-Desk | CWE-89 | none |
-| CVE-2026-120164 | 10 | SAP_SE | SAP Kyma API Gateway | CWE-863 | none |
-| CVE-2026-120171 | 10 | SAP_SE | SAP Commerce Cloud (yForms) | CWE-494 | none |
-| CVE-2026-125690 | 10 | TeamViewer | Full Client |  | none |
-| CVE-2026-126124 | 10 | Ivanti | IT Service Management | CWE-502 | none |
-| CVE-2026-129311 | 10 | agentfront | enclave | CWE-693 | poc |
-| CVE-2026-129558 | 10 | Hitachi | JP1/IT Desktop Management 2 - Manager | CWE-121 | none |
-| CVE-2026-129559 | 10 | Hitachi | JP1/IT Desktop Management 2 - Manager | CWE-121 | none |
-| CVE-2026-129560 | 10 | Hitachi | JP1/IT Desktop Management 2 - Manager | CWE-73 | none |
-| CVE-2026-129561 | 10 | Hitachi | JP1/IT Desktop Management 2 - Manager | CWE-89 | none |
-| CVE-2026-130526 | 10 | Adobe | ColdFusion 2025 | CWE-611 | none |
-| CVE-2026-145858 | 10 | Edimax | BR-6288ACL | CWE-77,CWE-78 | poc |
-| CVE-2026-145892 | 10 | D-Link | DCS-6501LH | CWE-119,CWE-121 | poc |
-| CVE-2026-145893 | 10 | D-Link | DCS-6501LH | CWE-119,CWE-121 | poc |
-| CVE-2026-145894 | 10 | D-Link | DCS-6501LH | CWE-119,CWE-121 | poc |
-| CVE-2026-146731 | 10 | D-Link | DCS-931L | CWE-77,CWE-78 | poc |
-| CVE-2026-146998 | 10 | MISP | MISP | CWE-787 | none |
-| CVE-2026-147482 | 10 | ABUS | Secvest | CWE-119,CWE-121 | poc |
+| CVE-2026-13403 | 10 | Trellix | Trellix HX Console | CWE-918 |  |
 | CVE-2026-148955 | 10 | D-Link | DIR-2150 | CWE-77,CWE-78 | poc |
-| CVE-2026-149307 | 10 | D-Link | DIR-868L | CWE-77,CWE-78 |  |
+| CVE-2026-149307 | 10 | D-Link | DIR-868L | CWE-77,CWE-78 | poc |
 | CVE-2026-149308 | 10 | D-Link | DIR-868L | CWE-77,CWE-78 | poc |
 | CVE-2026-149309 | 10 | D-Link | DIR-868L | CWE-77,CWE-78 |  |
 | CVE-2026-150421 | 10 | WAVLINK | WL-WN570HA1-B | CWE-287,CWE-306 |  |
 | CVE-2026-150454 | 10 | NASA | Core Flight System | CWE-20 |  |
 | CVE-2026-150458 | 10 | BlackVue | K970X Plus | CWE-119,CWE-121 |  |
-| CVE-2026-85282 | 10 | agentfront | enclave | CWE-693,CWE-94 | none |
-| CVE-2026-85283 | 10 | agentfront | enclave | CWE-693,CWE-94 | none |
-| CVE-2026-96783 | 10 | dromara | MaxKey | CWE-321 | poc |
-| CVE-2026-96784 | 10 | dromara | MaxKey | CWE-287 | none |
+| CVE-2026-150795 | 10 | TOTOLINK | A950RG | CWE-119,CWE-121 |  |
+| CVE-2026-151104 | 10 | Fanvil | i16S | CWE-77,CWE-78 |  |
+| CVE-2026-151105 | 10 | Fanvil | V64 | CWE-77,CWE-78 |  |
+| CVE-2026-151106 | 10 | BlackVue | K970X Plus | CWE-119,CWE-121 | poc |
+| CVE-2026-151116 | 10 | TRENDnet | TEW-635BRM | CWE-119,CWE-787 |  |
+| CVE-2026-151118 | 10 | TRENDnet | TEW-635BRM | CWE-77,CWE-78 | poc |
+| CVE-2026-151156 | 10 | Ruijie | ReyeeOS | CWE-77,CWE-78 |  |
+| CVE-2026-151302 | 10 | Tenda | W18E | CWE-77,CWE-78 | poc |
+| CVE-2026-151568 | 10 | D-Link | DIR-505L | CWE-285,CWE-863 |  |
 | CVE-2026-96785 | 10 | dromara | MaxKey | CWE-287 |  |
-| CVE-2026-97388 | 10 | Sylius | PayPalPlugin | CWE-918 | none |
-| CVE-2026-107473 | 9.9 | Hitachi | JP1/Integrated Management 3 - Manager | CWE-918 | none |
-| CVE-2026-114765 | 9.9 | Hitachi | Hitachi Advanced Database | CWE-787 | none |
 | CVE-2026-124957 | 9.9 | Red Hat | Migration Toolkit for Virtualization | CWE-863 |  |
 | CVE-2026-125938 | 9.9 | Sungrow | Logger1000A | CWE-321 |  |
 | CVE-2026-128839 | 9.9 | Unknown | Sirat Demo Importer | CWE-94 | none |
 | CVE-2026-130877 | 9.9 | Red Hat | External Secrets Operator for Red Hat Op | CWE-200 |  |
-| CVE-2026-133354 | 9.9 | Red Hat | Red Hat OpenShift Container Platform 5.0 | CWE-266 | none |
 | CVE-2026-136494 | 9.9 | DALIBO | PostgreSQL Anonymizer | CWE-250 |  |
+| CVE-2026-136498 | 9.9 | DALIBO | PostgreSQL Anonymizer | CWE-427 |  |
+| CVE-2026-137009 | 9.9 | hestiacp | hestiacp | CWE-78,CWE-88 |  |
+| CVE-2026-144060 | 9.9 | Pdfcrowd Dev Team | Save as PDF | CWE-434 | none |
+| CVE-2026-150496 | 9.9 | Red Hat | OpenShift Lightspeed | CWE-269 |  |
+| CVE-2026-151681 | 9.9 | Red Hat | Self-service automation portal 2 | CWE-269 |  |
+| CVE-2026-28333 | 9.9 | SolarWinds | Web Help Desk | CWE-749 | none |
+| CVE-2026-62261 | 9.9 | OpenIdentityPlatform | OpenAM | CWE-693,CWE-913 | none |
+| CVE-2026-63631 | 9.9 | kubeflow | hub | CWE-668,CWE-862 | none |
+| CVE-2026-83824 | 9.9 | inex | IXP-Manager | CWE-1336,CWE-94 | none |
+| CVE-2026-84454 | 9.9 | PicPeak | picpeak | CWE-284 | none |
+| CVE-2026-84979 | 9.9 | hestiacp | hestiacp | CWE-78 |  |
+| CVE-2026-84981 | 9.9 | hestiacp | hestiacp | CWE-78,CWE-95 |  |
+| CVE-2026-84984 | 9.9 | hestiacp | hestiacp | CWE-78,CWE-94 | none |
+| CVE-2026-93415 | 9.9 | taylanbakircioglu | haproxy-openmanager | CWE-78,CWE-862 | none |
+| CVE-2025-8387 | 9.8 | PX-lab | Zombify | CWE-434 | none |
+| CVE-2026-116625 | 9.8 | dgamoni | LocateAndFilter | CWE-434 | none |
 
 ## Top proveedores (CVE nuevos)
 
-- Microsoft: 1328
-- Google: 547
-- Hitachi: 137
-- Adobe: 130
-- Mozilla: 124
+- Apple: 332
 - Unknown: 114
-- Red Hat: 95
+- Red Hat: 107
 - openemr: 88
-- n/d: 52
+- Apache Software Foundation: 66
+- n/d: 49
 - lxc: 48
+- BaaRai: 44
+- siyuan-note: 31
+- Drupal: 31
 
 ## Top CWE
 
-- CWE-416: 549
-- CWE-79: 504
-- CWE-122: 390
-- CWE-862: 349
-- CWE-863: 302
-- CWE-125: 247
-- CWE-22: 171
-- CWE-787: 155
-- CWE-639: 152
-- CWE-200: 129
+- CWE-79: 439
+- CWE-862: 243
+- CWE-863: 186
+- CWE-639: 129
+- CWE-22: 122
+- CWE-78: 108
+- CWE-918: 85
+- CWE-89: 76
+- CWE-94: 75
+- CWE-787: 73
 
 ## Estado de fuentes
 
@@ -108,12 +107,12 @@
   "cvelist": {
     "ok": true,
     "source": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/deltaLog.json",
-    "fetched": 5935,
+    "fetched": 3415,
     "errors": 0
   },
   "epss": {
     "ok": true,
-    "scored": 5787
+    "scored": 2497
   }
 }
 ```
