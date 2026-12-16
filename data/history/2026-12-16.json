@@ -9,53 +9,93 @@
   "kev": {
    "ok": true,
    "source": "https://raw.githubusercontent.com/cisagov/kev-data/main/known_exploited_vulnerabilities.json",
-   "catalogVersion": "2026.12.11"
+   "catalogVersion": "2026.12.16"
   },
   "cvelist": {
    "ok": true,
    "source": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/deltaLog.json",
-   "fetched": 3565,
+   "fetched": 4393,
    "errors": 0
   },
   "epss": {
    "ok": true,
-   "scored": 2615
+   "scored": 3713
   }
  },
  "kev": {
-  "catalog_version": "2026.12.11",
-  "catalog_total": 1826,
-  "added_7d": 5,
+  "catalog_version": "2026.12.16",
+  "catalog_total": 1849,
+  "added_7d": 28,
   "added_7d_ids": [
    "CVE-2026-136858",
    "CVE-2026-147577",
    "CVE-2026-0342",
    "CVE-2026-105519",
-   "CVE-2026-140097"
+   "CVE-2026-140097",
+   "CVE-2026-142119",
+   "CVE-2026-123903",
+   "CVE-2022-32793",
+   "CVE-2022-26771",
+   "CVE-2024-3157",
+   "CVE-2026-120017",
+   "CVE-2025-29927",
+   "CVE-2026-86934",
+   "CVE-2026-58072",
+   "CVE-2026-58073",
+   "CVE-2026-41225",
+   "CVE-2025-54249",
+   "CVE-2025-4576",
+   "CVE-2025-4123",
+   "CVE-2025-4388",
+   "CVE-2025-46337",
+   "CVE-2024-38474",
+   "CVE-2024-25608",
+   "CVE-2024-37152",
+   "CVE-2023-45648",
+   "CVE-2022-0342",
+   "CVE-2026-142383",
+   "CVE-2026-131524"
   ],
   "ransomware_known_7d": 0,
   "vendors_7d": {
+   "Liferay": 3,
+   "Fortinet": 2,
+   "Apple": 2,
+   "Veeam": 2,
+   "Apache": 2,
    "JetBrains": 1,
-   "Fortinet": 1,
    "Palo Alto Networks": 1,
    "Microsoft": 1,
-   "Vite": 1
+   "Vite": 1,
+   "ONLYOFFICE": 1,
+   "Broadcom": 1,
+   "Google": 1,
+   "SAP": 1,
+   "Vercel": 1,
+   "Claris": 1,
+   "F5": 1,
+   "Adobe": 1,
+   "Grafana": 1,
+   "ADOdb": 1,
+   "Argo Project": 1,
+   "Zyxel": 1,
+   "Cisco": 1
   }
  },
  "cve_7d": {
-  "new": 3537,
-  "rejected": 28,
-  "updated": 8301,
+  "new": 4362,
+  "rejected": 31,
+  "updated": 8358,
   "by_severity": {
-   "HIGH": 1156,
-   "MEDIUM": 1425,
-   "CRITICAL": 263,
-   "LOW": 154,
-   "SIN_CVSS": 539
+   "HIGH": 1468,
+   "MEDIUM": 1740,
+   "CRITICAL": 374,
+   "LOW": 216,
+   "SIN_CVSS": 564
   },
-  "with_cvss_pct": 84.8,
-  "ssvc_poc_or_active": 386,
-  "ssvc_automatable_total_impact": 108,
+  "with_cvss_pct": 87.1,
+  "ssvc_poc_or_active": 473,
+  "ssvc_automatable_total_impact": 149,
   "epss_ge_10pct": 1,
   "top_vendors": [
    [
@@ -63,20 +103,28 @@
     332
    ],
    [
+    "Linux",
+    318
+   ],
+   [
     "Google",
-    252
+    253
+   ],
+   [
+    "Red Hat",
+    183
    ],
    [
     "Oracle Corporation",
     156
    ],
    [
-    "Red Hat",
-    144
+    "Symfony",
+    105
    ],
    [
     "Apache Software Foundation",
-    93
+    104
    ],
    [
     "Unknown",
@@ -89,56 +137,48 @@
    [
     "BaaRai",
     44
-   ],
-   [
-    "n/d",
-    41
-   ],
-   [
-    "TYPO3",
-    39
    ]
   ],
   "top_cwe": [
    [
     "CWE-79",
-    388
-   ],
-   [
-    "CWE-863",
-    204
+    460
    ],
    [
     "CWE-862",
-    202
+    243
+   ],
+   [
+    "CWE-863",
+    233
    ],
    [
     "CWE-416",
-    182
-   ],
-   [
-    "CWE-22",
-    105
-   ],
-   [
-    "CWE-306",
-    102
+    193
    ],
    [
     "CWE-787",
-    100
-   ],
-   [
-    "CWE-78",
-    100
+    117
    ],
    [
     "CWE-639",
-    99
+    117
+   ],
+   [
+    "CWE-22",
+    115
+   ],
+   [
+    "CWE-306",
+    113
+   ],
+   [
+    "CWE-78",
+    108
    ],
    [
     "CWE-200",
-    82
+    104
    ]
   ]
  }
