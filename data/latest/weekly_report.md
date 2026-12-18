@@ -1,18 +1,17 @@
-# Reporte semanal de vulnerabilidades — 2026-12-11 a 2026-12-17
+# Reporte semanal de vulnerabilidades — 2026-12-12 a 2026-12-18
 
 ## Resumen
 
-- KEV agregadas: **25** (catálogo total: 1850; ransomware conocido: 0)
-- CVE nuevos publicados: **4117** (rechazados: 27; registros actualizados: 8088)
-- Por severidad CVSS: {'HIGH': 1383, 'SIN_CVSS': 505, 'CRITICAL': 382, 'MEDIUM': 1658, 'LOW': 189}  — con CVSS: 87.7%
-- SSVC (CISA ADP) explotación PoC/activa: 434; automatizable + impacto total: 144
+- KEV agregadas: **27** (catálogo total: 1853; ransomware conocido: 0)
+- CVE nuevos publicados: **4582** (rechazados: 26; registros actualizados: 7921)
+- Por severidad CVSS: {'MEDIUM': 1907, 'LOW': 217, 'HIGH': 1612, 'CRITICAL': 450, 'SIN_CVSS': 396}  — con CVSS: 91.4%
+- SSVC (CISA ADP) explotación PoC/activa: 564; automatizable + impacto total: 185
 - EPSS ≥ 10%: 0
 
 ## KEV agregadas en la semana
 
 | Fecha | CVE | Proveedor / Producto | Vulnerabilidad | Vence (FCEB) | Ransomware |
 |---|---|---|---|---|---|
-| 2026-12-11 | CVE-2026-140097 | Vite Vite | Vite Improper Encoding or Escaping of Output Vulnerability | 2026-12-14 | Unknown |
 | 2026-12-15 | CVE-2026-142119 | ONLYOFFICE Workspace | ONLYOFFICE Workspace Insufficient Verification of Data Authenticity Vulnerability | 2026-12-18 | Unknown |
 | 2026-12-15 | CVE-2026-123903 | Broadcom VMware vCenter Server | Broadcom VMware vCenter Server Improper Authentication Vulnerability | 2026-12-18 | Unknown |
 | 2026-12-16 | CVE-2022-32793 | Apple Multiple Products | Apple Multiple Products Out-of-Bounds Write Vulnerability | 2026-12-19 | Unknown |
@@ -37,14 +36,20 @@
 | 2026-12-16 | CVE-2026-142383 | Fortinet FortiWeb | Fortinet FortiWeb Path Traversal Vulnerability | 2026-12-19 | Unknown |
 | 2026-12-16 | CVE-2026-131524 | Cisco Secure Firewall Adaptive Security Appliance (ASA) Software and Secure Firewall Threat Defense (FTD) Software | Cisco Secure Firewall Adaptive Security Appliance (ASA) Software and Secure Firewall Threat Defense (FTD) Software Heap-based Buffer Overflow Vulnerability | 2026-12-19 | Unknown |
 | 2026-12-16 | CVE-2026-145705 | Microsoft Windows | Microsoft Windows Out-of-bounds Read Vulnerability | 2026-12-19 | Unknown |
+| 2026-12-17 | CVE-2026-151754 | Barracuda Networks Email Security Gateway (ESG) | Barracuda Email Security Gateway OS Command Injection Vulnerability | 2026-12-20 | Unknown |
+| 2026-12-17 | CVE-2026-154269 | Drupal Core | Drupal Core Missing Authorization Vulnerability | 2026-12-20 | Unknown |
+| 2026-12-17 | CVE-2026-133146 | Ping Identity PingAM | Ping Identity PingAM Incomplete List of Disallowed Inputs Vulnerability | 2026-12-20 | Unknown |
 
 ## CVE críticos (CVSS ≥ 9.0) publicados
 
 | CVE | Score | Proveedor | Producto | CWE | SSVC expl. |
 |---|---|---|---|---|---|
 | CVE-2025-33021 | 10 | Nokia | ZTS | CWE-20 | none |
-| CVE-2026-116373 | 10 | Apache Software Foundation | Apache SpamAssassin | CWE-770 |  |
+| CVE-2026-116373 | 10 | Apache Software Foundation | Apache SpamAssassin | CWE-770 | none |
+| CVE-2026-128897 | 10 | Secomea | GateManager | CWE-918 |  |
+| CVE-2026-128899 | 10 | Secomea | GateManager | CWE-73 |  |
 | CVE-2026-131524 | 10 | Cisco | Cisco Secure Firewall Adaptive Security  | CWE-122 | active |
+| CVE-2026-132058 | 10 | Perfex | Perfex CRM | CWE-502 | none |
 | CVE-2026-13403 | 10 | Trellix | Trellix HX Console | CWE-918 | none |
 | CVE-2026-149353 | 10 | secunet Security Networks AG | secunet konnektor PTV6 | CWE-1188,CWE-1392 | none |
 | CVE-2026-150421 | 10 | WAVLINK | WL-WN570HA1-B | CWE-287,CWE-306 | poc |
@@ -59,55 +64,52 @@
 | CVE-2026-151302 | 10 | Tenda | W18E | CWE-77,CWE-78 | poc |
 | CVE-2026-151568 | 10 | D-Link | DIR-505L | CWE-285,CWE-863 | poc |
 | CVE-2026-151571 | 10 | D-Link | DIR-651 | CWE-862,CWE-863 | poc |
-| CVE-2026-151621 | 10 | Belkin | F7D4301 | CWE-287,CWE-306 |  |
+| CVE-2026-151621 | 10 | Belkin | F7D4301 | CWE-287,CWE-306 | poc |
 | CVE-2026-151622 | 10 | Linksys | WRT54GL | CWE-287,CWE-306 | poc |
 | CVE-2026-151623 | 10 | Linksys | E2500 | CWE-287,CWE-306 |  |
 | CVE-2026-151937 | 10 | DrayTek | Vigor2962 | CWE-119,CWE-121 | poc |
 | CVE-2026-152158 | 10 | Netis | NC63 | CWE-287,CWE-306 | poc |
 | CVE-2026-152159 | 10 | Netis | NC63 | CWE-119,CWE-121 | poc |
-| CVE-2026-152160 | 10 | Netis | NC63 | CWE-77,CWE-78 |  |
+| CVE-2026-152160 | 10 | Netis | NC63 | CWE-77,CWE-78 | poc |
 | CVE-2026-152161 | 10 | Netis | NC63 | CWE-77,CWE-78 | poc |
 | CVE-2026-152163 | 10 | D-Link | DIR-629 | CWE-77,CWE-78 | poc |
-| CVE-2026-152164 | 10 | D-Link | AQUILA PRO AI M60 | CWE-77,CWE-78 |  |
+| CVE-2026-152164 | 10 | D-Link | AQUILA PRO AI M60 | CWE-77,CWE-78 | poc |
+| CVE-2026-152461 | 10 | HustleWP | Ultra Addons for Contact Form 7 Pro | CWE-434 |  |
 | CVE-2026-152979 | 10 | sooperset | mcp-atlassian | CWE-288 | poc |
 | CVE-2026-153349 | 10 | Tenda | AC6 | CWE-77,CWE-78 |  |
 | CVE-2026-153405 | 10 | Tenda | AC18 | CWE-77,CWE-78 |  |
-| CVE-2026-153406 | 10 | TOTOLINK | EX200 | CWE-266,CWE-284 |  |
-| CVE-2026-154160 | 10 | D-Link | DIR-615 | CWE-119,CWE-120 |  |
+| CVE-2026-153406 | 10 | TOTOLINK | EX200 | CWE-266,CWE-284 | poc |
+| CVE-2026-154160 | 10 | D-Link | DIR-615 | CWE-119,CWE-120 | poc |
 | CVE-2026-154860 | 10 | BiJetSoft | BIOS Report | CWE-320,CWE-321 |  |
-| CVE-2026-77126 | 10 | RTI | Connext Professional | CWE-134 | none |
-| CVE-2026-102440 | 9.9 | Bosch | Smart Home SHC2 (BSHC2) | CWE-787 | none |
-| CVE-2026-125938 | 9.9 | Sungrow | Logger1000A | CWE-321 | none |
-| CVE-2026-127430 | 9.9 | Oracle Corporation | Service Delivery Platform | CWE-306 | none |
-| CVE-2026-127470 | 9.9 | Oracle Corporation | Oracle Forms | CWE-306 | none |
-| CVE-2026-127506 | 9.9 | Oracle Corporation | Oracle Text | CWE-306 | none |
-| CVE-2026-127583 | 9.9 | Oracle Corporation | Oracle Hyperion Calculation Manager | CWE-306 | none |
+| CVE-2026-155120 | 10 | Mitel | MiCollab | CWE-78 |  |
+| CVE-2026-155121 | 10 | Mitel | MiCollab | CWE-78 | none |
+| CVE-2026-155217 | 10 | Tenda | HG9 | CWE-77,CWE-78 |  |
 
 ## Top proveedores (CVE nuevos)
 
-- Apple: 329
-- Linux: 311
-- Google: 238
-- Apache Software Foundation: 202
-- Red Hat: 176
-- Oracle Corporation: 151
-- Symfony: 103
+- Apple: 334
+- Linux: 312
+- Google: 256
+- Apache Software Foundation: 209
+- Red Hat: 180
+- Oracle Corporation: 156
+- IBM: 105
+- Symfony: 105
 - Wikimedia Foundation: 81
-- FFmpeg: 59
-- n/d: 50
+- n/d: 61
 
 ## Top CWE
 
-- CWE-79: 417
-- CWE-862: 234
-- CWE-863: 221
-- CWE-416: 205
-- CWE-787: 134
-- CWE-125: 111
-- CWE-200: 109
-- CWE-306: 102
-- CWE-22: 96
-- CWE-639: 91
+- CWE-79: 466
+- CWE-863: 253
+- CWE-862: 251
+- CWE-416: 214
+- CWE-787: 163
+- CWE-200: 139
+- CWE-284: 133
+- CWE-125: 129
+- CWE-306: 123
+- CWE-89: 110
 
 ## Estado de fuentes
 
@@ -116,17 +118,17 @@
   "kev": {
     "ok": true,
     "source": "https://raw.githubusercontent.com/cisagov/kev-data/main/known_exploited_vulnerabilities.json",
-    "catalogVersion": "2026.12.16"
+    "catalogVersion": "2026.12.17"
   },
   "cvelist": {
     "ok": true,
     "source": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/deltaLog.json",
-    "fetched": 4144,
-    "errors": 91
+    "fetched": 4608,
+    "errors": 0
   },
   "epss": {
     "ok": true,
-    "scored": 3912
+    "scored": 4328
   }
 }
 ```

@@ -1,37 +1,36 @@
 {
   "window": {
-    "start": "2026-12-11",
-    "end": "2026-12-17",
+    "start": "2026-12-12",
+    "end": "2026-12-18",
     "utc_offset": -3
   },
-  "generated_at": "2026-12-17T16:41:40.147754+00:00",
+  "generated_at": "2026-12-18T16:21:40.497209+00:00",
   "sources_status": {
     "kev": {
       "ok": true,
       "source": "https://raw.githubusercontent.com/cisagov/kev-data/main/known_exploited_vulnerabilities.json",
-      "catalogVersion": "2026.12.16"
+      "catalogVersion": "2026.12.17"
     },
     "cvelist": {
       "ok": true,
       "source": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/deltaLog.json",
-      "fetched": 4144,
-      "errors": 91
+      "fetched": 4608,
+      "errors": 0
     },
     "epss": {
       "ok": true,
-      "scored": 3912
+      "scored": 4328
     }
   },
   "summary": {
-    "kev_added": 25,
-    "kev_catalog_total": 1850,
+    "kev_added": 27,
+    "kev_catalog_total": 1853,
     "kev_ransomware_known": 0,
     "kev_vendors": {
       "Liferay": 3,
       "Apple": 2,
       "Veeam": 2,
       "Apache": 2,
-      "Vite": 1,
       "ONLYOFFICE": 1,
       "Broadcom": 1,
       "Google": 1,
@@ -46,190 +45,173 @@
       "Zyxel": 1,
       "Fortinet": 1,
       "Cisco": 1,
-      "Microsoft": 1
+      "Microsoft": 1,
+      "Barracuda Networks": 1,
+      "Drupal": 1,
+      "Ping Identity": 1
     },
-    "cve_new": 4117,
-    "cve_rejected": 27,
-    "cve_updated": 8088,
+    "cve_new": 4582,
+    "cve_rejected": 26,
+    "cve_updated": 7921,
     "cve_by_severity": {
-      "HIGH": 1383,
-      "SIN_CVSS": 505,
-      "CRITICAL": 382,
-      "MEDIUM": 1658,
-      "LOW": 189
+      "MEDIUM": 1907,
+      "LOW": 217,
+      "HIGH": 1612,
+      "CRITICAL": 450,
+      "SIN_CVSS": 396
     },
-    "cve_with_cvss_pct": 87.7,
-    "ssvc_poc_or_active": 434,
-    "ssvc_automatable_total_impact": 144,
+    "cve_with_cvss_pct": 91.4,
+    "ssvc_poc_or_active": 564,
+    "ssvc_automatable_total_impact": 185,
     "epss_ge_10pct": 0,
     "top_vendors": [
       [
         "Apple",
-        329
+        334
       ],
       [
         "Linux",
-        311
+        312
       ],
       [
         "Google",
-        238
+        256
       ],
       [
         "Apache Software Foundation",
-        202
+        209
       ],
       [
         "Red Hat",
-        176
+        180
       ],
       [
         "Oracle Corporation",
-        151
+        156
+      ],
+      [
+        "IBM",
+        105
       ],
       [
         "Symfony",
-        103
+        105
       ],
       [
         "Wikimedia Foundation",
         81
       ],
       [
+        "n/d",
+        61
+      ],
+      [
         "FFmpeg",
         59
       ],
       [
-        "n/d",
-        50
-      ],
-      [
-        "lxc",
-        48
-      ],
-      [
         "n/a",
-        45
-      ],
-      [
-        "Eclipse Foundation",
-        41
+        53
       ],
       [
         "BaaRai",
-        41
+        44
       ],
       [
-        "TYPO3",
-        39
+        "Eclipse Foundation",
+        42
+      ],
+      [
+        "Tenable, Inc.",
+        40
       ]
     ],
     "top_cwe": [
       [
         "CWE-79",
-        417
-      ],
-      [
-        "CWE-862",
-        234
+        466
       ],
       [
         "CWE-863",
-        221
+        253
+      ],
+      [
+        "CWE-862",
+        251
       ],
       [
         "CWE-416",
-        205
+        214
       ],
       [
         "CWE-787",
-        134
-      ],
-      [
-        "CWE-125",
-        111
+        163
       ],
       [
         "CWE-200",
-        109
+        139
+      ],
+      [
+        "CWE-284",
+        133
+      ],
+      [
+        "CWE-125",
+        129
       ],
       [
         "CWE-306",
-        102
+        123
       ],
       [
-        "CWE-22",
-        96
-      ],
-      [
-        "CWE-639",
-        91
+        "CWE-89",
+        110
       ]
     ],
     "top_cna": [
       [
         "VulnCheck",
-        695
+        692
       ],
       [
         "VulDB",
-        348
-      ],
-      [
-        "apple",
-        329
-      ],
-      [
-        "Linux",
-        311
+        409
       ],
       [
         "Patchstack",
-        306
+        373
+      ],
+      [
+        "apple",
+        334
+      ],
+      [
+        "Linux",
+        312
       ],
       [
         "Chrome",
-        236
+        254
       ],
       [
         "apache",
-        202
-      ],
-      [
-        "Wordfence",
-        191
+        209
       ],
       [
         "redhat",
-        184
+        186
+      ],
+      [
+        "Wordfence",
+        156
       ],
       [
         "oracle",
-        151
+        156
       ]
     ]
   },
   "kev_new": [
-    {
-      "cveID": "CVE-2026-140097",
-      "vendorProject": "Vite",
-      "product": "Vite",
-      "vulnerabilityName": "Vite Improper Encoding or Escaping of Output Vulnerability",
-      "dateAdded": "2026-12-11",
-      "shortDescription": "Vite contains an improper encoding or escaping of output vulnerability that allows an unauthenticated remote attacker to inject code through crafted module identifiers. Successful exploitation can result in arbitrary code execution.",
-      "requiredAction": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
-      "dueDate": "2026-12-14",
-      "knownRansomwareCampaignUse": "Unknown",
-      "forensicTriage": "Yes",
-      "notes": "This vulnerability could affect an open-source component, third-party library, protocol, or proprietary implementation that could be used by different products. For more information, please see: ; https://github.com/vitejs/vite/security/advisories/GHSA-p4f5-76q4-ffq7 ; BOD 26-04: https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk ; Forensics Triage Requirements: https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk ; https://nvd.nist.gov/vuln/detail/CVE-2026-140097",
-      "cwes": [
-        "CWE-116"
-      ],
-      "epss": {
-        "epss": 0.59478,
-        "percentile": 0.9916
-      }
-    },
     {
       "cveID": "CVE-2026-142119",
       "vendorProject": "ONLYOFFICE",
@@ -248,7 +230,7 @@
       ],
       "epss": {
         "epss": 0.28413,
-        "percentile": 0.98208
+        "percentile": 0.98211
       }
     },
     {
@@ -268,7 +250,7 @@
       ],
       "epss": {
         "epss": 0.85561,
-        "percentile": 0.99727
+        "percentile": 0.99728
       }
     },
     {
@@ -287,8 +269,8 @@
         "CWE-787"
       ],
       "epss": {
-        "epss": 0.01897,
-        "percentile": 0.80724
+        "epss": 0.02247,
+        "percentile": 0.83822
       }
     },
     {
@@ -307,8 +289,8 @@
         "CWE-787"
       ],
       "epss": {
-        "epss": 0.02339,
-        "percentile": 0.84462
+        "epss": 0.028,
+        "percentile": 0.87204
       }
     },
     {
@@ -327,8 +309,8 @@
         "CWE-787"
       ],
       "epss": {
-        "epss": 0.01638,
-        "percentile": 0.77614
+        "epss": 0.01849,
+        "percentile": 0.8023
       }
     },
     {
@@ -347,8 +329,8 @@
         "CWE-347"
       ],
       "epss": {
-        "epss": 0.00968,
-        "percentile": 0.63557
+        "epss": 0.0108,
+        "percentile": 0.66842
       }
     },
     {
@@ -367,8 +349,8 @@
         "CWE-285"
       ],
       "epss": {
-        "epss": 0.99208,
-        "percentile": 0.99936
+        "epss": 0.99484,
+        "percentile": 0.99944
       }
     },
     {
@@ -387,8 +369,8 @@
         "CWE-693"
       ],
       "epss": {
-        "epss": 0.0081,
-        "percentile": 0.5869
+        "epss": 0.10476,
+        "percentile": 0.95971
       }
     },
     {
@@ -407,8 +389,8 @@
         "CWE-22"
       ],
       "epss": {
-        "epss": 0.01285,
-        "percentile": 0.7163
+        "epss": 0.01444,
+        "percentile": 0.74671
       }
     },
     {
@@ -427,8 +409,8 @@
         "CWE-288"
       ],
       "epss": {
-        "epss": 0.01531,
-        "percentile": 0.76098
+        "epss": 0.0163,
+        "percentile": 0.77521
       }
     },
     {
@@ -447,8 +429,8 @@
         "CWE-648"
       ],
       "epss": {
-        "epss": 0.00788,
-        "percentile": 0.57987
+        "epss": 0.0086,
+        "percentile": 0.60328
       }
     },
     {
@@ -467,8 +449,8 @@
         "CWE-918"
       ],
       "epss": {
-        "epss": 0.24631,
-        "percentile": 0.97979
+        "epss": 0.25785,
+        "percentile": 0.98061
       }
     },
     {
@@ -488,7 +470,7 @@
       ],
       "epss": {
         "epss": 0.03507,
-        "percentile": 0.89762
+        "percentile": 0.89779
       }
     },
     {
@@ -508,8 +490,8 @@
         "CWE-601"
       ],
       "epss": {
-        "epss": 0.98807,
-        "percentile": 0.99927
+        "epss": 0.98702,
+        "percentile": 0.99925
       }
     },
     {
@@ -528,8 +510,8 @@
         "CWE-79"
       ],
       "epss": {
-        "epss": 0.16557,
-        "percentile": 0.97152
+        "epss": 0.17143,
+        "percentile": 0.97232
       }
     },
     {
@@ -548,8 +530,8 @@
         "CWE-89"
       ],
       "epss": {
-        "epss": 0.01365,
-        "percentile": 0.73252
+        "epss": 0.01602,
+        "percentile": 0.77127
       }
     },
     {
@@ -568,8 +550,8 @@
         "CWE-116"
       ],
       "epss": {
-        "epss": 0.04115,
-        "percentile": 0.91256
+        "epss": 0.04449,
+        "percentile": 0.91864
       }
     },
     {
@@ -588,8 +570,8 @@
         "CWE-601"
       ],
       "epss": {
-        "epss": 0.01961,
-        "percentile": 0.814
+        "epss": 0.02058,
+        "percentile": 0.82323
       }
     },
     {
@@ -609,8 +591,8 @@
         "CWE-306"
       ],
       "epss": {
-        "epss": 0.18624,
-        "percentile": 0.97397
+        "epss": 0.1999,
+        "percentile": 0.97563
       }
     },
     {
@@ -629,8 +611,8 @@
         "CWE-20"
       ],
       "epss": {
-        "epss": 0.25193,
-        "percentile": 0.98023
+        "epss": 0.27812,
+        "percentile": 0.98178
       }
     },
     {
@@ -649,8 +631,8 @@
         "CWE-287"
       ],
       "epss": {
-        "epss": 0.99931,
-        "percentile": 0.9997
+        "epss": 0.99832,
+        "percentile": 0.99961
       }
     },
     {
@@ -669,8 +651,8 @@
         "CWE-22"
       ],
       "epss": {
-        "epss": 0.04795,
-        "percentile": 0.92347
+        "epss": 0.58129,
+        "percentile": 0.9913
       }
     },
     {
@@ -689,8 +671,8 @@
         "CWE-122"
       ],
       "epss": {
-        "epss": 0.09441,
-        "percentile": 0.95638
+        "epss": 0.09849,
+        "percentile": 0.95778
       }
     },
     {
@@ -709,8 +691,69 @@
         "CWE-125"
       ],
       "epss": {
-        "epss": 0.74583,
-        "percentile": 0.99513
+        "epss": 0.79043,
+        "percentile": 0.99611
+      }
+    },
+    {
+      "cveID": "CVE-2026-151754",
+      "vendorProject": "Barracuda Networks",
+      "product": "Email Security Gateway (ESG)",
+      "vulnerabilityName": "Barracuda Email Security Gateway OS Command Injection Vulnerability",
+      "dateAdded": "2026-12-17",
+      "shortDescription": "Barracuda Email Security Gateway (ESG) contains an OS command injection vulnerability that allows an unauthenticated remote attacker with access to the web interface to execute arbitrary operating system commands. Successful exploitation may result in root-level access to the appliance.",
+      "requiredAction": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+      "dueDate": "2026-12-20",
+      "knownRansomwareCampaignUse": "Unknown",
+      "forensicTriage": "Yes",
+      "notes": "https://trust.barracuda.com/security/cve-2026-151754 ; BOD 26-04: https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk ; Forensics Triage Requirements: https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk ; https://nvd.nist.gov/vuln/detail/CVE-2026-151754",
+      "cwes": [
+        "CWE-78",
+        "CWE-306"
+      ],
+      "epss": {
+        "epss": 0.02296,
+        "percentile": 0.84181
+      }
+    },
+    {
+      "cveID": "CVE-2026-154269",
+      "vendorProject": "Drupal",
+      "product": "Core",
+      "vulnerabilityName": "Drupal Core Missing Authorization Vulnerability",
+      "dateAdded": "2026-12-17",
+      "shortDescription": "Drupal Core contains a missing authorization vulnerability in the JSON:API component that does not sufficiently enforce access restrictions on certain data and values. An unauthenticated remote attacker could exploit this vulnerability to access and disclose information that should otherwise be restricted.",
+      "requiredAction": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+      "dueDate": "2026-12-20",
+      "knownRansomwareCampaignUse": "Unknown",
+      "forensicTriage": "No",
+      "notes": "This vulnerability affects an open-source component, third-party library, protocol, or proprietary implementation that could be used by different products. For more information, please see: ; https://www.drupal.org/sa-core-2026-020 ; BOD 26-04: https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk ; Forensics Triage Requirements: https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk ; https://nvd.nist.gov/vuln/detail/CVE-2026-154269",
+      "cwes": [
+        "CWE-862"
+      ],
+      "epss": {
+        "epss": 0.00604,
+        "percentile": 0.50522
+      }
+    },
+    {
+      "cveID": "CVE-2026-133146",
+      "vendorProject": "Ping Identity",
+      "product": "PingAM",
+      "vulnerabilityName": "Ping Identity PingAM Incomplete List of Disallowed Inputs Vulnerability",
+      "dateAdded": "2026-12-17",
+      "shortDescription": "Ping Identity PingAM contains an incomplete list of disallowed inputs vulnerability that could allow an attacker to register a username matching a reserved identity and gain temporary, unintended elevated access. The issue affects default, unhardened self-hosted deployments when self-service registration is exposed in the top-level realm, including certain deployments using PingIDM or ForgeOps.",
+      "requiredAction": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+      "dueDate": "2026-12-20",
+      "knownRansomwareCampaignUse": "Unknown",
+      "forensicTriage": "Yes",
+      "notes": "https://support.pingidentity.com/s/article/SECADV202609-Privilege-Escalation-through-Self-Service-Registration-in-PingAM-and-ForgeOps-Platform-deployments ; https://product-downloads.pingidentity.com/browse/am/all/productId:am ; BOD 26-04: https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk ; Forensics Triage Requirements: https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk ; https://nvd.nist.gov/vuln/detail/CVE-2026-133146",
+      "cwes": [
+        "CWE-184"
+      ],
+      "epss": {
+        "epss": 0.0085,
+        "percentile": 0.60004
       }
     }
   ],
@@ -739,7 +782,7 @@
       "description": "An input validation vulnerability was discovered in ZTS' CLI and SFTP Log Services. The vulnerability could potentially lead to remote code execution. Deployments based on Istio are not affected by the vulnerability.",
       "epss": {
         "epss": 0.01012,
-        "percentile": 0.64889
+        "percentile": 0.64943
       }
     },
     {
@@ -758,8 +801,54 @@
       "cwe": [
         "CWE-770"
       ],
+      "ssvc": {
+        "exploitation": "none",
+        "automatable": "yes",
+        "technical_impact": "total"
+      },
+      "description": "A remote attacker who can connect to spamd can cause a denial of service in SpamAssassin's spamd daemon, when it runs with SSL enabled, by opening SSL connections to it.\nThis issue affects Apache SpamAssassin: before 4.0.3.\nUsers are recommended to upgrade to version 4.0.3, which fixes the issue.\n\n\n\nUntil they can upgrade, users can use a firewall to allow connections to the spamd SSL port only fr",
+      "epss": {
+        "epss": 0.00521,
+        "percentile": 0.4584
+      }
+    },
+    {
+      "cve_id": "CVE-2026-128897",
+      "state": "PUBLISHED",
+      "assigner": "Secomea",
+      "date_published": "2026-12-18T13:38:51.950Z",
+      "vendor": "Secomea",
+      "product": "GateManager",
+      "cvss": {
+        "version": "cvssV3_1",
+        "score": 10,
+        "severity": "CRITICAL",
+        "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:H"
+      },
+      "cwe": [
+        "CWE-918"
+      ],
       "ssvc": null,
-      "description": "A remote attacker who can connect to spamd can cause a denial of service in SpamAssassin's spamd daemon, when it runs with SSL enabled, by opening SSL connections to it.\nThis issue affects Apache SpamAssassin: before 4.0.3.\nUsers are recommended to upgrade to version 4.0.3, which fixes the issue.\n\n\n\nUntil they can upgrade, users can use a firewall to allow connections to the spamd SSL port only fr"
+      "description": "Server-Side request forgery (SSRF) vulnerability in Secomea GateManager allows Server Side Request Forgery.\n\nThis issue affects GateManager: 11.9.626463021;0."
+    },
+    {
+      "cve_id": "CVE-2026-128899",
+      "state": "PUBLISHED",
+      "assigner": "Secomea",
+      "date_published": "2026-12-18T13:43:49.398Z",
+      "vendor": "Secomea",
+      "product": "GateManager",
+      "cvss": {
+        "version": "cvssV3_1",
+        "score": 10,
+        "severity": "CRITICAL",
+        "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:N/I:H/A:H"
+      },
+      "cwe": [
+        "CWE-73"
+      ],
+      "ssvc": null,
+      "description": "External control of file name or path vulnerability in Secomea GateManager allows File Manipulation.\n\nThis issue affects GateManager: 11.9.626463021;0."
     },
     {
       "cve_id": "CVE-2026-131524",
@@ -784,9 +873,32 @@
       },
       "description": "A vulnerability in the VPN web server of Cisco Secure Firewall Adaptive Security Appliance (ASA) Software and Cisco Secure Firewall Threat Defense (FTD) Software could allow an unauthenticated, remote attacker to execute arbitrary code on an affected device.\r\n\r\nThis vulnerability is due to improper handling of an internal buffer. An attacker could exploit this vulnerability by sending crafted HTTP",
       "epss": {
-        "epss": 0.09441,
-        "percentile": 0.95638
+        "epss": 0.09849,
+        "percentile": 0.95778
       }
+    },
+    {
+      "cve_id": "CVE-2026-132058",
+      "state": "PUBLISHED",
+      "assigner": "CERT-PL",
+      "date_published": "2026-12-18T14:12:51.821Z",
+      "vendor": "Perfex",
+      "product": "Perfex CRM",
+      "cvss": {
+        "version": "cvssV4_0",
+        "score": 10,
+        "severity": "CRITICAL",
+        "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H"
+      },
+      "cwe": [
+        "CWE-502"
+      ],
+      "ssvc": {
+        "exploitation": "none",
+        "automatable": "yes",
+        "technical_impact": "total"
+      },
+      "description": "Perfex CRM is vulnerable to insecure deserialization of untrusted data at the /admin/authentication/ endpoint. The autologin (\"remember me\") cookie is passed to PHP's unserialize() before authentication, which allows an unauthenticated remote attacker to submit a crafted cookie and execute arbitrary code, leading to Remote Code Execution.\n\n\n\n\nThe issue was fixed in 3.4.1. The vendor recommends upg"
     },
     {
       "cve_id": "CVE-2026-13403",
@@ -812,7 +924,7 @@
       "description": "An unauthenticated user executes arbitrary commands on the Trellix HX Console 10.0.5, it exposes a PDF generation endpoint and that can be accessed without authentication by supplying an arbitrary code query parameter which causes the server side request forgery.",
       "epss": {
         "epss": 0.00679,
-        "percentile": 0.54069
+        "percentile": 0.54123
       }
     },
     {
@@ -841,7 +953,7 @@
       "description": "The alternative login for the factory reset accepts a\nfixed response outside the reset window. An unauthenticated attacker who reaches the management port deletes all management accounts, after which a default SUPER_ADMIN account applies that is identical on every device.",
       "epss": {
         "epss": 0.00671,
-        "percentile": 0.53685
+        "percentile": 0.5374
       }
     },
     {
@@ -869,7 +981,7 @@
       "description": "A vulnerability was found in WAVLINK WL-WN570HA1-B and WL-WN570HA2 M_V260622. This impacts an unknown function of the file /protocol.csp of the component Login Handler. The manipulation results in missing authentication. The attack can be executed remotely. The exploit has been made public and could be used. The vendor was contacted early about this disclosure but did not respond in any way.",
       "epss": {
         "epss": 0.01008,
-        "percentile": 0.64752
+        "percentile": 0.64822
       }
     },
     {
@@ -896,7 +1008,7 @@
       "description": "A vulnerability has been found in NASA Core Flight System up to 7.0.2-rc2-oss. Affected by this issue is the function TO_LAB_ProcessGroundCommand of the file apps/to_lab/fsw/src/to_lab_dispatch.c. Such manipulation leads to improper input validation. The attack can be executed remotely. The exploit has been disclosed to the public and may be used. The vendor was contacted early about this disclosu",
       "epss": {
         "epss": 0.00658,
-        "percentile": 0.53149
+        "percentile": 0.53201
       }
     },
     {
@@ -924,7 +1036,7 @@
       "description": "A security flaw has been discovered in BlackVue K970X Plus 1.003. Impacted is the function main of the file /res/System/www/blackvue_gps.cgi. The manipulation of the argument del results in stack-based buffer overflow. It is possible to launch the attack remotely. The exploit has been released to the public and may be used for attacks. The vendor was contacted early about this disclosure but did n",
       "epss": {
         "epss": 0.00945,
-        "percentile": 0.62808
+        "percentile": 0.62863
       }
     },
     {
@@ -952,7 +1064,7 @@
       "description": "A vulnerability was found in TOTOLINK A950RG 4.1.2cu.5204_B20210112/4.1.2cu.5268_B20221104. This affects an unknown function of the file /bin/cste_sub. The manipulation results in stack-based buffer overflow. The attack can be executed remotely. The exploit has been made public and could be used.",
       "epss": {
         "epss": 0.01209,
-        "percentile": 0.69932
+        "percentile": 0.69978
       }
     },
     {
@@ -980,7 +1092,7 @@
       "description": "A security vulnerability has been detected in Fanvil i16S up to 2.12.19. This affects an unknown part of the file /customer/bin/I10V of the component Diagnostic Endpoint. Such manipulation leads to os command injection. It is possible to launch the attack remotely. The exploit has been disclosed publicly and may be used. The vendor was contacted early about this disclosure but did not respond in a",
       "epss": {
         "epss": 0.02337,
-        "percentile": 0.84453
+        "percentile": 0.84481
       }
     },
     {
@@ -1008,7 +1120,7 @@
       "description": "A vulnerability was detected in Fanvil V64 up to 2.12.17.7/2.12.26.1. This vulnerability affects unknown code of the component XGUI Embedded Web Server. Performing a manipulation results in os command injection. The attack can be initiated remotely. The exploit is now public and may be used. The vendor was contacted early about this disclosure but did not respond in any way.",
       "epss": {
         "epss": 0.03661,
-        "percentile": 0.90191
+        "percentile": 0.90207
       }
     },
     {
@@ -1036,7 +1148,7 @@
       "description": "A flaw has been found in BlackVue K970X Plus 1.003. This issue affects the function main of the file /res/System/www/blackvue_log.cgi of the component Boa CGI. Executing a manipulation of the argument path can lead to stack-based buffer overflow. The attack can be launched remotely. The exploit has been published and may be used. The vendor was contacted early about this disclosure but did not res",
       "epss": {
         "epss": 0.01278,
-        "percentile": 0.71464
+        "percentile": 0.71512
       }
     },
     {
@@ -1064,7 +1176,7 @@
       "description": "A flaw has been found in TRENDnet TEW-635BRM up to 20261115. Affected by this vulnerability is an unknown functionality of the component mini_httpd. Executing a manipulation can lead to out-of-bounds write. It is possible to launch the attack remotely. The exploit has been published and may be used. The vendor was contacted early about this disclosure but did not respond in any way.",
       "epss": {
         "epss": 0.0075,
-        "percentile": 0.5672
+        "percentile": 0.56772
       }
     },
     {
@@ -1092,7 +1204,7 @@
       "description": "A vulnerability was found in TRENDnet TEW-635BRM up to 20261115. This affects the function addPortForward/delPortForward of the file /usr/sbin/upnpd. The manipulation of the argument NewInternalClient/NewProtocol/NewRemoteHost results in os command injection. The attack can be launched remotely. The exploit has been made public and could be used. The vendor was contacted early about this disclosur",
       "epss": {
         "epss": 0.02878,
-        "percentile": 0.87539
+        "percentile": 0.8756
       }
     },
     {
@@ -1120,7 +1232,7 @@
       "description": "A vulnerability was identified in Tenda W18E 16.01.0.23(5258). This issue affects some unknown processing of the component httpd. The manipulation of the argument logoUrl leads to os command injection. The attack may be initiated remotely. The exploit is publicly available and might be used.",
       "epss": {
         "epss": 0.02802,
-        "percentile": 0.87188
+        "percentile": 0.8721
       }
     },
     {
@@ -1148,7 +1260,7 @@
       "description": "A flaw has been found in D-Link DIR-505L 1.03.B07. Affected by this vulnerability is an unknown functionality of the component HNAP Interface. Executing a manipulation can lead to incorrect authorization. The attack may be performed from remote. The exploit has been published and may be used.",
       "epss": {
         "epss": 0.01037,
-        "percentile": 0.65571
+        "percentile": 0.65627
       }
     },
     {
@@ -1176,7 +1288,7 @@
       "description": "A vulnerability was determined in D-Link DIR-651 1.10NA B02. This vulnerability affects unknown code of the file /mp_mode.ccp. This manipulation of the argument resetLed causes missing authorization. The attack can be initiated remotely. The exploit has been publicly disclosed and may be utilized.",
       "epss": {
         "epss": 0.00878,
-        "percentile": 0.60799
+        "percentile": 0.60856
       }
     },
     {
@@ -1196,11 +1308,15 @@
         "CWE-287",
         "CWE-306"
       ],
-      "ssvc": null,
+      "ssvc": {
+        "exploitation": "poc",
+        "automatable": "yes",
+        "technical_impact": "total"
+      },
       "description": "A weakness has been identified in Belkin F7D4301 1.00.30. This issue affects some unknown processing of the component HTTP Web Management Server. This manipulation causes missing authentication. The attack may be initiated remotely. The exploit has been made available to the public and could be used for attacks.",
       "epss": {
         "epss": 0.00997,
-        "percentile": 0.64402
+        "percentile": 0.64474
       }
     },
     {
@@ -1228,7 +1344,7 @@
       "description": "A security vulnerability has been detected in Linksys WRT54GL 4.30.18. Impacted is an unknown function of the component httpd. Such manipulation leads to missing authentication. The attack may be launched remotely. The exploit has been disclosed publicly and may be used.",
       "epss": {
         "epss": 0.01052,
-        "percentile": 0.65989
+        "percentile": 0.66044
       }
     },
     {
@@ -1252,7 +1368,7 @@
       "description": "A vulnerability was detected in Linksys E2500 2.0.00.001. The affected element is an unknown function of the component httpd. Performing a manipulation of the argument http_passwd results in missing authentication. Remote exploitation of the attack is possible. The exploit is now public and may be used.",
       "epss": {
         "epss": 0.01052,
-        "percentile": 0.65989
+        "percentile": 0.66044
       }
     },
     {
@@ -1280,7 +1396,7 @@
       "description": "A security flaw has been discovered in DrayTek Vigor2962, Vigor2962P, Vigor3910, Vigor3912 and Vigor3912S up to 4.4.6.3. Affected by this vulnerability is an unknown functionality of the component DrayOS DNS Response Handler. The manipulation results in stack-based buffer overflow. The attack may be launched remotely. The exploit has been released to the public and may be used for attacks. Upgradi",
       "epss": {
         "epss": 0.01051,
-        "percentile": 0.65977
+        "percentile": 0.66032
       }
     },
     {
@@ -1308,7 +1424,7 @@
       "description": "A vulnerability was detected in Netis NC63 3.0.0.3327. Affected is the function FUN_0040e460 of the file /bin/netis.cgi. The manipulation results in missing authentication. It is possible to launch the attack remotely. The exploit is now public and may be used. The vendor was contacted early about this disclosure but did not respond in any way.",
       "epss": {
         "epss": 0.01244,
-        "percentile": 0.70782
+        "percentile": 0.7083
       }
     },
     {
@@ -1336,7 +1452,7 @@
       "description": "A flaw has been found in Netis NC63 up to 3.0.0.3327. Affected by this vulnerability is the function FUN_0040f7f4 of the file skk_set.cgi. This manipulation of the argument lanIpAddr causes stack-based buffer overflow. The attack can be initiated remotely. The exploit has been published and may be used. The vendor was contacted early about this disclosure but did not respond in any way.",
       "epss": {
         "epss": 0.01008,
-        "percentile": 0.64742
+        "percentile": 0.64812
       }
     },
     {
@@ -1356,11 +1472,15 @@
         "CWE-77",
         "CWE-78"
       ],
-      "ssvc": null,
+      "ssvc": {
+        "exploitation": "poc",
+        "automatable": "yes",
+        "technical_impact": "total"
+      },
       "description": "A vulnerability has been found in Netis NC63 3.0.0.3327. Affected by this issue is some unknown functionality of the component Wake-on-LAN/WPS-PIN. Such manipulation of the argument wakeup_mac/pin_host leads to os command injection. The attack can be launched remotely. The exploit has been disclosed to the public and may be used. The vendor was contacted early about this disclosure but did not res",
       "epss": {
         "epss": 0.02292,
-        "percentile": 0.84129
+        "percentile": 0.84157
       }
     },
     {
@@ -1388,7 +1508,7 @@
       "description": "A vulnerability was found in Netis NC63 3.0.0.3327. This affects the function tools_set of the file /bin/netis.cgi of the component Ping Traceroute Diagnostic Tool. Performing a manipulation of the argument IpAddr results in os command injection. The attack may be initiated remotely. The exploit has been made public and could be used. The vendor was contacted early about this disclosure but did no",
       "epss": {
         "epss": 0.02337,
-        "percentile": 0.84454
+        "percentile": 0.84481
       }
     },
     {
@@ -1416,7 +1536,7 @@
       "description": "A vulnerability was identified in D-Link DIR-629 1.03.B01. This issue affects the function ssdpcgi_main of the file /htdocs/cgibin of the component UPnP SSDP Service. The manipulation of the argument ST leads to os command injection. Remote exploitation of the attack is possible. The exploit is publicly available and might be used.",
       "epss": {
         "epss": 0.03029,
-        "percentile": 0.88151
+        "percentile": 0.8817
       }
     },
     {
@@ -1436,11 +1556,38 @@
         "CWE-77",
         "CWE-78"
       ],
-      "ssvc": null,
+      "ssvc": {
+        "exploitation": "poc",
+        "automatable": "yes",
+        "technical_impact": "total"
+      },
       "description": "A security flaw has been discovered in D-Link AQUILA PRO AI M60 1.20.B02/1.87.01. Impacted is an unknown function of the file /usr/bin/httpd of the component flupl Module Upload Handler. The manipulation of the argument filename results in os command injection. The attack can be executed remotely. The exploit has been released to the public and may be used for attacks.",
       "epss": {
         "epss": 0.02514,
-        "percentile": 0.85611
+        "percentile": 0.85635
+      }
+    },
+    {
+      "cve_id": "CVE-2026-152461",
+      "state": "PUBLISHED",
+      "assigner": "Patchstack",
+      "date_published": "2026-12-18T08:00:19.709Z",
+      "vendor": "HustleWP",
+      "product": "Ultra Addons for Contact Form 7 Pro",
+      "cvss": {
+        "version": "cvssV3_1",
+        "score": 10,
+        "severity": "CRITICAL",
+        "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:H"
+      },
+      "cwe": [
+        "CWE-434"
+      ],
+      "ssvc": null,
+      "description": "Unrestricted Upload of File with Dangerous Type vulnerability in HustleWP Ultra Addons for Contact Form 7 Pro ultimate-addons-for-contact-form-7-pro allows Upload a Web Shell to a Web Server.This issue affects Ultra Addons for Contact Form 7 Pro: from n/a through 1.8.25.",
+      "epss": {
+        "epss": 0.00522,
+        "percentile": 0.45879
       }
     },
     {
@@ -1467,7 +1614,7 @@
       "description": "mcp-atlassian from 0.22.0 before 0.23.1 contains an authentication bypass vulnerability that allows unauthenticated attackers to execute tools because UserTokenMiddleware never matches the /sse and /messages paths under SSE transport. With ALLOW_GLOBAL_CRED_FALLBACK enabled, attackers can call tools like jira_search over SSE sessions to read, create, and delete Jira and Confluence content using th",
       "epss": {
         "epss": 0.00884,
-        "percentile": 0.60973
+        "percentile": 0.61029
       }
     },
     {
@@ -1491,7 +1638,7 @@
       "description": "A security vulnerability has been detected in Tenda AC6 15.03.05.16. Affected by this issue is some unknown functionality of the file /goform/fast_setting_internet_set of the component httpd. Such manipulation of the argument mac/staticIp leads to os command injection. The attack may be performed from remote. The exploit has been disclosed publicly and may be used.",
       "epss": {
         "epss": 0.02724,
-        "percentile": 0.86807
+        "percentile": 0.86828
       }
     },
     {
@@ -1515,7 +1662,7 @@
       "description": "A vulnerability was determined in Tenda AC18 15.03.05.19. Affected is the function tpi_set_user_policy of the component netctrl. Executing a manipulation can lead to os command injection. The attack can be launched remotely. The exploit has been publicly disclosed and may be utilized.",
       "epss": {
         "epss": 0.02724,
-        "percentile": 0.86807
+        "percentile": 0.86828
       }
     },
     {
@@ -1535,11 +1682,15 @@
         "CWE-266",
         "CWE-284"
       ],
-      "ssvc": null,
+      "ssvc": {
+        "exploitation": "poc",
+        "automatable": "yes",
+        "technical_impact": "total"
+      },
       "description": "A vulnerability was identified in TOTOLINK EX200 5.2.3c.7200_B20190524. Affected by this vulnerability is the function setPasswordCfg of the file /tmp/loginAuth of the component Page Authentication. The manipulation of the argument admpass/oldadmpass leads to improper access controls. The attack may be initiated remotely. The exploit is publicly available and might be used.",
       "epss": {
         "epss": 0.01112,
-        "percentile": 0.676
+        "percentile": 0.67651
       }
     },
     {
@@ -1559,11 +1710,15 @@
         "CWE-119",
         "CWE-120"
       ],
-      "ssvc": null,
+      "ssvc": {
+        "exploitation": "poc",
+        "automatable": "yes",
+        "technical_impact": "total"
+      },
       "description": "A vulnerability was identified in D-Link DIR-615 5.11RU. This vulnerability affects the function FUN_0042cf54 of the file /sbin/httpd of the component HTTP Request Handler. The manipulation of the argument SOAPAction leads to buffer overflow. The attack is possible to be carried out remotely. The exploit is publicly available and might be used.",
       "epss": {
         "epss": 0.01908,
-        "percentile": 0.80846
+        "percentile": 0.80877
       }
     },
     {
@@ -1584,327 +1739,184 @@
         "CWE-321"
       ],
       "ssvc": null,
-      "description": "A vulnerability was found in BiJetSoft BIOS Report 6.1 B20240815/7.0 B20260212. Impacted is an unknown function of the file bios/platform/common/f/u.class of the component Authentication Remember-Me Cookie Handler. The manipulation results in use of hard-coded cryptographic key\r . The attack may be performed from remote. The exploit has been made public and could be used. The vendor was contacted "
+      "description": "A vulnerability was found in BiJetSoft BIOS Report 6.1 B20240815/7.0 B20260212. Impacted is an unknown function of the file bios/platform/common/f/u.class of the component Authentication Remember-Me Cookie Handler. The manipulation results in use of hard-coded cryptographic key\r . The attack may be performed from remote. The exploit has been made public and could be used. The vendor was contacted ",
+      "epss": {
+        "epss": 0.01243,
+        "percentile": 0.70776
+      }
     },
     {
-      "cve_id": "CVE-2026-77126",
+      "cve_id": "CVE-2026-155120",
       "state": "PUBLISHED",
-      "assigner": "RTI",
-      "date_published": "2026-12-15T16:11:35.079Z",
-      "vendor": "RTI",
-      "product": "Connext Professional",
+      "assigner": "mitre",
+      "date_published": "2026-12-18T15:07:34.498Z",
+      "vendor": "Mitel",
+      "product": "MiCollab",
+      "cvss": {
+        "version": "cvssV3_1",
+        "score": 10,
+        "severity": "CRITICAL",
+        "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:N/I:H/A:H"
+      },
+      "cwe": [
+        "CWE-78"
+      ],
+      "ssvc": null,
+      "description": "A command injection vulnerability in the NuPoint Unified Messaging (NPM) component of Mitel MiCollab through 10.3 (10.3.0.18) could allow an unauthenticated attacker to execute arbitrary commands within the context of the system due to insufficient parameter sanitization. A successful exploit could allow the attacker to achieve remote code execution, with impacts to the integrity and availability "
+    },
+    {
+      "cve_id": "CVE-2026-155121",
+      "state": "PUBLISHED",
+      "assigner": "mitre",
+      "date_published": "2026-12-18T15:02:34.880Z",
+      "vendor": "Mitel",
+      "product": "MiCollab",
+      "cvss": {
+        "version": "cvssV3_1",
+        "score": 10,
+        "severity": "CRITICAL",
+        "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:H"
+      },
+      "cwe": [
+        "CWE-78"
+      ],
+      "ssvc": {
+        "exploitation": "none",
+        "automatable": "yes",
+        "technical_impact": "total"
+      },
+      "description": "A command injection vulnerability in the NuPoint Unified Messaging (NPM) component of Mitel MiCollab through 10.3 (10.3.0.18) could allow an unauthenticated attacker to execute arbitrary commands within the context of the system due to insufficient parameter sanitization in user and mailbox management functions. A successful exploit could allow the attacker to achieve remote code execution, with i"
+    },
+    {
+      "cve_id": "CVE-2026-155217",
+      "state": "PUBLISHED",
+      "assigner": "VulDB",
+      "date_published": "2026-12-18T07:00:25.550Z",
+      "vendor": "Tenda",
+      "product": "HG9",
       "cvss": {
         "version": "cvssV4_0",
         "score": 10,
         "severity": "CRITICAL",
-        "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H"
+        "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H/E:P"
       },
       "cwe": [
-        "CWE-134"
+        "CWE-77",
+        "CWE-78"
       ],
-      "ssvc": {
-        "exploitation": "none",
-        "automatable": "yes",
-        "technical_impact": "total"
-      },
-      "description": "Use of Externally-Controlled Format String vulnerability in RTI Connext Professional (Web Integration Service) allows Format String Injection. This issue affects Connext Professional: from 7.4.0 before 7.7.0.2, from 7.3.0 before 7.3.1.8, from 6.1.2.16 before 6.1.*.",
+      "ssvc": null,
+      "description": "A security vulnerability has been detected in Tenda HG9 and HG10 3.3.0-250113. This affects the function generic_ate of the file /bin/ate of the component ATE Factory Service. The manipulation leads to os command injection. The attack is possible to be carried out remotely. The exploit has been disclosed publicly and may be used.",
       "epss": {
-        "epss": 0.00579,
-        "percentile": 0.49202
-      }
-    },
-    {
-      "cve_id": "CVE-2026-102440",
-      "state": "PUBLISHED",
-      "assigner": "bosch",
-      "date_published": "2026-12-15T09:25:55.970Z",
-      "vendor": "Bosch",
-      "product": "Smart Home SHC2 (BSHC2)",
-      "cvss": {
-        "version": "cvssV3_1",
-        "score": 9.9,
-        "severity": "CRITICAL",
-        "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H"
-      },
-      "cwe": [
-        "CWE-787"
-      ],
-      "ssvc": {
-        "exploitation": "none",
-        "automatable": "no",
-        "technical_impact": "total"
-      },
-      "description": "An out-of-bounds write vulnerability (CWE-787) in the Matter bridge service of the Bosch Smart Home Controller II (BSHC2) firmware versions 10.21 before 10.37.6271-6215 allows an attacker on the same local network to execute arbitrary code on the device via TCP port 2324. Code execution occurs in the context of the affected service, which does not run as root. The vulnerable service is only reacha",
-      "epss": {
-        "epss": 0.0081,
-        "percentile": 0.58716
-      }
-    },
-    {
-      "cve_id": "CVE-2026-125938",
-      "state": "PUBLISHED",
-      "assigner": "icscert",
-      "date_published": "2026-12-11T17:09:21.708Z",
-      "vendor": "Sungrow",
-      "product": "Logger1000A",
-      "cvss": {
-        "version": "cvssV4_0",
-        "score": 9.9,
-        "severity": "CRITICAL",
-        "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:H/SI:L/SA:L"
-      },
-      "cwe": [
-        "CWE-321"
-      ],
-      "ssvc": {
-        "exploitation": "none",
-        "automatable": "yes",
-        "technical_impact": "total"
-      },
-      "description": "In Sungrow Logger1000A, the password recovery mechanism relies on hardcoded cryptographic material and predictable inputs. An attacker with knowledge of device-specific information may be able to generate valid password reset credentials and gain unauthorized access to privileged accounts.",
-      "epss": {
-        "epss": 0.00604,
-        "percentile": 0.50484
-      }
-    },
-    {
-      "cve_id": "CVE-2026-127430",
-      "state": "PUBLISHED",
-      "assigner": "oracle",
-      "date_published": "2026-12-15T20:25:04.300Z",
-      "vendor": "Oracle Corporation",
-      "product": "Service Delivery Platform",
-      "cvss": {
-        "version": "cvssV3_1",
-        "score": 9.9,
-        "severity": "CRITICAL",
-        "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H"
-      },
-      "cwe": [
-        "CWE-306"
-      ],
-      "ssvc": {
-        "exploitation": "none",
-        "automatable": "no",
-        "technical_impact": "total"
-      },
-      "description": "Vulnerability in the Service Delivery Platform product of Oracle Fusion Middleware (component: Messaging Enabler).  Supported versions that are affected are 12.2.1.4.0 and  14.1.2.0.0. Easily exploitable vulnerability allows low privileged attacker with network access via T3, IIOP to compromise Service Delivery Platform.  While the vulnerability is in Service Delivery Platform, attacks may signifi",
-      "epss": {
-        "epss": 0.00514,
-        "percentile": 0.45311
-      }
-    },
-    {
-      "cve_id": "CVE-2026-127470",
-      "state": "PUBLISHED",
-      "assigner": "oracle",
-      "date_published": "2026-12-15T20:25:16.678Z",
-      "vendor": "Oracle Corporation",
-      "product": "Oracle Forms",
-      "cvss": {
-        "version": "cvssV3_1",
-        "score": 9.9,
-        "severity": "CRITICAL",
-        "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H"
-      },
-      "cwe": [
-        "CWE-306"
-      ],
-      "ssvc": {
-        "exploitation": "none",
-        "automatable": "no",
-        "technical_impact": "total"
-      },
-      "description": "Vulnerability in the Oracle Forms product of Oracle Fusion Middleware (component: Forms Services, C/S, Charmode).  Supported versions that are affected are 12.2.1.19.0 and  14.1.2.0.0. Easily exploitable vulnerability allows low privileged attacker with network access via HTTP to compromise Oracle Forms.  While the vulnerability is in Oracle Forms, attacks may significantly impact additional produ",
-      "epss": {
-        "epss": 0.00639,
-        "percentile": 0.52239
-      }
-    },
-    {
-      "cve_id": "CVE-2026-127506",
-      "state": "PUBLISHED",
-      "assigner": "oracle",
-      "date_published": "2026-12-15T20:25:27.439Z",
-      "vendor": "Oracle Corporation",
-      "product": "Oracle Text",
-      "cvss": {
-        "version": "cvssV3_1",
-        "score": 9.9,
-        "severity": "CRITICAL",
-        "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H"
-      },
-      "cwe": [
-        "CWE-306"
-      ],
-      "ssvc": {
-        "exploitation": "none",
-        "automatable": "no",
-        "technical_impact": "total"
-      },
-      "description": "Vulnerability in the Oracle Text component of Oracle Database Server.  Supported versions that are affected are 19.3-19.33,   21.3-21.24 and   23.4.0-23.26.4. Easily exploitable vulnerability allows low privileged attacker having Create Session privilege with network access via Oracle Net to compromise Oracle Text.  While the vulnerability is in Oracle Text, attacks may significantly impact additi",
-      "epss": {
-        "epss": 0.00794,
-        "percentile": 0.58162
-      }
-    },
-    {
-      "cve_id": "CVE-2026-127583",
-      "state": "PUBLISHED",
-      "assigner": "oracle",
-      "date_published": "2026-12-15T20:25:53.421Z",
-      "vendor": "Oracle Corporation",
-      "product": "Oracle Hyperion Calculation Manager",
-      "cvss": {
-        "version": "cvssV3_1",
-        "score": 9.9,
-        "severity": "CRITICAL",
-        "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H"
-      },
-      "cwe": [
-        "CWE-306"
-      ],
-      "ssvc": {
-        "exploitation": "none",
-        "automatable": "no",
-        "technical_impact": "total"
-      },
-      "description": "Vulnerability in the Oracle Hyperion Calculation Manager product of Oracle Hyperion (component: Rules).   The supported version that is affected is 11.2.26. Easily exploitable vulnerability allows low privileged attacker with network access via HTTP to compromise Oracle Hyperion Calculation Manager.  While the vulnerability is in Oracle Hyperion Calculation Manager, attacks may significantly impac",
-      "epss": {
-        "epss": 0.0057,
-        "percentile": 0.48697
+        "epss": 0.03062,
+        "percentile": 0.88292
       }
     }
   ],
   "ssvc_poc_or_active": [
     {
-      "cve_id": "CVE-2026-155065",
+      "cve_id": "CVE-2026-155640",
       "state": "PUBLISHED",
-      "assigner": "redhat",
-      "date_published": "2026-12-17T14:15:33.251Z",
-      "vendor": "Red Hat",
-      "product": "Red Hat Enterprise Linux 10",
-      "cvss": {
-        "version": "cvssV3_1",
-        "score": 3.7,
-        "severity": "LOW",
-        "vector": "CVSS:3.1/AV:N/AC:H/PR:L/UI:R/S:U/C:L/I:L/A:N"
-      },
-      "cwe": [
-        "CWE-565"
-      ],
-      "ssvc": {
-        "exploitation": "poc",
-        "automatable": "no",
-        "technical_impact": "partial"
-      },
-      "description": "A flaw was found in Cockpit. The system does not properly sanitize or escape special characters in client-supplied HTTP cookie names. A remote attacker who controls a sibling host under the same domain name and tricks an authenticated user into visiting a crafted link can inject malicious cookie names into the victim's session context. This can result in arbitrary script execution in the user's br"
-    },
-    {
-      "cve_id": "CVE-2026-154863",
-      "state": "PUBLISHED",
-      "assigner": "VulDB",
-      "date_published": "2026-12-17T13:45:14.503Z",
-      "vendor": "n/a",
-      "product": "Wazuh",
-      "cvss": {
-        "version": "cvssV4_0",
-        "score": 5.1,
-        "severity": "MEDIUM",
-        "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:H/UI:N/VC:L/VI:L/VA:L/SC:N/SI:N/SA:N/E:P"
-      },
-      "cwe": [
-        "CWE-22"
-      ],
-      "ssvc": {
-        "exploitation": "poc",
-        "automatable": "no",
-        "technical_impact": "partial"
-      },
-      "description": "A security flaw has been discovered in Wazuh up to 4.14.10. This affects the function get_agent_conf/get_file_conf/get_agent_conf_multigroup/upload_group_configuration/upload_group_file of the file framework/wazuh/core/configuration.py. Performing a manipulation of the argument group_id results in path traversal. The attack can be initiated remotely. The exploit has been released to the public and"
-    },
-    {
-      "cve_id": "CVE-2026-154861",
-      "state": "PUBLISHED",
-      "assigner": "VulDB",
-      "date_published": "2026-12-17T13:15:14.973Z",
-      "vendor": "Siping Jiuzhou Yitong Technology",
-      "product": "CmsEasy",
+      "assigner": "VulnCheck",
+      "date_published": "2026-12-18T13:10:28.780Z",
+      "vendor": "Traewelling",
+      "product": "traewelling",
       "cvss": {
         "version": "cvssV4_0",
         "score": 6.9,
         "severity": "MEDIUM",
-        "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:L/VI:L/VA:L/SC:N/SI:N/SA:N/E:P"
+        "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:L/VI:N/VA:N/SC:L/SI:N/SA:N"
       },
       "cwe": [
-        "CWE-74",
-        "CWE-89"
+        "CWE-918"
       ],
       "ssvc": {
         "exploitation": "poc",
         "automatable": "yes",
         "technical_impact": "partial"
       },
-      "description": "A vulnerability was determined in Siping Jiuzhou Yitong Technology CmsEasy 7.7.7. The affected element is the function search_action of the file lib/default/archive_act.php of the component Front End Search. This manipulation of the argument search_catid causes sql injection. It is possible to initiate the attack remotely. The exploit has been publicly disclosed and may be utilized. The vendor was"
+      "description": "Traewelling before 2026.12.12 contains a server-side request forgery vulnerability that allows unauthenticated attackers to make the server send requests via the domain parameter of /auth/redirect/mastodon. Attackers can supply a domain resolving or redirecting to internal hosts, causing OAuth application registration POST requests to reach internal network services."
     },
     {
-      "cve_id": "CVE-2023-54428",
+      "cve_id": "CVE-2026-155644",
       "state": "PUBLISHED",
       "assigner": "VulnCheck",
-      "date_published": "2026-12-17T12:32:50.890Z",
-      "vendor": "Graphviz",
-      "product": "Graphviz",
+      "date_published": "2026-12-18T13:10:24.220Z",
+      "vendor": "gggeek",
+      "product": "phpxmlrpc",
       "cvss": {
         "version": "cvssV4_0",
-        "score": 8.5,
-        "severity": "HIGH",
-        "vector": "CVSS:4.0/AV:L/AC:L/AT:N/PR:N/UI:P/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N"
+        "score": 6.9,
+        "severity": "MEDIUM",
+        "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:L/VA:N/SC:N/SI:N/SA:N"
       },
       "cwe": [
-        "CWE-416"
+        "CWE-91"
+      ],
+      "ssvc": {
+        "exploitation": "poc",
+        "automatable": "yes",
+        "technical_impact": "partial"
+      },
+      "description": "phpxmlrpc before 4.11.7 contains an XML injection vulnerability in Value::serializeData that allows remote peers to inject XML-RPC content by supplying entity-encoded markup in dateTime.iso8601 values. In default lenient parsing mode, XMLParser::xmlrpc_ee keeps the decoded text, so applications re-serialising received values, such as proxies or relays, emit attacker markup as raw elements."
+    },
+    {
+      "cve_id": "CVE-2026-155646",
+      "state": "PUBLISHED",
+      "assigner": "VulnCheck",
+      "date_published": "2026-12-18T13:10:21.881Z",
+      "vendor": "gggeek",
+      "product": "phpxmlrpc",
+      "cvss": {
+        "version": "cvssV4_0",
+        "score": 6.9,
+        "severity": "MEDIUM",
+        "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:L/VA:N/SC:N/SI:N/SA:N"
+      },
+      "cwe": [
+        "CWE-91"
+      ],
+      "ssvc": {
+        "exploitation": "poc",
+        "automatable": "yes",
+        "technical_impact": "partial"
+      },
+      "description": "phpxmlrpc before 4.11.7 contains an XML injection vulnerability in Value::serializeData that allows remote peers to inject XML-RPC content by supplying an unencoded php_class struct attribute. Attackers can send a struct whose php_class attribute contains encoded quotes and markup, breaking out of the attribute when proxies or relays re-serialise it to add members to outgoing messages."
+    },
+    {
+      "cve_id": "CVE-2026-155666",
+      "state": "PUBLISHED",
+      "assigner": "VulnCheck",
+      "date_published": "2026-12-18T13:09:58.898Z",
+      "vendor": "allegro",
+      "product": "Ralph",
+      "cvss": {
+        "version": "cvssV4_0",
+        "score": 5.1,
+        "severity": "MEDIUM",
+        "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:P/VC:L/VI:L/VA:N/SC:L/SI:L/SA:N"
+      },
+      "cwe": [
+        "CWE-1236"
       ],
       "ssvc": {
         "exploitation": "poc",
         "automatable": "no",
-        "technical_impact": "total"
-      },
-      "description": "Graphviz before 16.1.1 contains a use-after-free vulnerability in flat_reorder in lib/dotgen/mincross.c that installs an incomplete rank order when clustered flat edges constrain nodes. Attackers can supply a crafted DOT graph with weighted flat edges inside clusters, causing makeflatedge to read freed memory, crashing dot or corrupting heap memory."
-    },
-    {
-      "cve_id": "CVE-2026-155011",
-      "state": "PUBLISHED",
-      "assigner": "VulnCheck",
-      "date_published": "2026-12-17T12:32:22.126Z",
-      "vendor": "ldqk",
-      "product": "Masuit.Tools.AspNetCore",
-      "cvss": {
-        "version": "cvssV4_0",
-        "score": 8.7,
-        "severity": "HIGH",
-        "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N"
-      },
-      "cwe": [
-        "CWE-776"
-      ],
-      "ssvc": {
-        "exploitation": "poc",
-        "automatable": "yes",
         "technical_impact": "partial"
       },
-      "description": "Masuit.Tools.AspNetCore before 2026.4.7 contains an XML entity expansion vulnerability in BodyOrDefaultBinderMiddleware.Invoke(), which parses application/xml request bodies with DTD processing enabled and no expansion limit. Unauthenticated attackers can send small XML documents declaring nested internal entities to exhaust server memory and CPU under a few concurrent requests."
+      "description": "Ralph through 20261216.1 contains a CSV injection vulnerability that allows authenticated users to embed spreadsheet formulas in exported asset fields like hostname, barcode or sn. Formulas are not neutralized by CSVReportMixin.get_response() or RalphAdminImportExportMixin, so when an administrator opens the Asset relations report or admin export, data can be exfiltrated."
     },
     {
-      "cve_id": "CVE-2026-155013",
+      "cve_id": "CVE-2026-155302",
       "state": "PUBLISHED",
-      "assigner": "VulnCheck",
-      "date_published": "2026-12-17T12:32:19.944Z",
-      "vendor": "ldqk",
-      "product": "Masuit.Tools.Abstractions",
+      "assigner": "VulDB",
+      "date_published": "2026-12-18T11:15:11.394Z",
+      "vendor": "metadist",
+      "product": "synaplan",
       "cvss": {
         "version": "cvssV4_0",
-        "score": 6.3,
+        "score": 5.3,
         "severity": "MEDIUM",
-        "vector": "CVSS:4.0/AV:N/AC:H/AT:P/PR:N/UI:N/VC:L/VI:L/VA:N/SC:N/SI:N/SA:N"
+        "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:L/VI:N/VA:N/SC:N/SI:N/SA:N/E:P"
       },
       "cwe": [
         "CWE-918"
@@ -1914,352 +1926,20 @@
         "automatable": "no",
         "technical_impact": "partial"
       },
-      "description": "Masuit.Tools.Abstractions before 2026.4.7 contains a server-side request forgery protection bypass in MatchUrl() and IsExternalAddress() that treats hosts as external if any resolved address is public. Attackers controlling a domain can publish both public and private or loopback A records to pass validation and reach internal services or cloud metadata endpoints."
+      "description": "A security flaw has been discovered in metadist synaplan up to 5.10.1. Affected by this issue is the function pinnedResolveOption of the file backend/src/Service/Security/SsrfGuard.php of the component UrlContentService. The manipulation results in server-side request forgery. The attack can be executed remotely. The exploit has been released to the public and may be used for attacks. Upgrading to"
     },
     {
-      "cve_id": "CVE-2026-155015",
-      "state": "PUBLISHED",
-      "assigner": "VulnCheck",
-      "date_published": "2026-12-17T12:32:17.739Z",
-      "vendor": "ldqk",
-      "product": "Masuit.Tools.Abstractions",
-      "cvss": {
-        "version": "cvssV4_0",
-        "score": 6.8,
-        "severity": "MEDIUM",
-        "vector": "CVSS:4.0/AV:L/AC:L/AT:N/PR:L/UI:N/VC:H/VI:N/VA:N/SC:N/SI:N/SA:N"
-      },
-      "cwe": [
-        "CWE-321"
-      ],
-      "ssvc": {
-        "exploitation": "poc",
-        "automatable": "no",
-        "technical_impact": "partial"
-      },
-      "description": "Masuit.Tools.Abstractions before 2026.4.7 contains a hard-coded cryptographic key vulnerability in the RC2Crypt class, which uses a fixed RC2 key and IV by default. Attackers who obtain files written by EncryptToFile overloads can decrypt them with the published key and IV, recovering stored application secrets."
-    },
-    {
-      "cve_id": "CVE-2026-154855",
+      "cve_id": "CVE-2026-155293",
       "state": "PUBLISHED",
       "assigner": "VulDB",
-      "date_published": "2026-12-17T12:15:10.239Z",
-      "vendor": "modified",
-      "product": "eCommerce Shopsoftware",
-      "cvss": {
-        "version": "cvssV4_0",
-        "score": 6.3,
-        "severity": "MEDIUM",
-        "vector": "CVSS:4.0/AV:N/AC:H/AT:N/PR:N/UI:N/VC:L/VI:N/VA:N/SC:N/SI:N/SA:N/E:P"
-      },
-      "cwe": [
-        "CWE-310",
-        "CWE-330"
-      ],
-      "ssvc": {
-        "exploitation": "poc",
-        "automatable": "no",
-        "technical_impact": "partial"
-      },
-      "description": "A flaw has been found in modified eCommerce Shopsoftware up to 3.3.0. This vulnerability affects unknown code of the file checkout_process.php of the component Digital Downloads. Executing a manipulation of the argument download_key can lead to insufficiently random values. The attack can be executed remotely. The attack requires a high level of complexity. It is stated that the exploitability is "
-    },
-    {
-      "cve_id": "CVE-2026-132127",
-      "state": "PUBLISHED",
-      "assigner": "redhat",
-      "date_published": "2026-12-17T11:39:25.535Z",
-      "vendor": "Red Hat",
-      "product": "Red Hat Enterprise Linux 10",
-      "cvss": {
-        "version": "cvssV3_1",
-        "score": 3.8,
-        "severity": "LOW",
-        "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:C/C:L/I:N/A:N"
-      },
-      "cwe": [
-        "CWE-125"
-      ],
-      "ssvc": {
-        "exploitation": "poc",
-        "automatable": "no",
-        "technical_impact": "partial"
-      },
-      "description": "A guest-controlled cdb_offset value in the SRP information unit is not bounds-checked before being used in vscsi_fetch_desc(). A malicious guest can set a large cdb_offset to make the PAPR virtual SCSI adapter read past the end of its fixed-size IU buffer, causing an out-of-bounds heap read. This affects the pseries machine type with the spapr-vscsi device."
-    },
-    {
-      "cve_id": "CVE-2026-123069",
-      "state": "PUBLISHED",
-      "assigner": "redhat",
-      "date_published": "2026-12-17T11:35:18.156Z",
-      "vendor": "Red Hat",
-      "product": "Red Hat Enterprise Linux 10",
-      "cvss": {
-        "version": "cvssV3_1",
-        "score": 6.5,
-        "severity": "MEDIUM",
-        "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:C/C:N/I:N/A:H"
-      },
-      "cwe": [
-        "CWE-416"
-      ],
-      "ssvc": {
-        "exploitation": "poc",
-        "automatable": "no",
-        "technical_impact": "partial"
-      },
-      "description": "A use-after-free flaw was found in QEMU's KVM Xen emulation. The per-vCPU timers allocated by kvm_xen_init_vcpu() retain the owning CPUState pointer as their callback opaque, but no teardown path frees or cancels them on vCPU destruction. A guest can arm the periodic timer for a vCPU via VCPUOP_set_periodic_timer and then eject that vCPU via ACPI hotplug, leaving the armed timer pointing at a free"
-    },
-    {
-      "cve_id": "CVE-2026-16457",
-      "state": "PUBLISHED",
-      "assigner": "redhat",
-      "date_published": "2026-12-17T11:33:49.677Z",
-      "vendor": "Red Hat",
-      "product": "Red Hat Enterprise Linux 10",
-      "cvss": {
-        "version": "cvssV3_1",
-        "score": 6,
-        "severity": "MEDIUM",
-        "vector": "CVSS:3.1/AV:L/AC:L/PR:H/UI:N/S:C/C:N/I:N/A:H"
-      },
-      "cwe": [
-        "CWE-835"
-      ],
-      "ssvc": {
-        "exploitation": "poc",
-        "automatable": "no",
-        "technical_impact": "partial"
-      },
-      "description": "A flaw was found in QEMU's packed virtqueue implementation. When a malformed descriptor on a packed virtqueue causes an error, virtio_queue_empty() does not return true for broken packed vrings unlike split vrings, causing the device handler loop to spin at 100% host CPU indefinitely."
-    },
-    {
-      "cve_id": "CVE-2026-154851",
-      "state": "PUBLISHED",
-      "assigner": "VulDB",
-      "date_published": "2026-12-17T10:45:09.509Z",
-      "vendor": "modified",
-      "product": "eCommerce Shopsoftware",
-      "cvss": {
-        "version": "cvssV4_0",
-        "score": 5.1,
-        "severity": "MEDIUM",
-        "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:H/UI:N/VC:L/VI:L/VA:L/SC:N/SI:N/SA:N/E:P"
-      },
-      "cwe": [
-        "CWE-74",
-        "CWE-89"
-      ],
-      "ssvc": {
-        "exploitation": "poc",
-        "automatable": "no",
-        "technical_impact": "partial"
-      },
-      "description": "A security flaw has been discovered in modified eCommerce Shopsoftware up to 3.3.0. Affected is the function getSelectedCampaign of the file admin/includes/classes/campaigns.php of the component Admin Campaign Report. The manipulation of the argument campaign results in sql injection. The attack can be launched remotely. The exploit has been released to the public and may be used for attacks. Appl"
-    },
-    {
-      "cve_id": "CVE-2026-154823",
-      "state": "PUBLISHED",
-      "assigner": "VulnCheck",
-      "date_published": "2026-12-17T02:53:06.496Z",
-      "vendor": "aelassas",
-      "product": "wexflow",
-      "cvss": {
-        "version": "cvssV4_0",
-        "score": 8.7,
-        "severity": "HIGH",
-        "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N"
-      },
-      "cwe": [
-        "CWE-640"
-      ],
-      "ssvc": {
-        "exploitation": "poc",
-        "automatable": "no",
-        "technical_impact": "total"
-      },
-      "description": "Wexflow before 10.5 contains a weak password recovery vulnerability in the ResetPassword() handler for POST /api/v1/reset-password that allows any authenticated user to reset other accounts' passwords. Attackers can reset the SuperAdministrator password via the u parameter, then brute-force the predictable four-digit suffix without lockout to edit workflows that run host commands.",
-      "epss": {
-        "epss": 0.00523,
-        "percentile": 0.45929
-      }
-    },
-    {
-      "cve_id": "CVE-2026-154828",
-      "state": "PUBLISHED",
-      "assigner": "VulnCheck",
-      "date_published": "2026-12-17T02:53:00.720Z",
-      "vendor": "monoscope-tech",
-      "product": "monoscope",
-      "cvss": {
-        "version": "cvssV4_0",
-        "score": 5.1,
-        "severity": "MEDIUM",
-        "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:P/VC:L/VI:L/VA:N/SC:L/SI:L/SA:N"
-      },
-      "cwe": [
-        "CWE-79"
-      ],
-      "ssvc": {
-        "exploitation": "poc",
-        "automatable": "no",
-        "technical_impact": "partial"
-      },
-      "description": "Monoscope before 0.6.28 contains a stored cross-site scripting vulnerability in the Log Explorer that allows attackers holding a project ingest API key to inject HTML via log bodies. Attackers can submit logs through the OTLP /v1/logs endpoint containing an img tag with an onerror handler, which renders via unsafeHTML() to execute JavaScript in project members' browsers.",
-      "epss": {
-        "epss": 0.00409,
-        "percentile": 0.37033
-      }
-    },
-    {
-      "cve_id": "CVE-2026-154425",
-      "state": "PUBLISHED",
-      "assigner": "VulDB",
-      "date_published": "2026-12-17T01:45:13.779Z",
-      "vendor": "n8n-io",
-      "product": "n8n",
-      "cvss": {
-        "version": "cvssV4_0",
-        "score": 2.3,
-        "severity": "LOW",
-        "vector": "CVSS:4.0/AV:N/AC:H/AT:N/PR:L/UI:N/VC:N/VI:L/VA:N/SC:N/SI:N/SA:N/E:P"
-      },
-      "cwe": [
-        "CWE-285",
-        "CWE-863"
-      ],
-      "ssvc": {
-        "exploitation": "poc",
-        "automatable": "no",
-        "technical_impact": "partial"
-      },
-      "description": "A vulnerability was determined in n8n-io n8n up to 3.6.5. This affects the function parsePolicy of the file packages/cli/src/services/workflow-review-policy.service.ts of the component workflow-reviews.ee. Executing a manipulation can lead to incorrect authorization. The attack may be launched remotely. Attacks of this nature are highly complex. The exploitability is reported as difficult. The exp",
-      "epss": {
-        "epss": 0.00338,
-        "percentile": 0.28848
-      }
-    },
-    {
-      "cve_id": "CVE-2026-154742",
-      "state": "PUBLISHED",
-      "assigner": "VulnCheck",
-      "date_published": "2026-12-17T01:25:03.964Z",
-      "vendor": "SQLite",
-      "product": "SQLite",
-      "cvss": {
-        "version": "cvssV4_0",
-        "score": 4.8,
-        "severity": "MEDIUM",
-        "vector": "CVSS:4.0/AV:L/AC:L/AT:N/PR:L/UI:N/VC:L/VI:L/VA:N/SC:N/SI:N/SA:N"
-      },
-      "cwe": [
-        "CWE-125"
-      ],
-      "ssvc": {
-        "exploitation": "poc",
-        "automatable": "no",
-        "technical_impact": "partial"
-      },
-      "description": "SQLite through 3.55.0 built with FTS5 contains a heap buffer over-read in fts5FlushOneHash() when secure-delete is enabled, caused by fts5SegIterNext() not clearing the bDelete flag during fts5vocab scans. Attackers able to execute SQL statements can rewrite the same rowid within a transaction and read the resulting %_data blocks to disclose heap memory, including pointers, and corrupt the FTS5 in",
-      "epss": {
-        "epss": 0.00267,
-        "percentile": 0.19597
-      }
-    },
-    {
-      "cve_id": "CVE-2026-154418",
-      "state": "PUBLISHED",
-      "assigner": "VulDB",
-      "date_published": "2026-12-17T00:15:29.468Z",
-      "vendor": "awinogrodzki",
-      "product": "next-firebase-auth-edge",
+      "date_published": "2026-12-18T10:15:11.662Z",
+      "vendor": "TOTOLINK",
+      "product": "X6000R",
       "cvss": {
         "version": "cvssV4_0",
         "score": 6.9,
         "severity": "MEDIUM",
-        "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:L/VI:L/VA:L/SC:N/SI:N/SA:N/E:P"
-      },
-      "cwe": [
-        "CWE-1462",
-        "CWE-613"
-      ],
-      "ssvc": {
-        "exploitation": "poc",
-        "automatable": "yes",
-        "technical_impact": "partial"
-      },
-      "description": "A weakness has been identified in awinogrodzki next-firebase-auth-edge 1.12.0/1.12.1/1.13.0-canary.1. This issue affects the function setAuthCookies/getCustomIdAndRefreshTokens of the file src/next/cookies/index.ts of the component authMiddleware. This manipulation causes session expiration. It is possible to initiate the attack remotely. The exploit has been made available to the public and could",
-      "epss": {
-        "epss": 0.00843,
-        "percentile": 0.59742
-      }
-    },
-    {
-      "cve_id": "CVE-2026-154159",
-      "state": "PUBLISHED",
-      "assigner": "VulDB",
-      "date_published": "2026-12-16T21:45:18.955Z",
-      "vendor": "D-Link",
-      "product": "DIR-615",
-      "cvss": {
-        "version": "cvssV4_0",
-        "score": 8.7,
-        "severity": "HIGH",
-        "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N/E:P"
-      },
-      "cwe": [
-        "CWE-119",
-        "CWE-121"
-      ],
-      "ssvc": {
-        "exploitation": "poc",
-        "automatable": "yes",
-        "technical_impact": "partial"
-      },
-      "description": "A vulnerability was determined in D-Link DIR-615 2.5.11. This affects the function parse_special_char in the library libproject.so. Executing a manipulation can lead to stack-based buffer overflow. The attack can be executed remotely. The exploit has been publicly disclosed and may be utilized.",
-      "epss": {
-        "epss": 0.00989,
-        "percentile": 0.64188
-      }
-    },
-    {
-      "cve_id": "CVE-2026-154152",
-      "state": "PUBLISHED",
-      "assigner": "VulDB",
-      "date_published": "2026-12-16T20:45:20.687Z",
-      "vendor": "SourceCodester",
-      "product": "Document Tracking System",
-      "cvss": {
-        "version": "cvssV4_0",
-        "score": 6.9,
-        "severity": "MEDIUM",
-        "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:L/VI:L/VA:L/SC:N/SI:N/SA:N/E:P"
-      },
-      "cwe": [
-        "CWE-489"
-      ],
-      "ssvc": {
-        "exploitation": "poc",
-        "automatable": "yes",
-        "technical_impact": "partial"
-      },
-      "description": "A vulnerability was detected in SourceCodester Document Tracking System 1.0. This impacts an unknown function of the file sample_data.php. The manipulation results in active debug code. The attack can be launched remotely. The exploit is now public and may be used.",
-      "epss": {
-        "epss": 0.00679,
-        "percentile": 0.54058
-      }
-    },
-    {
-      "cve_id": "CVE-2026-154151",
-      "state": "PUBLISHED",
-      "assigner": "VulDB",
-      "date_published": "2026-12-16T20:30:21.187Z",
-      "vendor": "SourceCodester",
-      "product": "Expense Tracker",
-      "cvss": {
-        "version": "cvssV4_0",
-        "score": 6.9,
-        "severity": "MEDIUM",
-        "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:L/VA:N/SC:N/SI:N/SA:N/E:P"
+        "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:L/VI:N/VA:N/SC:N/SI:N/SA:N/E:P"
       },
       "cwe": [
         "CWE-287",
@@ -2270,46 +1950,174 @@
         "automatable": "yes",
         "technical_impact": "partial"
       },
-      "description": "A security vulnerability has been detected in SourceCodester Expense Tracker 1.0. This affects an unknown function of the file seed.php. The manipulation leads to missing authentication. The attack can be initiated remotely. The exploit has been disclosed publicly and may be used.",
-      "epss": {
-        "epss": 0.00825,
-        "percentile": 0.59185
-      }
+      "description": "A security flaw has been discovered in TOTOLINK X6000R 9.4.0cu.1640_B20260528. This vulnerability affects the function getSysStatusCfg of the file /cgi-bin/cstecgi.cgi of the component shttpd. Performing a manipulation results in missing authentication. The attack is possible to be carried out remotely. The exploit has been released to the public and may be used for attacks."
     },
     {
-      "cve_id": "CVE-2026-74231",
+      "cve_id": "CVE-2026-155290",
       "state": "PUBLISHED",
-      "assigner": "VulnCheck",
-      "date_published": "2026-12-16T20:20:14.983Z",
-      "vendor": "Themeum",
-      "product": "WP Mega Menu",
+      "assigner": "VulDB",
+      "date_published": "2026-12-18T09:30:11.822Z",
+      "vendor": "brendanheywood",
+      "product": "moodle-local_cleanurls",
+      "cvss": {
+        "version": "cvssV4_0",
+        "score": 6.9,
+        "severity": "MEDIUM",
+        "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:L/VI:N/VA:N/SC:N/SI:N/SA:N/E:P"
+      },
+      "cwe": [
+        "CWE-73",
+        "CWE-98"
+      ],
+      "ssvc": {
+        "exploitation": "poc",
+        "automatable": "yes",
+        "technical_impact": "partial"
+      },
+      "description": "A vulnerability was found in brendanheywood moodle-local_cleanurls up to a19329bd7514e6716a9aa963ab5b00817dd34f99. Affected by this vulnerability is an unknown functionality of the file local/cleanurls/router.php. The manipulation of the argument q results in improper control of filename for include/require statement in php program. The attack may be launched remotely. The exploit has been made pu"
+    },
+    {
+      "cve_id": "CVE-2026-155277",
+      "state": "PUBLISHED",
+      "assigner": "VulDB",
+      "date_published": "2026-12-18T09:15:11.501Z",
+      "vendor": "rishirajsinghjhelumi",
+      "product": "Restaurant-Management-Ordering-System",
+      "cvss": {
+        "version": "cvssV4_0",
+        "score": 6.9,
+        "severity": "MEDIUM",
+        "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:L/VI:L/VA:L/SC:N/SI:N/SA:N/E:P"
+      },
+      "cwe": [
+        "CWE-287",
+        "CWE-306"
+      ],
+      "ssvc": {
+        "exploitation": "poc",
+        "automatable": "yes",
+        "technical_impact": "partial"
+      },
+      "description": "A vulnerability has been found in rishirajsinghjhelumi Restaurant-Management-Ordering-System up to 807a43068225b963758c5dcf2b2515f57d03be62. Affected is an unknown function of the file admin.html of the component Administrative PHP Handler. The manipulation leads to missing authentication. The attack may be initiated remotely. The exploit has been disclosed to the public and may be used. This prod"
+    },
+    {
+      "cve_id": "CVE-2026-155273",
+      "state": "PUBLISHED",
+      "assigner": "VulDB",
+      "date_published": "2026-12-18T08:15:10.783Z",
+      "vendor": "togettoyou",
+      "product": "hub-mirror",
       "cvss": {
         "version": "cvssV4_0",
         "score": 5.3,
         "severity": "MEDIUM",
-        "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:N/VI:L/VA:N/SC:N/SI:N/SA:N"
+        "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:L/VI:L/VA:L/SC:N/SI:N/SA:N/E:P"
       },
       "cwe": [
-        "CWE-862"
+        "CWE-74",
+        "CWE-94"
       ],
       "ssvc": {
         "exploitation": "poc",
         "automatable": "no",
         "technical_impact": "partial"
       },
-      "description": "Themeum WP Mega Menu plugin for WordPress versions 1.4.2 and prior contains a missing authorization vulnerability in multiple AJAX handlers, including save_item_panel_column, wpmm_add_widget_to_item, wpmm_reorder_items, wpmm_reorder_row, and wpmm_reorder_col, that perform neither a capability check nor a nonce check. Authenticated attackers with Subscriber-level access can modify the wpmm_layout p",
+      "description": "A weakness has been identified in togettoyou hub-mirror up to 0a3cd37378e049a51b02edca7092fc6c670fff26. The affected element is an unknown function of the file .github/workflows/hub-mirror.yml of the component GitHub Actions Issue-Mirror Workflow. This manipulation of the argument content causes code injection. It is possible to initiate the attack remotely. The exploit has been made available to ",
       "epss": {
-        "epss": 0.00672,
-        "percentile": 0.53736
+        "epss": 0.00413,
+        "percentile": 0.37514
       }
     },
     {
-      "cve_id": "CVE-2026-154150",
+      "cve_id": "CVE-2026-155219",
       "state": "PUBLISHED",
       "assigner": "VulDB",
-      "date_published": "2026-12-16T20:15:17.360Z",
-      "vendor": "itsourcecode",
-      "product": "Electronic Judging System",
+      "date_published": "2026-12-18T07:30:22.547Z",
+      "vendor": "Linksys",
+      "product": "LN1400",
+      "cvss": {
+        "version": "cvssV4_0",
+        "score": 9.4,
+        "severity": "CRITICAL",
+        "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:H/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H/E:P"
+      },
+      "cwe": [
+        "CWE-77",
+        "CWE-78"
+      ],
+      "ssvc": {
+        "exploitation": "poc",
+        "automatable": "no",
+        "technical_impact": "total"
+      },
+      "description": "A flaw has been found in Linksys LN1400, MBE7000 and MX6200 1.0.14. Affected is the function stopBlinkingNodeLed of the file setup.lua of the component JNAP StopBlinkingNodeLed. This manipulation of the argument delayTimer causes os command injection. It is possible to initiate the attack remotely. The exploit has been published and may be used.",
+      "epss": {
+        "epss": 0.0367,
+        "percentile": 0.90224
+      }
+    },
+    {
+      "cve_id": "CVE-2026-155218",
+      "state": "PUBLISHED",
+      "assigner": "VulDB",
+      "date_published": "2026-12-18T07:15:14.795Z",
+      "vendor": "Tenda",
+      "product": "HG9",
+      "cvss": {
+        "version": "cvssV4_0",
+        "score": 9.4,
+        "severity": "CRITICAL",
+        "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:P/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H/E:P"
+      },
+      "cwe": [
+        "CWE-77",
+        "CWE-78"
+      ],
+      "ssvc": {
+        "exploitation": "poc",
+        "automatable": "no",
+        "technical_impact": "total"
+      },
+      "description": "A vulnerability was detected in Tenda HG9 and HG10 56.1.1.11. This impacts the function formImportOMCIShell of the component Boa. The manipulation of the argument File results in os command injection. The attack may be performed from remote. The exploit is now public and may be used.",
+      "epss": {
+        "epss": 0.01932,
+        "percentile": 0.81127
+      }
+    },
+    {
+      "cve_id": "CVE-2026-155214",
+      "state": "PUBLISHED",
+      "assigner": "VulDB",
+      "date_published": "2026-12-18T06:30:11.615Z",
+      "vendor": "deepseek-ai",
+      "product": "deepseek-harness",
+      "cvss": {
+        "version": "cvssV4_0",
+        "score": 4.8,
+        "severity": "MEDIUM",
+        "vector": "CVSS:4.0/AV:L/AC:L/AT:N/PR:L/UI:N/VC:N/VI:L/VA:N/SC:N/SI:N/SA:N/E:P"
+      },
+      "cwe": [
+        "CWE-59"
+      ],
+      "ssvc": {
+        "exploitation": "poc",
+        "automatable": "no",
+        "technical_impact": "partial"
+      },
+      "description": "A vulnerability was identified in deepseek-ai deepseek-harness up to 0.3.0-rc.3. This affects an unknown part of the file packages/sandbox/sandbox-local/src/profiles.ts. Such manipulation leads to link following. The attack must be carried out locally. The exploit is publicly available and might be used.",
+      "epss": {
+        "epss": 0.00172,
+        "percentile": 0.0663
+      }
+    },
+    {
+      "cve_id": "CVE-2026-155213",
+      "state": "PUBLISHED",
+      "assigner": "VulDB",
+      "date_published": "2026-12-18T06:15:21.561Z",
+      "vendor": "DarkMatter-999",
+      "product": "college-management-system",
       "cvss": {
         "version": "cvssV4_0",
         "score": 6.9,
@@ -2325,24 +2133,658 @@
         "automatable": "yes",
         "technical_impact": "partial"
       },
-      "description": "A weakness has been identified in itsourcecode Electronic Judging System 1.0. The impacted element is an unknown function of the file db/cultural.sql. Executing a manipulation can lead to file and directory information exposure. It is possible to launch the attack remotely. The exploit has been made available to the public and could be used for attacks.",
+      "description": "A vulnerability was detected in DarkMatter-999 college-management-system up to ad939821801b51a27cbcf7cf105c1346b62bbd2e. This affects an unknown function of the component Server Configuration. Performing a manipulation results in file and directory information exposure. The attack may be initiated remotely. The exploit is now public and may be used. This product uses a rolling release model to del",
       "epss": {
-        "epss": 0.00724,
-        "percentile": 0.55801
+        "epss": 0.00561,
+        "percentile": 0.48253
       }
     },
     {
-      "cve_id": "CVE-2026-154149",
+      "cve_id": "CVE-2026-155205",
       "state": "PUBLISHED",
       "assigner": "VulDB",
-      "date_published": "2026-12-16T20:00:21.412Z",
-      "vendor": "itsourcecode",
-      "product": "Electronic Judging System",
+      "date_published": "2026-12-18T05:30:18.651Z",
+      "vendor": "n/a",
+      "product": "RT-Thread",
+      "cvss": {
+        "version": "cvssV4_0",
+        "score": 4.8,
+        "severity": "MEDIUM",
+        "vector": "CVSS:4.0/AV:L/AC:L/AT:N/PR:L/UI:N/VC:N/VI:L/VA:L/SC:N/SI:N/SA:N/E:P"
+      },
+      "cwe": [
+        "CWE-119",
+        "CWE-787"
+      ],
+      "ssvc": {
+        "exploitation": "poc",
+        "automatable": "no",
+        "technical_impact": "partial"
+      },
+      "description": "A security vulnerability has been detected in RT-Thread 5.3.0. This impacts the function _can_control of the file bsp/nxp/mcx/mcxa/libraries/drivers/drv_can.c of the component NXP FlexCAN CAN Driver. The manipulation of the argument hdr_bank leads to out-of-bounds write. The attack must be carried out locally. The exploit has been disclosed publicly and may be used. The identifier of the patch is ",
+      "epss": {
+        "epss": 0.00159,
+        "percentile": 0.05028
+      }
+    },
+    {
+      "cve_id": "CVE-2026-155204",
+      "state": "PUBLISHED",
+      "assigner": "VulDB",
+      "date_published": "2026-12-18T05:15:23.127Z",
+      "vendor": "n/a",
+      "product": "RT-Thread",
+      "cvss": {
+        "version": "cvssV4_0",
+        "score": 4.8,
+        "severity": "MEDIUM",
+        "vector": "CVSS:4.0/AV:L/AC:L/AT:N/PR:L/UI:N/VC:L/VI:L/VA:L/SC:N/SI:N/SA:N/E:P"
+      },
+      "cwe": [
+        "CWE-119",
+        "CWE-125"
+      ],
+      "ssvc": {
+        "exploitation": "poc",
+        "automatable": "no",
+        "technical_impact": "partial"
+      },
+      "description": "A weakness has been identified in RT-Thread up to 5.3.0. This affects the function a153_adc_enabled/a153_get_adc_value/at32_adc_enabled/at32_get_adc_value of the file bsp/nxp/mcx/mcxa/Libraries/drivers/drv_adc.c of the component NXP MCX LPADC ADC Driver. Executing a manipulation of the argument channel can lead to out-of-bounds read. The attack is restricted to local execution. The exploit has bee",
+      "epss": {
+        "epss": 0.0016,
+        "percentile": 0.05165
+      }
+    },
+    {
+      "cve_id": "CVE-2026-155199",
+      "state": "PUBLISHED",
+      "assigner": "VulDB",
+      "date_published": "2026-12-18T04:15:18.037Z",
+      "vendor": "OSGeo",
+      "product": "GDAL",
+      "cvss": {
+        "version": "cvssV4_0",
+        "score": 4.8,
+        "severity": "MEDIUM",
+        "vector": "CVSS:4.0/AV:L/AC:L/AT:N/PR:L/UI:N/VC:N/VI:N/VA:L/SC:N/SI:N/SA:N/E:P"
+      },
+      "cwe": [
+        "CWE-119",
+        "CWE-787"
+      ],
+      "ssvc": {
+        "exploitation": "poc",
+        "automatable": "no",
+        "technical_impact": "partial"
+      },
+      "description": "A vulnerability was found in OSGeo GDAL up to 3.13.3. This issue affects the function EHgetmetavalue of the file frmts/hdf4/hdf-eos/EHapi.c of the component HDF4 Driver. The manipulation results in out-of-bounds write. The attack needs to be approached locally. The exploit has been made public and could be used. Upgrading to version 3.13.4 is capable of addressing this issue. The patch is identifi",
+      "epss": {
+        "epss": 0.00168,
+        "percentile": 0.0604
+      }
+    },
+    {
+      "cve_id": "CVE-2026-155194",
+      "state": "PUBLISHED",
+      "assigner": "VulDB",
+      "date_published": "2026-12-18T03:30:27.459Z",
+      "vendor": "Hippyll",
+      "product": "StaffManagementSystem",
+      "cvss": {
+        "version": "cvssV4_0",
+        "score": 4.8,
+        "severity": "MEDIUM",
+        "vector": "CVSS:4.0/AV:L/AC:L/AT:N/PR:L/UI:N/VC:N/VI:N/VA:L/SC:N/SI:N/SA:N/E:P"
+      },
+      "cwe": [
+        "CWE-119",
+        "CWE-127"
+      ],
+      "ssvc": {
+        "exploitation": "poc",
+        "automatable": "no",
+        "technical_impact": "partial"
+      },
+      "description": "A vulnerability was detected in Hippyll StaffManagementSystem up to e86f42664ccfff9bcc515503ae68de28d811b74f. The impacted element is the function myGetString of the file public/myGetString.c. The manipulation of the argument pstrbuf results in buffer under-read. The attack needs to be approached locally. The exploit is now public and may be used. This product utilizes a rolling release system for",
+      "epss": {
+        "epss": 0.0016,
+        "percentile": 0.05145
+      }
+    },
+    {
+      "cve_id": "CVE-2026-155193",
+      "state": "PUBLISHED",
+      "assigner": "VulDB",
+      "date_published": "2026-12-18T03:15:26.250Z",
+      "vendor": "Hippyll",
+      "product": "StaffManagementSystem",
       "cvss": {
         "version": "cvssV4_0",
         "score": 5.3,
         "severity": "MEDIUM",
-        "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:L/VI:L/VA:L/SC:N/SI:N/SA:N/E:P"
+        "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:P/VC:L/VI:L/VA:L/SC:N/SI:N/SA:N/E:P"
+      },
+      "cwe": [
+        "CWE-119",
+        "CWE-122"
+      ],
+      "ssvc": {
+        "exploitation": "poc",
+        "automatable": "no",
+        "technical_impact": "partial"
+      },
+      "description": "A security vulnerability has been detected in Hippyll StaffManagementSystem up to e86f42664ccfff9bcc515503ae68de28d811b74f. The affected element is the function queryStaffOwnInfo of the file client/handleServer.c. The manipulation leads to heap-based buffer overflow. The attack is possible to be carried out remotely. The exploit has been disclosed publicly and may be used. This product adopts a ro",
+      "epss": {
+        "epss": 0.00452,
+        "percentile": 0.40932
+      }
+    },
+    {
+      "cve_id": "CVE-2026-155190",
+      "state": "PUBLISHED",
+      "assigner": "VulDB",
+      "date_published": "2026-12-18T02:30:26.255Z",
+      "vendor": "Hippyll",
+      "product": "StaffManagementSystem",
+      "cvss": {
+        "version": "cvssV4_0",
+        "score": 6.9,
+        "severity": "MEDIUM",
+        "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:L/VI:L/VA:L/SC:N/SI:N/SA:N/E:P"
+      },
+      "cwe": [
+        "CWE-119",
+        "CWE-122"
+      ],
+      "ssvc": {
+        "exploitation": "poc",
+        "automatable": "yes",
+        "technical_impact": "partial"
+      },
+      "description": "A vulnerability was identified in Hippyll StaffManagementSystem up to e86f42664ccfff9bcc515503ae68de28d811b74f. This vulnerability affects the function recvPDU of the file public/smsProtocal.c of the component Wire Protocol Receiver. Such manipulation leads to heap-based buffer overflow. The attack may be launched remotely. The exploit is publicly available and might be used. This product operates",
+      "epss": {
+        "epss": 0.00565,
+        "percentile": 0.48438
+      }
+    },
+    {
+      "cve_id": "CVE-2026-155189",
+      "state": "PUBLISHED",
+      "assigner": "VulDB",
+      "date_published": "2026-12-18T02:15:23.573Z",
+      "vendor": "meihao1203",
+      "product": "Student-Information-Manage-System",
+      "cvss": {
+        "version": "cvssV4_0",
+        "score": 4.8,
+        "severity": "MEDIUM",
+        "vector": "CVSS:4.0/AV:L/AC:L/AT:N/PR:L/UI:N/VC:L/VI:N/VA:N/SC:N/SI:N/SA:N/E:P"
+      },
+      "cwe": [
+        "CWE-310",
+        "CWE-312"
+      ],
+      "ssvc": {
+        "exploitation": "poc",
+        "automatable": "no",
+        "technical_impact": "partial"
+      },
+      "description": "A vulnerability was determined in meihao1203 Student-Information-Manage-System up to bbfa41c4002d0cc7052bdf463152a7c164bb7db5. This affects an unknown part of the file Linux/src/fun.c of the component Account Management. This manipulation of the argument user_password causes cleartext storage of sensitive information. The attack requires local access. The exploit has been publicly disclosed and ma",
+      "epss": {
+        "epss": 0.00109,
+        "percentile": 0.01268
+      }
+    },
+    {
+      "cve_id": "CVE-2026-155185",
+      "state": "PUBLISHED",
+      "assigner": "VulDB",
+      "date_published": "2026-12-18T01:15:28.253Z",
+      "vendor": "meihao1203",
+      "product": "Student-Information-Manage-System",
+      "cvss": {
+        "version": "cvssV4_0",
+        "score": 4.8,
+        "severity": "MEDIUM",
+        "vector": "CVSS:4.0/AV:L/AC:L/AT:N/PR:L/UI:N/VC:L/VI:L/VA:L/SC:N/SI:N/SA:N/E:P"
+      },
+      "cwe": [
+        "CWE-119",
+        "CWE-416"
+      ],
+      "ssvc": {
+        "exploitation": "poc",
+        "automatable": "no",
+        "technical_impact": "partial"
+      },
+      "description": "A flaw has been found in meihao1203 Student-Information-Manage-System up to bbfa41c4002d0cc7052bdf463152a7c164bb7db5. Affected is the function delete_user_account of the file Linux/src/fun.c of the component Account Management. Executing a manipulation can lead to use after free. The attack needs to be launched locally. The exploit has been published and may be used. This product takes the approac",
+      "epss": {
+        "epss": 0.00159,
+        "percentile": 0.05027
+      }
+    },
+    {
+      "cve_id": "CVE-2026-155183",
+      "state": "PUBLISHED",
+      "assigner": "VulDB",
+      "date_published": "2026-12-18T01:00:26.765Z",
+      "vendor": "DrayTek",
+      "product": "Vigor2960",
+      "cvss": {
+        "version": "cvssV4_0",
+        "score": 9.4,
+        "severity": "CRITICAL",
+        "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:H/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H/E:P"
+      },
+      "cwe": [
+        "CWE-74",
+        "CWE-77"
+      ],
+      "ssvc": {
+        "exploitation": "poc",
+        "automatable": "no",
+        "technical_impact": "total"
+      },
+      "description": "A weakness has been identified in DrayTek Vigor2960 up to 1.5.1.6. The impacted element is the function sub_14914 of the file /cgi-bin/mainfunction.cgi. This manipulation of the argument mac_addr causes command injection. The attack is possible to be carried out remotely. The exploit has been made available to the public and could be used for attacks. Upgrading to version 1.5.1.7 is sufficient to ",
+      "epss": {
+        "epss": 0.0339,
+        "percentile": 0.89426
+      }
+    },
+    {
+      "cve_id": "CVE-2026-97392",
+      "state": "PUBLISHED",
+      "assigner": "GitHub_M",
+      "date_published": "2026-12-18T00:08:57.353Z",
+      "vendor": "dcostenco",
+      "product": "prism-coder",
+      "cvss": {
+        "version": "cvssV3_1",
+        "score": 9.4,
+        "severity": "CRITICAL",
+        "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:L"
+      },
+      "cwe": [
+        "CWE-306"
+      ],
+      "ssvc": {
+        "exploitation": "poc",
+        "automatable": "yes",
+        "technical_impact": "total"
+      },
+      "description": "Prism Coder provides persistent session memory for AI coding agents. Prior to version 19.2.5, the HTTP bridge forwards network requests to the internal MCP gateway without authentication. A remote caller who can reach the bridge can read persistent project context and modify stored project memory that future AI sessions use. Version 19.2.5 is listed as patched.",
+      "epss": {
+        "epss": 0.00543,
+        "percentile": 0.4716
+      }
+    },
+    {
+      "cve_id": "CVE-2026-155180",
+      "state": "PUBLISHED",
+      "assigner": "VulDB",
+      "date_published": "2026-12-17T23:45:24.796Z",
+      "vendor": "DrayTek",
+      "product": "Vigor2960",
+      "cvss": {
+        "version": "cvssV4_0",
+        "score": 6.9,
+        "severity": "MEDIUM",
+        "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:H/UI:N/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N/E:P"
+      },
+      "cwe": [
+        "CWE-119",
+        "CWE-121"
+      ],
+      "ssvc": {
+        "exploitation": "poc",
+        "automatable": "no",
+        "technical_impact": "partial"
+      },
+      "description": "A vulnerability was determined in DrayTek Vigor2960 1.5.1.6. This issue affects some unknown processing of the file mainfunction.cgi of the component cfgimport. Executing a manipulation can lead to stack-based buffer overflow. The attack may be launched remotely. The exploit has been publicly disclosed and may be utilized. Upgrading to version 1.5.1.7 is capable of addressing this issue. Upgrading",
+      "epss": {
+        "epss": 0.00749,
+        "percentile": 0.56734
+      }
+    },
+    {
+      "cve_id": "CVE-2026-155356",
+      "state": "PUBLISHED",
+      "assigner": "VulnCheck",
+      "date_published": "2026-12-17T22:39:04.885Z",
+      "vendor": "stumpapp",
+      "product": "Stump",
+      "cvss": {
+        "version": "cvssV4_0",
+        "score": 5.1,
+        "severity": "MEDIUM",
+        "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:P/VC:L/VI:L/VA:N/SC:L/SI:L/SA:N"
+      },
+      "cwe": [
+        "CWE-79"
+      ],
+      "ssvc": {
+        "exploitation": "poc",
+        "automatable": "no",
+        "technical_impact": "partial"
+      },
+      "description": "Stump before 0.1.15 contains a stored cross-site scripting vulnerability in the MarkdownPreview component that allows authenticated users with EDIT_METADATA permission to inject raw HTML into book descriptions rendered via rehype-raw without sanitization. Attackers can embed iframe srcdoc payloads in descriptions or imported EPUB metadata to execute JavaScript in viewers' browsers, including the s",
+      "epss": {
+        "epss": 0.00298,
+        "percentile": 0.23864
+      }
+    },
+    {
+      "cve_id": "CVE-2026-155359",
+      "state": "PUBLISHED",
+      "assigner": "VulnCheck",
+      "date_published": "2026-12-17T22:39:01.423Z",
+      "vendor": "thomiceli",
+      "product": "opengist",
+      "cvss": {
+        "version": "cvssV4_0",
+        "score": 8.7,
+        "severity": "HIGH",
+        "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:H/VA:N/SC:N/SI:N/SA:N"
+      },
+      "cwe": [
+        "CWE-863"
+      ],
+      "ssvc": {
+        "exploitation": "poc",
+        "automatable": "yes",
+        "technical_impact": "partial"
+      },
+      "description": "OpenGist before 1.16.0 contains an incorrect authorization vulnerability in the GitHttp handler that allows unauthenticated attackers to write to gists by mismatching the service parameter. Attackers can send a POST to the git-receive-pack path with service=git-upload-pack and a valid pack to bypass handlePush credential checks and replace public or unlisted gist contents.",
+      "epss": {
+        "epss": 0.00507,
+        "percentile": 0.44871
+      }
+    },
+    {
+      "cve_id": "CVE-2026-155363",
+      "state": "PUBLISHED",
+      "assigner": "VulnCheck",
+      "date_published": "2026-12-17T22:38:55.768Z",
+      "vendor": "PhiLFitters",
+      "product": "kafe2",
+      "cvss": {
+        "version": "cvssV4_0",
+        "score": 8.5,
+        "severity": "HIGH",
+        "vector": "CVSS:4.0/AV:L/AC:L/AT:N/PR:N/UI:P/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N"
+      },
+      "cwe": [
+        "CWE-184"
+      ],
+      "ssvc": {
+        "exploitation": "poc",
+        "automatable": "no",
+        "technical_impact": "total"
+      },
+      "description": "kafe2 through 2.11.0 contains an incomplete denylist vulnerability in _parse_function() in yaml_drepr.py that allows attackers to execute code through crafted fit file model functions. Attackers can assemble dunder attribute names from string fragments and pass them to getattr to reach __import__('os'), executing operating system commands as the user loading the file.",
+      "epss": {
+        "epss": 0.00196,
+        "percentile": 0.09517
+      }
+    },
+    {
+      "cve_id": "CVE-2026-155367",
+      "state": "PUBLISHED",
+      "assigner": "VulnCheck",
+      "date_published": "2026-12-17T22:38:51.057Z",
+      "vendor": "EleutherAI",
+      "product": "lm-evaluation-harness",
+      "cvss": {
+        "version": "cvssV4_0",
+        "score": 8.5,
+        "severity": "HIGH",
+        "vector": "CVSS:4.0/AV:L/AC:L/AT:N/PR:N/UI:P/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N"
+      },
+      "cwe": [
+        "CWE-95"
+      ],
+      "ssvc": {
+        "exploitation": "poc",
+        "automatable": "no",
+        "technical_impact": "total"
+      },
+      "description": "EleutherAI lm-evaluation-harness 0.4.7 through 0.4.13 contains a code injection vulnerability in the SCORE math grader, which passes model boxed answers to sympy parse_expr(). Attackers controlling model output through a published checkpoint or API endpoint can return a crafted \\boxed{} Python expression to execute code as the evaluating user.",
+      "epss": {
+        "epss": 0.00241,
+        "percentile": 0.15937
+      }
+    },
+    {
+      "cve_id": "CVE-2026-154269",
+      "state": "PUBLISHED",
+      "assigner": "drupal",
+      "date_published": "2026-12-17T20:24:33.512Z",
+      "vendor": "Drupal",
+      "product": "Drupal core",
+      "cvss": {
+        "version": "cvssV3_1",
+        "score": 5.3,
+        "severity": "MEDIUM",
+        "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:L/I:N/A:N"
+      },
+      "cwe": [
+        "CWE-863"
+      ],
+      "ssvc": {
+        "exploitation": "active",
+        "automatable": "yes",
+        "technical_impact": "partial"
+      },
+      "description": "Incorrect Authorization vulnerability in Drupal Drupal core allows Forceful Browsing. This issue affects Drupal core versions: from 0.0.0 to 10.6.24, from 11.0.0 to 11.4.15, from 11.5.0 to 11.5.1, from 12.0.0 to 12.0.1.",
+      "epss": {
+        "epss": 0.00604,
+        "percentile": 0.50522
+      }
+    },
+    {
+      "cve_id": "CVE-2026-97375",
+      "state": "PUBLISHED",
+      "assigner": "GitHub_M",
+      "date_published": "2026-12-17T18:53:47.987Z",
+      "vendor": "Athou",
+      "product": "commafeed",
+      "cvss": {
+        "version": "cvssV3_1",
+        "score": 4.9,
+        "severity": "MEDIUM",
+        "vector": "CVSS:3.1/AV:N/AC:H/PR:L/UI:N/S:C/C:L/I:L/A:N"
+      },
+      "cwe": [
+        "CWE-918"
+      ],
+      "ssvc": {
+        "exploitation": "poc",
+        "automatable": "no",
+        "technical_impact": "partial"
+      },
+      "description": "CommaFeed is a self-hosted RSS reader. The optional server-side request forgery protection in versions 7.1.0 and prior does not recognize IPv6 Unique Local Addresses or IPv4 carrier-grade NAT space as internal. An authenticated user can cause the server to make requests to reachable services in those ranges even when operators enable the protection. Version 7.2.0 is listed as patched.",
+      "epss": {
+        "epss": 0.00207,
+        "percentile": 0.1107
+      }
+    },
+    {
+      "cve_id": "CVE-2026-94466",
+      "state": "PUBLISHED",
+      "assigner": "GitHub_M",
+      "date_published": "2026-12-17T18:35:20.622Z",
+      "vendor": "ChurchCRM",
+      "product": "CRM",
+      "cvss": {
+        "version": "cvssV4_0",
+        "score": 5.3,
+        "severity": "MEDIUM",
+        "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:P/VC:N/VI:N/VA:N/SC:L/SI:L/SA:N"
+      },
+      "cwe": [
+        "CWE-79",
+        "CWE-80"
+      ],
+      "ssvc": {
+        "exploitation": "poc",
+        "automatable": "yes",
+        "technical_impact": "partial"
+      },
+      "description": "ChurchCRM is an open-source church management system. Prior to version 7.4.3, ChurchCRM's kiosk check-in, check-out, and notification actions verify that a device is accepted and assigned to an event, but do not verify that the targeted person belongs to its roster. An attacker able to act as an accepted kiosk can alter attendance and timeline records for people outside the roster and trigger emai",
+      "epss": {
+        "epss": 0.00444,
+        "percentile": 0.40212
+      }
+    },
+    {
+      "cve_id": "CVE-2026-94465",
+      "state": "PUBLISHED",
+      "assigner": "GitHub_M",
+      "date_published": "2026-12-17T18:10:28.212Z",
+      "vendor": "ChurchCRM",
+      "product": "CRM",
+      "cvss": {
+        "version": "cvssV4_0",
+        "score": 5.3,
+        "severity": "MEDIUM",
+        "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:P/VC:N/VI:N/VA:N/SC:L/SI:L/SA:N"
+      },
+      "cwe": [
+        "CWE-79",
+        "CWE-80"
+      ],
+      "ssvc": {
+        "exploitation": "poc",
+        "automatable": "no",
+        "technical_impact": "partial"
+      },
+      "description": "ChurchCRM is an open-source church management system. Prior to version 7.4.3, ChurchCRM's member role change page reflects a query parameter into HTML without sanitizing or encoding it. An attacker can run script in the signed-in session of a user with Manage Groups & Roles permission who opens a crafted link. Version 7.4.3 is listed as patched.",
+      "epss": {
+        "epss": 0.00444,
+        "percentile": 0.40212
+      }
+    },
+    {
+      "cve_id": "CVE-2026-155155",
+      "state": "PUBLISHED",
+      "assigner": "VulnCheck",
+      "date_published": "2026-12-17T18:00:11.587Z",
+      "vendor": "ffalt",
+      "product": "pdf.js-extract",
+      "cvss": {
+        "version": "cvssV4_0",
+        "score": 8.7,
+        "severity": "HIGH",
+        "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:H/VA:N/SC:N/SI:N/SA:N"
+      },
+      "cwe": [
+        "CWE-22"
+      ],
+      "ssvc": {
+        "exploitation": "poc",
+        "automatable": "yes",
+        "technical_impact": "partial"
+      },
+      "description": "pdf.js-extract 1.0.0 before 1.0.2 contains a path traversal vulnerability in getAttachments() that returns raw /EmbeddedFiles name-tree keys as attachment filenames. Attackers can supply a PDF with traversal sequences, absolute paths, or Windows drive paths so applications writing attachments create or overwrite files outside the intended directory.",
+      "epss": {
+        "epss": 0.00513,
+        "percentile": 0.45265
+      }
+    },
+    {
+      "cve_id": "CVE-2026-155164",
+      "state": "PUBLISHED",
+      "assigner": "VulnCheck",
+      "date_published": "2026-12-17T18:00:00.907Z",
+      "vendor": "KnifeLemon",
+      "product": "Filee",
+      "cvss": {
+        "version": "cvssV4_0",
+        "score": 4.8,
+        "severity": "MEDIUM",
+        "vector": "CVSS:4.0/AV:L/AC:L/AT:N/PR:N/UI:P/VC:L/VI:N/VA:N/SC:N/SI:N/SA:N"
+      },
+      "cwe": [
+        "CWE-184"
+      ],
+      "ssvc": {
+        "exploitation": "poc",
+        "automatable": "no",
+        "technical_impact": "partial"
+      },
+      "description": "Filee 2.4.0 before 2.7.0 contains an incomplete denylist vulnerability in LinkedContent.StripRtf() that allows attackers to bypass INCLUDEPICTURE field renaming in RTF documents. Attackers can place a \\fldrslt control word before the INCLUDEPICTURE keyword so LibreOffice embeds pictures from local victim paths into converted output.",
+      "epss": {
+        "epss": 0.00178,
+        "percentile": 0.07445
+      }
+    },
+    {
+      "cve_id": "CVE-2026-155171",
+      "state": "PUBLISHED",
+      "assigner": "VulnCheck",
+      "date_published": "2026-12-17T17:59:52.947Z",
+      "vendor": "CuyZ",
+      "product": "Valinor",
+      "cvss": {
+        "version": "cvssV4_0",
+        "score": 6.9,
+        "severity": "MEDIUM",
+        "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:L/VA:N/SC:N/SI:N/SA:N"
+      },
+      "cwe": [
+        "CWE-235"
+      ],
+      "ssvc": {
+        "exploitation": "poc",
+        "automatable": "yes",
+        "technical_impact": "partial"
+      },
+      "description": "CuyZ Valinor 2.4.0 before 2.8.1 contains a key collision check bypass in KeyConverterNodeBuilder::convert() that records keys only when the converter changes them. Attackers can submit an already-converted key followed by a variant like role_ to override mapped values while raw-input WAFs, allow-lists or signature checks see the first value.",
+      "epss": {
+        "epss": 0.00448,
+        "percentile": 0.40585
+      }
+    },
+    {
+      "cve_id": "CVE-2026-154881",
+      "state": "PUBLISHED",
+      "assigner": "VulDB",
+      "date_published": "2026-12-17T17:45:21.383Z",
+      "vendor": "n/a",
+      "product": "TinaCMS",
+      "cvss": {
+        "version": "cvssV4_0",
+        "score": 5.3,
+        "severity": "MEDIUM",
+        "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:L/VI:L/VA:L/SC:N/SI:N/SA:N/E:X"
+      },
+      "cwe": [
+        "CWE-284",
+        "CWE-434"
+      ],
+      "ssvc": {
+        "exploitation": "poc",
+        "automatable": "no",
+        "technical_impact": "partial"
+      },
+      "description": "A flaw has been found in TinaCMS up to 3.15.4. This issue affects the function Save of the file packages/v4/@tinacms/tinacms/src/plugins/media/local/server/local-media.ts of the component Local Media Upload Plugin. This manipulation causes unrestricted upload. The attack can be initiated remotely. Patch name: 64e3517ec2959ca11484c35799c4f6eee2056acb. It is advisable to upgrade the affected compone",
+      "epss": {
+        "epss": 0.00427,
+        "percentile": 0.38779
+      }
+    },
+    {
+      "cve_id": "CVE-2026-154879",
+      "state": "PUBLISHED",
+      "assigner": "VulDB",
+      "date_published": "2026-12-17T17:15:15.109Z",
+      "vendor": "Nextblock",
+      "product": "CMS",
+      "cvss": {
+        "version": "cvssV4_0",
+        "score": 6.9,
+        "severity": "MEDIUM",
+        "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:L/VI:L/VA:L/SC:N/SI:N/SA:N/E:P"
       },
       "cwe": [
         "CWE-862",
@@ -2350,20 +2792,20 @@
       ],
       "ssvc": {
         "exploitation": "poc",
-        "automatable": "no",
+        "automatable": "yes",
         "technical_impact": "partial"
       },
-      "description": "A security flaw has been discovered in itsourcecode Electronic Judging System 1.0. The affected element is an unknown function of the file session.php of the component Admin Back-Office Session Gate. Performing a manipulation results in missing authorization. It is possible to initiate the attack remotely. The exploit has been released to the public and may be used for attacks.",
+      "description": "A security vulnerability has been detected in Nextblock CMS up to 0.23.11. This affects the function completeSetup of the file apps/nextblock/lib/setup/actions.ts of the component Setup Action. The manipulation of the argument resetFirst/envValues leads to missing authorization. It is possible to initiate the attack remotely. The exploit has been disclosed publicly and may be used. The vendor was ",
       "epss": {
-        "epss": 0.0055,
-        "percentile": 0.47563
+        "epss": 0.00452,
+        "percentile": 0.40885
       }
     },
     {
-      "cve_id": "CVE-2026-154484",
+      "cve_id": "CVE-2026-155143",
       "state": "PUBLISHED",
       "assigner": "VulnCheck",
-      "date_published": "2026-12-16T19:59:40.243Z",
+      "date_published": "2026-12-17T17:13:15.560Z",
       "vendor": "SigNoz",
       "product": "signoz",
       "cvss": {
@@ -2380,296 +2822,24 @@
         "automatable": "no",
         "technical_impact": "partial"
       },
-      "description": "SigNoz from 0.52.0 before 0.154.1 contains a ClickHouse sql injection vulnerability that allows authenticated Viewer users to inject SQL through variables sent to legacy /api/v1/messaging-queues/kafka endpoints. Attackers can place single quotes in topic, partition, consumer_group, or service_name values to bypass filters, read reachable ClickHouse tables, and degrade ClickHouse performance.",
+      "description": "SigNoz from 0.18.0 before 0.156.0 contains an sql injection vulnerability that allows authenticated Viewer users to inject ClickHouse SQL by supplying crafted attribute key names to legacy v3/v4 query_range and autocomplete endpoints. Attackers can place a single quote in key names, filter keys, or orderBy fields to break out of literals, reading system tables and running expensive subqueries that",
       "epss": {
-        "epss": 0.0035,
-        "percentile": 0.30388
+        "epss": 0.00382,
+        "percentile": 0.34107
       }
     },
     {
-      "cve_id": "CVE-2026-154146",
-      "state": "PUBLISHED",
-      "assigner": "VulDB",
-      "date_published": "2026-12-16T19:15:19.227Z",
-      "vendor": "n/a",
-      "product": "HestiaCP",
-      "cvss": {
-        "version": "cvssV4_0",
-        "score": 9.4,
-        "severity": "CRITICAL",
-        "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H/E:P"
-      },
-      "cwe": [
-        "CWE-77",
-        "CWE-78"
-      ],
-      "ssvc": {
-        "exploitation": "poc",
-        "automatable": "no",
-        "technical_impact": "total"
-      },
-      "description": "A vulnerability was determined in HestiaCP up to 1.10.5. This issue affects the function add_web_config of the file func/domain.sh. This manipulation of the argument v-custom-doc-folder causes os command injection. The attack is possible to be carried out remotely. The exploit has been publicly disclosed and may be utilized. Upgrading to version 1.10.6 is capable of addressing this issue. Patch na",
-      "epss": {
-        "epss": 0.03483,
-        "percentile": 0.89692
-      }
-    },
-    {
-      "cve_id": "CVE-2026-94469",
-      "state": "PUBLISHED",
-      "assigner": "GitHub_M",
-      "date_published": "2026-12-16T19:14:30.442Z",
-      "vendor": "ChurchCRM",
-      "product": "CRM",
-      "cvss": {
-        "version": "cvssV4_0",
-        "score": 5.3,
-        "severity": "MEDIUM",
-        "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:P/VC:N/VI:N/VA:N/SC:L/SI:L/SA:N"
-      },
-      "cwe": [
-        "CWE-79",
-        "CWE-80"
-      ],
-      "ssvc": {
-        "exploitation": "poc",
-        "automatable": "no",
-        "technical_impact": "partial"
-      },
-      "description": "ChurchCRM is an open-source church management system. Prior to version 7.4.3, ChurchCRM's dashboard renders a stored family address from the API into an unescaped HTML attribute in the Recently Added or Recently Updated Families widget. A user with record add or edit permission, or an unauthenticated user where self-registration is enabled, can cause script to run in the session of a signed-in use",
-      "epss": {
-        "epss": 0.00867,
-        "percentile": 0.60481
-      }
-    },
-    {
-      "cve_id": "CVE-2026-18494",
-      "state": "PUBLISHED",
-      "assigner": "redhat",
-      "date_published": "2026-12-16T18:38:05.855Z",
-      "vendor": "Red Hat",
-      "product": "Red Hat Enterprise Linux 10",
-      "cvss": {
-        "version": "cvssV3_1",
-        "score": 5.3,
-        "severity": "MEDIUM",
-        "vector": "CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:N/I:L/A:H"
-      },
-      "cwe": [
-        "CWE-129"
-      ],
-      "ssvc": {
-        "exploitation": "poc",
-        "automatable": "no",
-        "technical_impact": "partial"
-      },
-      "description": "A flaw was found in QEMU's sPAPR watchdog implementation. The H_WATCHDOG hypercall accepts watchdogNumber 0, which causes an array index underflow when computing &spapr->wds[watchdogNumber - 1], resulting in out-of-bounds memory access.",
-      "epss": {
-        "epss": 0.00353,
-        "percentile": 0.30695
-      }
-    },
-    {
-      "cve_id": "CVE-2026-58582",
-      "state": "PUBLISHED",
-      "assigner": "redhat",
-      "date_published": "2026-12-16T18:38:15.900Z",
-      "vendor": "Red Hat",
-      "product": "Red Hat Enterprise Linux 10",
-      "cvss": {
-        "version": "cvssV3_1",
-        "score": 5.3,
-        "severity": "MEDIUM",
-        "vector": "CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:L/I:N/A:H"
-      },
-      "cwe": [
-        "CWE-125"
-      ],
-      "ssvc": {
-        "exploitation": "poc",
-        "automatable": "no",
-        "technical_impact": "partial"
-      },
-      "description": "A flaw was found in QEMU's uefi-vars device. The print_policy_entry() debug function uses an unbounded while loop to print a variable policy name, but policy names are explicitly allowed to be non-NUL-terminated. A registered policy with a non-NUL-terminated name causes a heap out-of-bounds read during subsequent variable operations.",
-      "epss": {
-        "epss": 0.00361,
-        "percentile": 0.31724
-      }
-    },
-    {
-      "cve_id": "CVE-2026-63321",
-      "state": "PUBLISHED",
-      "assigner": "redhat",
-      "date_published": "2026-12-16T18:38:35.733Z",
-      "vendor": "Red Hat",
-      "product": "Red Hat Enterprise Linux 10",
-      "cvss": {
-        "version": "cvssV3_1",
-        "score": 5.3,
-        "severity": "MEDIUM",
-        "vector": "CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:L/I:N/A:H"
-      },
-      "cwe": [
-        "CWE-125"
-      ],
-      "ssvc": {
-        "exploitation": "poc",
-        "automatable": "no",
-        "technical_impact": "partial"
-      },
-      "description": "A flaw was found in QEMU's virtio-net RSC receive path. The length check uses host_hdr_len but the subsequent Ethernet header dereference uses guest_hdr_len. When RSC is enabled with a network backend that supplies raw Ethernet frames, a short frame can pass the length check but cause an out-of-bounds read at the guest header offset.",
-      "epss": {
-        "epss": 0.00357,
-        "percentile": 0.31234
-      }
-    },
-    {
-      "cve_id": "CVE-2026-16271",
-      "state": "PUBLISHED",
-      "assigner": "redhat",
-      "date_published": "2026-12-16T18:36:44.519Z",
-      "vendor": "Red Hat",
-      "product": "Red Hat Enterprise Linux 10",
-      "cvss": {
-        "version": "cvssV3_1",
-        "score": 5.3,
-        "severity": "MEDIUM",
-        "vector": "CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:L/I:N/A:H"
-      },
-      "cwe": [
-        "CWE-125"
-      ],
-      "ssvc": {
-        "exploitation": "poc",
-        "automatable": "no",
-        "technical_impact": "partial"
-      },
-      "description": "A flaw was found in QEMU's QXL display device. The CREATE_PRIMARY surface creation path does not validate that the guest-controlled stride is at least width * bytes_per_pixel. A stride smaller than expected causes the display refresh to read past the allocated QXL RAM region.",
-      "epss": {
-        "epss": 0.00361,
-        "percentile": 0.31724
-      }
-    },
-    {
-      "cve_id": "CVE-2026-154430",
+      "cve_id": "CVE-2026-155144",
       "state": "PUBLISHED",
       "assigner": "VulnCheck",
-      "date_published": "2026-12-16T18:25:37.883Z",
-      "vendor": "reactiveui",
-      "product": "Refit",
+      "date_published": "2026-12-17T17:13:14.373Z",
+      "vendor": "SigNoz",
+      "product": "signoz",
       "cvss": {
         "version": "cvssV4_0",
-        "score": 6.9,
-        "severity": "MEDIUM",
-        "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:L/VI:L/VA:N/SC:N/SI:N/SA:N"
-      },
-      "cwe": [
-        "CWE-22"
-      ],
-      "ssvc": {
-        "exploitation": "poc",
-        "automatable": "yes",
-        "technical_impact": "partial"
-      },
-      "description": "Refit before 18.2.1 and Refit.Reflection 14.0.0-beta.1 before 18.2.1 contain a path traversal vulnerability because route parameter values escaped with Uri.EscapeDataString keep '.' and '..' dot segments. Attackers controlling route or catch-all {**path} parameter values can retarget requests to other paths on the same host, reaching unintended API endpoints with the client's credentials and heade",
-      "epss": {
-        "epss": 0.00709,
-        "percentile": 0.5522
-      }
-    },
-    {
-      "cve_id": "CVE-2026-154433",
-      "state": "PUBLISHED",
-      "assigner": "VulnCheck",
-      "date_published": "2026-12-16T18:25:34.255Z",
-      "vendor": "Pelski",
-      "product": "ytzero",
-      "cvss": {
-        "version": "cvssV4_0",
-        "score": 7.7,
+        "score": 8.4,
         "severity": "HIGH",
-        "vector": "CVSS:4.0/AV:N/AC:H/AT:P/PR:L/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N"
-      },
-      "cwe": [
-        "CWE-287"
-      ],
-      "ssvc": {
-        "exploitation": "poc",
-        "automatable": "no",
-        "technical_impact": "total"
-      },
-      "description": "YT Zero before 2026.12.9 contains an authentication bypass vulnerability in oidcCallback that allows identity provider users to sign into other profiles by matching only a configurable claim value. Attackers can set an unverified email or preferred_username on their own identity provider account to log in as the mapped profile, including the owner profile with full owner rights.",
-      "epss": {
-        "epss": 0.0058,
-        "percentile": 0.49268
-      }
-    },
-    {
-      "cve_id": "CVE-2026-154348",
-      "state": "PUBLISHED",
-      "assigner": "VulnCheck",
-      "date_published": "2026-12-16T18:04:11.923Z",
-      "vendor": "blueprintue",
-      "product": "blueprintue-self-hosted-edition",
-      "cvss": {
-        "version": "cvssV4_0",
-        "score": 5.3,
-        "severity": "MEDIUM",
-        "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:P/VC:L/VI:N/VA:N/SC:L/SI:N/SA:N"
-      },
-      "cwe": [
-        "CWE-74"
-      ],
-      "ssvc": {
-        "exploitation": "poc",
-        "automatable": "no",
-        "technical_impact": "partial"
-      },
-      "description": "blueprintUE Self-Hosted Edition 1.0.0 before 4.3.13 contains a stored CSS injection vulnerability in Pin.prototype.convertColorToRgbaCssFromValue() in render.js that copies LinearColor alpha values unvalidated into inline rgba() styles. Unauthenticated attackers can craft a blueprint Pin DefaultValue appending background-image:url() declarations, causing visitors' browsers to contact attacker serv",
-      "epss": {
-        "epss": 0.00783,
-        "percentile": 0.57815
-      }
-    },
-    {
-      "cve_id": "CVE-2026-154354",
-      "state": "PUBLISHED",
-      "assigner": "VulnCheck",
-      "date_published": "2026-12-16T18:04:05.106Z",
-      "vendor": "Russell Marks",
-      "product": "nomarch",
-      "cvss": {
-        "version": "cvssV4_0",
-        "score": 8.5,
-        "severity": "HIGH",
-        "vector": "CVSS:4.0/AV:L/AC:L/AT:N/PR:N/UI:P/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N"
-      },
-      "cwe": [
-        "CWE-787"
-      ],
-      "ssvc": {
-        "exploitation": "poc",
-        "automatable": "no",
-        "technical_impact": "total"
-      },
-      "description": "nomarch through 1.4 contains an out-of-bounds write vulnerability in readlzw.c that allows attackers to corrupt memory by supplying an unchecked maxstr value for method 127 archive members. Attackers can craft a .arc or .ark archive whose first compressed byte is 30 or more, overflowing the st_chr array when a user lists, tests, or extracts it, causing crashes or potential code execution.",
-      "epss": {
-        "epss": 0.00254,
-        "percentile": 0.17724
-      }
-    },
-    {
-      "cve_id": "CVE-2026-154372",
-      "state": "PUBLISHED",
-      "assigner": "VulnCheck",
-      "date_published": "2026-12-16T18:03:44.350Z",
-      "vendor": "signal18",
-      "product": "replication-manager",
-      "cvss": {
-        "version": "cvssV4_0",
-        "score": 5.1,
-        "severity": "MEDIUM",
-        "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:H/UI:N/VC:L/VI:L/VA:N/SC:L/SI:L/SA:N"
+        "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:H/VI:L/VA:N/SC:H/SI:L/SA:N"
       },
       "cwe": [
         "CWE-918"
@@ -2679,147 +2849,38 @@
         "automatable": "no",
         "technical_impact": "partial"
       },
-      "description": "Signal18 replication-manager before 4.0.1 contains a server-side request forgery vulnerability in the Slack and Mattermost alert webhook delivery path, which bypasses the isSSRFTarget and safeDialContext checks. Authenticated users with the cluster settings grant can set the webhook URL to loopback, private or cloud metadata addresses and read responses through the hook error path.",
+      "description": "SigNoz from 0.95.0 before 0.156.0 contains a server-side request forgery vulnerability that allows authenticated Editors to send backend HTTP requests to internal addresses via notification channel test endpoints. Attackers can target the unauthenticated internal ClickHouse HTTP interface with SQL in the query parameter to read and write telemetry data, bypassing role-based access control.",
       "epss": {
-        "epss": 0.00533,
-        "percentile": 0.4658
+        "epss": 0.00422,
+        "percentile": 0.38327
       }
     },
     {
-      "cve_id": "CVE-2026-123070",
-      "state": "PUBLISHED",
-      "assigner": "redhat",
-      "date_published": "2026-12-16T17:52:40.113Z",
-      "vendor": "Red Hat",
-      "product": "Red Hat Enterprise Linux 10",
-      "cvss": {
-        "version": "cvssV3_1",
-        "score": 5.3,
-        "severity": "MEDIUM",
-        "vector": "CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:L/I:N/A:H"
-      },
-      "cwe": [
-        "CWE-125"
-      ],
-      "ssvc": {
-        "exploitation": "poc",
-        "automatable": "no",
-        "technical_impact": "partial"
-      },
-      "description": "A flaw was found in QEMU's KVM Xen event channel emulation. xen_physdev_eoi_pirq() and xen_physdev_query_pirq() access the PIRQ bitmap and array using a guest-controlled PIRQ number without first checking that it is within the allocated bounds, resulting in a heap out-of-bounds read.",
-      "epss": {
-        "epss": 0.00357,
-        "percentile": 0.31197
-      }
-    },
-    {
-      "cve_id": "CVE-2026-154020",
-      "state": "PUBLISHED",
-      "assigner": "redhat",
-      "date_published": "2026-12-16T17:50:39.256Z",
-      "vendor": "Red Hat",
-      "product": "Red Hat Enterprise Linux 10",
-      "cvss": {
-        "version": "cvssV3_1",
-        "score": 5.5,
-        "severity": "MEDIUM",
-        "vector": "CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:N/I:N/A:H"
-      },
-      "cwe": [
-        "CWE-119"
-      ],
-      "ssvc": {
-        "exploitation": "poc",
-        "automatable": "no",
-        "technical_impact": "partial"
-      },
-      "description": "A flaw was found in the file-psd plugin in GIMP. When loading a crafted PSD, the quick-mask channel path can read and free an alpha channel name pointer outside the bounds of the alpha_names array. Opening such a file can crash the plug-in.",
-      "epss": {
-        "epss": 0.00416,
-        "percentile": 0.37724
-      }
-    },
-    {
-      "cve_id": "CVE-2026-154139",
+      "cve_id": "CVE-2026-154878",
       "state": "PUBLISHED",
       "assigner": "VulDB",
-      "date_published": "2026-12-16T17:45:18.968Z",
-      "vendor": "Tenda",
-      "product": "AC6",
+      "date_published": "2026-12-17T17:00:27.086Z",
+      "vendor": "Dennis Bush",
+      "product": "UFTP",
       "cvss": {
         "version": "cvssV4_0",
-        "score": 9.4,
-        "severity": "CRITICAL",
-        "vector": "CVSS:4.0/AV:A/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H/E:P"
+        "score": 8.7,
+        "severity": "HIGH",
+        "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N/E:P"
       },
       "cwe": [
-        "CWE-77",
-        "CWE-78"
+        "CWE-119",
+        "CWE-787"
       ],
       "ssvc": {
         "exploitation": "poc",
-        "automatable": "no",
-        "technical_impact": "total"
-      },
-      "description": "A vulnerability was identified in Tenda AC6 15.03.05.16. The impacted element is the function R7WebsSecurityHandler of the file /goform/ate of the component ATE Service. The manipulation leads to os command injection. The exploit is publicly available and might be used.",
-      "epss": {
-        "epss": 0.022,
-        "percentile": 0.83448
-      }
-    },
-    {
-      "cve_id": "CVE-2026-94464",
-      "state": "PUBLISHED",
-      "assigner": "GitHub_M",
-      "date_published": "2026-12-16T16:34:12.031Z",
-      "vendor": "ChurchCRM",
-      "product": "CRM",
-      "cvss": {
-        "version": "cvssV4_0",
-        "score": 5.3,
-        "severity": "MEDIUM",
-        "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:P/VC:N/VI:N/VA:N/SC:L/SI:L/SA:N"
-      },
-      "cwe": [
-        "CWE-79",
-        "CWE-80"
-      ],
-      "ssvc": {
-        "exploitation": "poc",
-        "automatable": "no",
+        "automatable": "yes",
         "technical_impact": "partial"
       },
-      "description": "ChurchCRM is an open-source church management system. Prior to version 7.4.3, ChurchCRM's Donated Item Editor places a stored item name into an HTML attribute without context-appropriate encoding. A finance-enabled user can save a name that runs script in another finance-enabled user's session when that user reopens the item for editing. Version 7.4.3 is listed as patched.",
+      "description": "A weakness has been identified in Dennis Bush UFTP up to 4.10.2/5.0.4. Affected by this issue is the function get_naks of the file client_transfer.c. Executing a manipulation of the argument section can lead to out-of-bounds write. The attack may be performed from remote. The exploit has been made available to the public and could be used for attacks. Upgrading to version 4.10.3 and 5.0.5 can reso",
       "epss": {
-        "epss": 0.00844,
-        "percentile": 0.59766
-      }
-    },
-    {
-      "cve_id": "CVE-2026-131524",
-      "state": "PUBLISHED",
-      "assigner": "cisco",
-      "date_published": "2026-12-16T16:22:30.168Z",
-      "vendor": "Cisco",
-      "product": "Cisco Secure Firewall Adaptive Security Appliance (ASA) Software",
-      "cvss": {
-        "version": "cvssV3_1",
-        "score": 10,
-        "severity": "CRITICAL",
-        "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:H"
-      },
-      "cwe": [
-        "CWE-122"
-      ],
-      "ssvc": {
-        "exploitation": "active",
-        "automatable": "yes",
-        "technical_impact": "total"
-      },
-      "description": "A vulnerability in the VPN web server of Cisco Secure Firewall Adaptive Security Appliance (ASA) Software and Cisco Secure Firewall Threat Defense (FTD) Software could allow an unauthenticated, remote attacker to execute arbitrary code on an affected device.\r\n\r\nThis vulnerability is due to improper handling of an internal buffer. An attacker could exploit this vulnerability by sending crafted HTTP",
-      "epss": {
-        "epss": 0.09441,
-        "percentile": 0.95638
+        "epss": 0.00928,
+        "percentile": 0.62309
       }
     }
   ],
