@@ -1,11 +1,11 @@
-# Reporte semanal de vulnerabilidades — 2026-12-12 a 2026-12-18
+# Reporte semanal de vulnerabilidades — 2026-12-13 a 2026-12-19
 
 ## Resumen
 
-- KEV agregadas: **27** (catálogo total: 1853; ransomware conocido: 0)
-- CVE nuevos publicados: **4582** (rechazados: 26; registros actualizados: 7921)
-- Por severidad CVSS: {'MEDIUM': 1907, 'LOW': 217, 'HIGH': 1612, 'CRITICAL': 450, 'SIN_CVSS': 396}  — con CVSS: 91.4%
-- SSVC (CISA ADP) explotación PoC/activa: 564; automatizable + impacto total: 185
+- KEV agregadas: **37** (catálogo total: 1861; ransomware conocido: 0)
+- CVE nuevos publicados: **4826** (rechazados: 27; registros actualizados: 8168)
+- Por severidad CVSS: {'MEDIUM': 2008, 'CRITICAL': 472, 'HIGH': 1740, 'LOW': 221, 'SIN_CVSS': 385}  — con CVSS: 92.0%
+- SSVC (CISA ADP) explotación PoC/activa: 570; automatizable + impacto total: 216
 - EPSS ≥ 10%: 0
 
 ## KEV agregadas en la semana
@@ -39,6 +39,16 @@
 | 2026-12-17 | CVE-2026-151754 | Barracuda Networks Email Security Gateway (ESG) | Barracuda Email Security Gateway OS Command Injection Vulnerability | 2026-12-20 | Unknown |
 | 2026-12-17 | CVE-2026-154269 | Drupal Core | Drupal Core Missing Authorization Vulnerability | 2026-12-20 | Unknown |
 | 2026-12-17 | CVE-2026-133146 | Ping Identity PingAM | Ping Identity PingAM Incomplete List of Disallowed Inputs Vulnerability | 2026-12-20 | Unknown |
+| 2026-12-18 | CVE-2026-152070 | Acronis Acronis Backup | Acronis Backup Improper Authorization Vulnerability | 2027-01-01 | Unknown |
+| 2026-12-18 | CVE-2026-152079 | Acronis Acronis Backup | Acronis Backup OS Command Injection Vulnerability | 2027-01-01 | Unknown |
+| 2026-12-18 | CVE-2026-146888 | Mitel MiCollab | Mitel MiCollab OS Command Injection Vulnerability | 2026-12-21 | Unknown |
+| 2026-12-18 | CVE-2026-146879 | Mitel MiCollab | Mitel MiCollab Use of Hard-coded Credentials Vulnerability | 2026-12-21 | Unknown |
+| 2026-12-18 | CVE-2026-146868 | Mitel MiCollab and MiVoice | Mitel MiCollab and MiVoice Unrestricted Upload of File with Dangerous Type Vulnerability | 2026-12-21 | Unknown |
+| 2026-12-18 | CVE-2026-146859 | Mitel MiCollab | Mitel MiCollab OS Command Injection Vulnerability | 2026-12-21 | Unknown |
+| 2026-12-18 | CVE-2026-146857 | Mitel MiCollab | Mitel MiCollab SQL Injection Vulnerability | 2026-12-21 | Unknown |
+| 2026-12-18 | CVE-2026-155117 | Mitel MiCollab | Mitel MiCollab Untrusted Search Path Vulnerability | 2026-12-21 | Unknown |
+| 2026-12-18 | CVE-2026-155111 | Mitel MiCollab | Mitel MiCollab Initialization of a Resource with an Insecure Default Vulnerability | 2026-12-21 | Unknown |
+| 2026-12-18 | CVE-2026-155112 | Mitel MiCollab | Mitel MiCollab OS Command Injection Vulnerability | 2026-12-21 | Unknown |
 
 ## CVE críticos (CVSS ≥ 9.0) publicados
 
@@ -46,15 +56,12 @@
 |---|---|---|---|---|---|
 | CVE-2025-33021 | 10 | Nokia | ZTS | CWE-20 | none |
 | CVE-2026-116373 | 10 | Apache Software Foundation | Apache SpamAssassin | CWE-770 | none |
-| CVE-2026-128897 | 10 | Secomea | GateManager | CWE-918 |  |
-| CVE-2026-128899 | 10 | Secomea | GateManager | CWE-73 |  |
+| CVE-2026-128897 | 10 | Secomea | GateManager | CWE-918 | none |
+| CVE-2026-128899 | 10 | Secomea | GateManager | CWE-73 | none |
 | CVE-2026-131524 | 10 | Cisco | Cisco Secure Firewall Adaptive Security  | CWE-122 | active |
 | CVE-2026-132058 | 10 | Perfex | Perfex CRM | CWE-502 | none |
 | CVE-2026-13403 | 10 | Trellix | Trellix HX Console | CWE-918 | none |
 | CVE-2026-149353 | 10 | secunet Security Networks AG | secunet konnektor PTV6 | CWE-1188,CWE-1392 | none |
-| CVE-2026-150421 | 10 | WAVLINK | WL-WN570HA1-B | CWE-287,CWE-306 | poc |
-| CVE-2026-150454 | 10 | NASA | Core Flight System | CWE-20 | poc |
-| CVE-2026-150458 | 10 | BlackVue | K970X Plus | CWE-119,CWE-121 | poc |
 | CVE-2026-150795 | 10 | TOTOLINK | A950RG | CWE-119,CWE-121 | poc |
 | CVE-2026-151104 | 10 | Fanvil | i16S | CWE-77,CWE-78 | poc |
 | CVE-2026-151105 | 10 | Fanvil | V64 | CWE-77,CWE-78 | poc |
@@ -76,14 +83,17 @@
 | CVE-2026-152164 | 10 | D-Link | AQUILA PRO AI M60 | CWE-77,CWE-78 | poc |
 | CVE-2026-152461 | 10 | HustleWP | Ultra Addons for Contact Form 7 Pro | CWE-434 |  |
 | CVE-2026-152979 | 10 | sooperset | mcp-atlassian | CWE-288 | poc |
-| CVE-2026-153349 | 10 | Tenda | AC6 | CWE-77,CWE-78 |  |
-| CVE-2026-153405 | 10 | Tenda | AC18 | CWE-77,CWE-78 |  |
+| CVE-2026-153349 | 10 | Tenda | AC6 | CWE-77,CWE-78 | poc |
+| CVE-2026-153405 | 10 | Tenda | AC18 | CWE-77,CWE-78 | poc |
 | CVE-2026-153406 | 10 | TOTOLINK | EX200 | CWE-266,CWE-284 | poc |
 | CVE-2026-154160 | 10 | D-Link | DIR-615 | CWE-119,CWE-120 | poc |
 | CVE-2026-154860 | 10 | BiJetSoft | BIOS Report | CWE-320,CWE-321 |  |
 | CVE-2026-155120 | 10 | Mitel | MiCollab | CWE-78 |  |
 | CVE-2026-155121 | 10 | Mitel | MiCollab | CWE-78 | none |
-| CVE-2026-155217 | 10 | Tenda | HG9 | CWE-77,CWE-78 |  |
+| CVE-2026-155217 | 10 | Tenda | HG9 | CWE-77,CWE-78 | poc |
+| CVE-2026-155294 | 10 | TOTOLINK | X6000R | CWE-287,CWE-288 | none |
+| CVE-2026-155295 | 10 | TOTOLINK | X6000R | CWE-287,CWE-306 |  |
+| CVE-2026-77126 | 10 | RTI | Connext Professional | CWE-134 | none |
 
 ## Top proveedores (CVE nuevos)
 
@@ -91,25 +101,25 @@
 - Linux: 312
 - Google: 256
 - Apache Software Foundation: 209
-- Red Hat: 180
-- Oracle Corporation: 156
-- IBM: 105
+- Red Hat: 177
+- Oracle Corporation: 161
+- IBM: 128
 - Symfony: 105
 - Wikimedia Foundation: 81
-- n/d: 61
+- n/d: 62
 
 ## Top CWE
 
-- CWE-79: 466
-- CWE-863: 253
-- CWE-862: 251
-- CWE-416: 214
-- CWE-787: 163
-- CWE-200: 139
-- CWE-284: 133
-- CWE-125: 129
-- CWE-306: 123
-- CWE-89: 110
+- CWE-79: 479
+- CWE-862: 270
+- CWE-863: 264
+- CWE-416: 217
+- CWE-200: 158
+- CWE-787: 156
+- CWE-284: 132
+- CWE-306: 125
+- CWE-125: 119
+- CWE-89: 108
 
 ## Estado de fuentes
 
@@ -118,17 +128,17 @@
   "kev": {
     "ok": true,
     "source": "https://raw.githubusercontent.com/cisagov/kev-data/main/known_exploited_vulnerabilities.json",
-    "catalogVersion": "2026.12.17"
+    "catalogVersion": "2026.12.18"
   },
   "cvelist": {
     "ok": true,
     "source": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/deltaLog.json",
-    "fetched": 4608,
+    "fetched": 4853,
     "errors": 0
   },
   "epss": {
     "ok": true,
-    "scored": 4328
+    "scored": 4645
   }
 }
 ```
