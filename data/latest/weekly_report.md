@@ -1,11 +1,11 @@
-# Reporte semanal de vulnerabilidades — 2026-12-13 a 2026-12-19
+# Reporte semanal de vulnerabilidades — 2026-12-14 a 2026-12-20
 
 ## Resumen
 
 - KEV agregadas: **37** (catálogo total: 1861; ransomware conocido: 0)
-- CVE nuevos publicados: **4826** (rechazados: 27; registros actualizados: 8168)
-- Por severidad CVSS: {'MEDIUM': 2008, 'CRITICAL': 472, 'HIGH': 1740, 'LOW': 221, 'SIN_CVSS': 385}  — con CVSS: 92.0%
-- SSVC (CISA ADP) explotación PoC/activa: 570; automatizable + impacto total: 216
+- CVE nuevos publicados: **4852** (rechazados: 31; registros actualizados: 8302)
+- Por severidad CVSS: {'CRITICAL': 487, 'MEDIUM': 1964, 'HIGH': 1724, 'SIN_CVSS': 446, 'LOW': 231}  — con CVSS: 90.8%
+- SSVC (CISA ADP) explotación PoC/activa: 493; automatizable + impacto total: 213
 - EPSS ≥ 10%: 0
 
 ## KEV agregadas en la semana
@@ -81,7 +81,7 @@
 | CVE-2026-152161 | 10 | Netis | NC63 | CWE-77,CWE-78 | poc |
 | CVE-2026-152163 | 10 | D-Link | DIR-629 | CWE-77,CWE-78 | poc |
 | CVE-2026-152164 | 10 | D-Link | AQUILA PRO AI M60 | CWE-77,CWE-78 | poc |
-| CVE-2026-152461 | 10 | HustleWP | Ultra Addons for Contact Form 7 Pro | CWE-434 |  |
+| CVE-2026-152461 | 10 | HustleWP | Ultra Addons for Contact Form 7 Pro | CWE-434 | none |
 | CVE-2026-152979 | 10 | sooperset | mcp-atlassian | CWE-288 | poc |
 | CVE-2026-153349 | 10 | Tenda | AC6 | CWE-77,CWE-78 | poc |
 | CVE-2026-153405 | 10 | Tenda | AC18 | CWE-77,CWE-78 | poc |
@@ -93,7 +93,7 @@
 | CVE-2026-155217 | 10 | Tenda | HG9 | CWE-77,CWE-78 | poc |
 | CVE-2026-155294 | 10 | TOTOLINK | X6000R | CWE-287,CWE-288 | none |
 | CVE-2026-155295 | 10 | TOTOLINK | X6000R | CWE-287,CWE-306 |  |
-| CVE-2026-77126 | 10 | RTI | Connext Professional | CWE-134 | none |
+| CVE-2026-155980 | 10 | TRENDnet | TEW-921DAP | CWE-77,CWE-78 |  |
 
 ## Top proveedores (CVE nuevos)
 
@@ -101,25 +101,25 @@
 - Linux: 312
 - Google: 256
 - Apache Software Foundation: 209
-- Red Hat: 177
+- Red Hat: 190
 - Oracle Corporation: 161
 - IBM: 128
 - Symfony: 105
 - Wikimedia Foundation: 81
-- n/d: 62
+- Unknown: 60
 
 ## Top CWE
 
-- CWE-79: 479
-- CWE-862: 270
+- CWE-79: 468
+- CWE-862: 268
 - CWE-863: 264
-- CWE-416: 217
-- CWE-200: 158
-- CWE-787: 156
-- CWE-284: 132
-- CWE-306: 125
-- CWE-125: 119
-- CWE-89: 108
+- CWE-416: 219
+- CWE-787: 159
+- CWE-200: 156
+- CWE-284: 133
+- CWE-306: 124
+- CWE-125: 117
+- CWE-639: 105
 
 ## Estado de fuentes
 
@@ -133,12 +133,12 @@
   "cvelist": {
     "ok": true,
     "source": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/deltaLog.json",
-    "fetched": 4853,
+    "fetched": 4883,
     "errors": 0
   },
   "epss": {
     "ok": true,
-    "scored": 4645
+    "scored": 4855
   }
 }
 ```
