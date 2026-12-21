@@ -1,11 +1,11 @@
-# Reporte semanal de vulnerabilidades — 2026-12-14 a 2026-12-20
+# Reporte semanal de vulnerabilidades — 2026-12-15 a 2026-12-21
 
 ## Resumen
 
 - KEV agregadas: **37** (catálogo total: 1861; ransomware conocido: 0)
-- CVE nuevos publicados: **4852** (rechazados: 31; registros actualizados: 8302)
-- Por severidad CVSS: {'CRITICAL': 487, 'MEDIUM': 1964, 'HIGH': 1724, 'SIN_CVSS': 446, 'LOW': 231}  — con CVSS: 90.8%
-- SSVC (CISA ADP) explotación PoC/activa: 493; automatizable + impacto total: 213
+- CVE nuevos publicados: **4741** (rechazados: 24; registros actualizados: 11293)
+- Por severidad CVSS: {'HIGH': 1694, 'MEDIUM': 1975, 'CRITICAL': 454, 'LOW': 268, 'SIN_CVSS': 350}  — con CVSS: 92.6%
+- SSVC (CISA ADP) explotación PoC/activa: 450; automatizable + impacto total: 181
 - EPSS ≥ 10%: 0
 
 ## KEV agregadas en la semana
@@ -55,20 +55,13 @@
 | CVE | Score | Proveedor | Producto | CWE | SSVC expl. |
 |---|---|---|---|---|---|
 | CVE-2025-33021 | 10 | Nokia | ZTS | CWE-20 | none |
+| CVE-2026-115258 | 10 | Unknown | Chat AI with Dispatcher | CWE-73 | none |
 | CVE-2026-116373 | 10 | Apache Software Foundation | Apache SpamAssassin | CWE-770 | none |
 | CVE-2026-128897 | 10 | Secomea | GateManager | CWE-918 | none |
 | CVE-2026-128899 | 10 | Secomea | GateManager | CWE-73 | none |
 | CVE-2026-131524 | 10 | Cisco | Cisco Secure Firewall Adaptive Security  | CWE-122 | active |
 | CVE-2026-132058 | 10 | Perfex | Perfex CRM | CWE-502 | none |
-| CVE-2026-13403 | 10 | Trellix | Trellix HX Console | CWE-918 | none |
 | CVE-2026-149353 | 10 | secunet Security Networks AG | secunet konnektor PTV6 | CWE-1188,CWE-1392 | none |
-| CVE-2026-150795 | 10 | TOTOLINK | A950RG | CWE-119,CWE-121 | poc |
-| CVE-2026-151104 | 10 | Fanvil | i16S | CWE-77,CWE-78 | poc |
-| CVE-2026-151105 | 10 | Fanvil | V64 | CWE-77,CWE-78 | poc |
-| CVE-2026-151106 | 10 | BlackVue | K970X Plus | CWE-119,CWE-121 | poc |
-| CVE-2026-151116 | 10 | TRENDnet | TEW-635BRM | CWE-119,CWE-787 | poc |
-| CVE-2026-151118 | 10 | TRENDnet | TEW-635BRM | CWE-77,CWE-78 | poc |
-| CVE-2026-151302 | 10 | Tenda | W18E | CWE-77,CWE-78 | poc |
 | CVE-2026-151568 | 10 | D-Link | DIR-505L | CWE-285,CWE-863 | poc |
 | CVE-2026-151571 | 10 | D-Link | DIR-651 | CWE-862,CWE-863 | poc |
 | CVE-2026-151621 | 10 | Belkin | F7D4301 | CWE-287,CWE-306 | poc |
@@ -93,33 +86,40 @@
 | CVE-2026-155217 | 10 | Tenda | HG9 | CWE-77,CWE-78 | poc |
 | CVE-2026-155294 | 10 | TOTOLINK | X6000R | CWE-287,CWE-288 | none |
 | CVE-2026-155295 | 10 | TOTOLINK | X6000R | CWE-287,CWE-306 |  |
-| CVE-2026-155980 | 10 | TRENDnet | TEW-921DAP | CWE-77,CWE-78 |  |
+| CVE-2026-155980 | 10 | TRENDnet | TEW-921DAP | CWE-77,CWE-78 | none |
+| CVE-2026-155981 | 10 | TRENDnet | TEW-921DAP | CWE-77,CWE-78 | none |
+| CVE-2026-155983 | 10 | TRENDnet | TEW-921DAP | CWE-287,CWE-306 | none |
+| CVE-2026-155984 | 10 | TRENDnet | TEW-921DAP | CWE-287,CWE-306 | none |
+| CVE-2026-155989 | 10 | Linksys | MR6350 | CWE-77,CWE-78 |  |
+| CVE-2026-155991 | 10 | Linksys | MR6350 | CWE-345,CWE-347 |  |
+| CVE-2026-156190 | 10 | Symetrix | Edge Audio DSP | CWE-77,CWE-78 | none |
+| CVE-2026-156191 | 10 | Symetrix | Edge Audio DSP | CWE-119,CWE-121 |  |
 
 ## Top proveedores (CVE nuevos)
 
-- Apple: 334
-- Linux: 312
-- Google: 256
-- Apache Software Foundation: 209
-- Red Hat: 190
+- Linux: 314
+- Google: 258
+- Apache Software Foundation: 214
+- Red Hat: 177
 - Oracle Corporation: 161
-- IBM: 128
+- IBM: 129
+- Unknown: 117
 - Symfony: 105
 - Wikimedia Foundation: 81
-- Unknown: 60
+- Tanium: 77
 
 ## Top CWE
 
-- CWE-79: 468
-- CWE-862: 268
-- CWE-863: 264
-- CWE-416: 219
-- CWE-787: 159
-- CWE-200: 156
-- CWE-284: 133
-- CWE-306: 124
-- CWE-125: 117
-- CWE-639: 105
+- CWE-79: 523
+- CWE-862: 301
+- CWE-863: 273
+- CWE-416: 201
+- CWE-200: 146
+- CWE-284: 130
+- CWE-306: 128
+- CWE-89: 118
+- CWE-78: 110
+- CWE-22: 110
 
 ## Estado de fuentes
 
@@ -133,12 +133,12 @@
   "cvelist": {
     "ok": true,
     "source": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/deltaLog.json",
-    "fetched": 4883,
+    "fetched": 4765,
     "errors": 0
   },
   "epss": {
     "ok": true,
-    "scored": 4855
+    "scored": 4412
   }
 }
 ```
