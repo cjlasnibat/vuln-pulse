@@ -1,19 +1,17 @@
-# Reporte semanal de vulnerabilidades — 2026-12-15 a 2026-12-21
+# Reporte semanal de vulnerabilidades — 2026-12-16 a 2026-12-22
 
 ## Resumen
 
-- KEV agregadas: **37** (catálogo total: 1861; ransomware conocido: 0)
-- CVE nuevos publicados: **4741** (rechazados: 24; registros actualizados: 11293)
-- Por severidad CVSS: {'HIGH': 1694, 'MEDIUM': 1975, 'CRITICAL': 454, 'LOW': 268, 'SIN_CVSS': 350}  — con CVSS: 92.6%
-- SSVC (CISA ADP) explotación PoC/activa: 450; automatizable + impacto total: 181
-- EPSS ≥ 10%: 0
+- KEV agregadas: **35** (catálogo total: 1861; ransomware conocido: 0)
+- CVE nuevos publicados: **4775** (rechazados: 24; registros actualizados: 7990)
+- Por severidad CVSS: {'HIGH': 1469, 'MEDIUM': 1854, 'CRITICAL': 399, 'SIN_CVSS': 815, 'LOW': 238}  — con CVSS: 82.9%
+- SSVC (CISA ADP) explotación PoC/activa: 521; automatizable + impacto total: 173
+- EPSS ≥ 10%: 1
 
 ## KEV agregadas en la semana
 
 | Fecha | CVE | Proveedor / Producto | Vulnerabilidad | Vence (FCEB) | Ransomware |
 |---|---|---|---|---|---|
-| 2026-12-15 | CVE-2026-142119 | ONLYOFFICE Workspace | ONLYOFFICE Workspace Insufficient Verification of Data Authenticity Vulnerability | 2026-12-18 | Unknown |
-| 2026-12-15 | CVE-2026-123903 | Broadcom VMware vCenter Server | Broadcom VMware vCenter Server Improper Authentication Vulnerability | 2026-12-18 | Unknown |
 | 2026-12-16 | CVE-2022-32793 | Apple Multiple Products | Apple Multiple Products Out-of-Bounds Write Vulnerability | 2026-12-19 | Unknown |
 | 2026-12-16 | CVE-2022-26771 | Apple Multiple Products | Apple Multiple Products Out-of-Bounds Write Vulnerability | 2026-12-19 | Unknown |
 | 2026-12-16 | CVE-2024-3157 | Google Chromium | Google Chromium Out-of-Bounds Write Vulnerability | 2026-12-30 | Unknown |
@@ -54,28 +52,13 @@
 
 | CVE | Score | Proveedor | Producto | CWE | SSVC expl. |
 |---|---|---|---|---|---|
-| CVE-2025-33021 | 10 | Nokia | ZTS | CWE-20 | none |
 | CVE-2026-115258 | 10 | Unknown | Chat AI with Dispatcher | CWE-73 | none |
 | CVE-2026-116373 | 10 | Apache Software Foundation | Apache SpamAssassin | CWE-770 | none |
 | CVE-2026-128897 | 10 | Secomea | GateManager | CWE-918 | none |
 | CVE-2026-128899 | 10 | Secomea | GateManager | CWE-73 | none |
 | CVE-2026-131524 | 10 | Cisco | Cisco Secure Firewall Adaptive Security  | CWE-122 | active |
 | CVE-2026-132058 | 10 | Perfex | Perfex CRM | CWE-502 | none |
-| CVE-2026-149353 | 10 | secunet Security Networks AG | secunet konnektor PTV6 | CWE-1188,CWE-1392 | none |
-| CVE-2026-151568 | 10 | D-Link | DIR-505L | CWE-285,CWE-863 | poc |
-| CVE-2026-151571 | 10 | D-Link | DIR-651 | CWE-862,CWE-863 | poc |
-| CVE-2026-151621 | 10 | Belkin | F7D4301 | CWE-287,CWE-306 | poc |
-| CVE-2026-151622 | 10 | Linksys | WRT54GL | CWE-287,CWE-306 | poc |
-| CVE-2026-151623 | 10 | Linksys | E2500 | CWE-287,CWE-306 |  |
-| CVE-2026-151937 | 10 | DrayTek | Vigor2962 | CWE-119,CWE-121 | poc |
-| CVE-2026-152158 | 10 | Netis | NC63 | CWE-287,CWE-306 | poc |
-| CVE-2026-152159 | 10 | Netis | NC63 | CWE-119,CWE-121 | poc |
-| CVE-2026-152160 | 10 | Netis | NC63 | CWE-77,CWE-78 | poc |
-| CVE-2026-152161 | 10 | Netis | NC63 | CWE-77,CWE-78 | poc |
-| CVE-2026-152163 | 10 | D-Link | DIR-629 | CWE-77,CWE-78 | poc |
-| CVE-2026-152164 | 10 | D-Link | AQUILA PRO AI M60 | CWE-77,CWE-78 | poc |
 | CVE-2026-152461 | 10 | HustleWP | Ultra Addons for Contact Form 7 Pro | CWE-434 | none |
-| CVE-2026-152979 | 10 | sooperset | mcp-atlassian | CWE-288 | poc |
 | CVE-2026-153349 | 10 | Tenda | AC6 | CWE-77,CWE-78 | poc |
 | CVE-2026-153405 | 10 | Tenda | AC18 | CWE-77,CWE-78 | poc |
 | CVE-2026-153406 | 10 | TOTOLINK | EX200 | CWE-266,CWE-284 | poc |
@@ -91,35 +74,50 @@
 | CVE-2026-155983 | 10 | TRENDnet | TEW-921DAP | CWE-287,CWE-306 | none |
 | CVE-2026-155984 | 10 | TRENDnet | TEW-921DAP | CWE-287,CWE-306 | none |
 | CVE-2026-155989 | 10 | Linksys | MR6350 | CWE-77,CWE-78 |  |
-| CVE-2026-155991 | 10 | Linksys | MR6350 | CWE-345,CWE-347 |  |
+| CVE-2026-155991 | 10 | Linksys | MR6350 | CWE-345,CWE-347 | poc |
 | CVE-2026-156190 | 10 | Symetrix | Edge Audio DSP | CWE-77,CWE-78 | none |
-| CVE-2026-156191 | 10 | Symetrix | Edge Audio DSP | CWE-119,CWE-121 |  |
+| CVE-2026-156191 | 10 | Symetrix | Edge Audio DSP | CWE-119,CWE-121 | poc |
+| CVE-2026-156192 | 10 | Symetrix | Edge Audio DSP | CWE-287 | none |
+| CVE-2026-156196 | 10 | TOTOLINK | A720R | CWE-287,CWE-306 | poc |
+| CVE-2026-156211 | 10 | TOTOLINK | X5000R | CWE-287 | poc |
+| CVE-2026-156212 | 10 | TOTOLINK | A7100RU | CWE-119,CWE-121 |  |
+| CVE-2026-156226 | 10 | Netis | NC63 | CWE-119,CWE-121 | poc |
+| CVE-2026-156245 | 10 | TRENDnet | TEW-921DAP | CWE-287,CWE-306 | poc |
+| CVE-2026-156256 | 10 | Linksys | Velop LN1100 | CWE-77,CWE-78 | poc |
+| CVE-2026-156281 | 10 | TOTOLINK | CA3000X-PoE | CWE-287 | poc |
+| CVE-2026-156354 | 10 | D-Link | DCS-933L | CWE-77,CWE-78 | poc |
+| CVE-2026-156587 | 10 | TRENDnet | TV-IP121W | CWE-259,CWE-798 |  |
+| CVE-2026-156588 | 10 | TRENDnet | TEW-751DR | CWE-77,CWE-78 | poc |
+| CVE-2026-156589 | 10 | TRENDnet | TV-IP751WIC | CWE-119,CWE-121 |  |
+| CVE-2026-156590 | 10 | D-Link | DIR-868L | CWE-77,CWE-78 | poc |
+| CVE-2026-156603 | 10 | TOTOLINK | X6000R | CWE-77,CWE-78 | poc |
+| CVE-2026-156605 | 10 | TOTOLINK | A3700R | CWE-912 | poc |
 
 ## Top proveedores (CVE nuevos)
 
-- Linux: 314
-- Google: 258
-- Apache Software Foundation: 214
-- Red Hat: 177
-- Oracle Corporation: 161
+- Linux: 862
+- Apache Software Foundation: 212
+- Red Hat: 143
 - IBM: 129
-- Unknown: 117
+- Unknown: 119
 - Symfony: 105
-- Wikimedia Foundation: 81
+- Wikimedia Foundation: 82
 - Tanium: 77
+- FFmpeg: 56
+- n/a: 50
 
 ## Top CWE
 
-- CWE-79: 523
-- CWE-862: 301
-- CWE-863: 273
-- CWE-416: 201
-- CWE-200: 146
-- CWE-284: 130
-- CWE-306: 128
-- CWE-89: 118
-- CWE-78: 110
-- CWE-22: 110
+- CWE-79: 464
+- CWE-862: 284
+- CWE-863: 229
+- CWE-200: 120
+- CWE-125: 117
+- CWE-89: 117
+- CWE-78: 115
+- CWE-787: 110
+- CWE-22: 103
+- CWE-639: 102
 
 ## Estado de fuentes
 
@@ -128,17 +126,17 @@
   "kev": {
     "ok": true,
     "source": "https://raw.githubusercontent.com/cisagov/kev-data/main/known_exploited_vulnerabilities.json",
-    "catalogVersion": "2026.12.18"
+    "catalogVersion": "2026.12.22"
   },
   "cvelist": {
     "ok": true,
     "source": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/deltaLog.json",
-    "fetched": 4765,
+    "fetched": 4799,
     "errors": 0
   },
   "epss": {
     "ok": true,
-    "scored": 4412
+    "scored": 3927
   }
 }
 ```
