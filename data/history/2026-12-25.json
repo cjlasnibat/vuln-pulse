@@ -1,0 +1,145 @@
+{
+ "date": "2026-12-25",
+ "window_7d": {
+  "start": "2026-12-19",
+  "end": "2026-12-25",
+  "utc_offset": -3
+ },
+ "sources_status": {
+  "kev": {
+   "ok": true,
+   "source": "https://raw.githubusercontent.com/cisagov/kev-data/main/known_exploited_vulnerabilities.json",
+   "catalogVersion": "2026.12.23"
+  },
+  "cvelist": {
+   "ok": true,
+   "source": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/deltaLog.json",
+   "fetched": 3720,
+   "errors": 0
+  },
+  "epss": {
+   "ok": true,
+   "scored": 3624
+  }
+ },
+ "kev": {
+  "catalog_version": "2026.12.23",
+  "catalog_total": 1867,
+  "added_7d": 6,
+  "added_7d_ids": [
+   "CVE-2026-138442",
+   "CVE-2026-145459",
+   "CVE-2026-156442",
+   "CVE-2026-156441",
+   "CVE-2026-125615",
+   "CVE-2026-144980"
+  ],
+  "ransomware_known_7d": 0,
+  "vendors_7d": {
+   "Quantum": 2,
+   "Six Apart": 2,
+   "ServiceNow": 1,
+   "Apple": 1
+  }
+ },
+ "cve_7d": {
+  "new": 3695,
+  "rejected": 25,
+  "updated": 6619,
+  "by_severity": {
+   "HIGH": 1085,
+   "MEDIUM": 1571,
+   "LOW": 143,
+   "CRITICAL": 277,
+   "SIN_CVSS": 619
+  },
+  "with_cvss_pct": 83.2,
+  "ssvc_poc_or_active": 502,
+  "ssvc_automatable_total_impact": 140,
+  "epss_ge_10pct": 0,
+  "top_vendors": [
+   [
+    "Linux",
+    554
+   ],
+   [
+    "Unknown",
+    147
+   ],
+   [
+    "Apache Software Foundation",
+    96
+   ],
+   [
+    "Red Hat",
+    78
+   ],
+   [
+    "Tanium",
+    77
+   ],
+   [
+    "Dell",
+    62
+   ],
+   [
+    "IBM",
+    57
+   ],
+   [
+    "nltk",
+    57
+   ],
+   [
+    "n/d",
+    55
+   ],
+   [
+    "Adobe",
+    53
+   ]
+  ],
+  "top_cwe": [
+   [
+    "CWE-79",
+    399
+   ],
+   [
+    "CWE-862",
+    237
+   ],
+   [
+    "CWE-863",
+    187
+   ],
+   [
+    "CWE-22",
+    111
+   ],
+   [
+    "CWE-639",
+    100
+   ],
+   [
+    "CWE-787",
+    91
+   ],
+   [
+    "CWE-89",
+    89
+   ],
+   [
+    "CWE-78",
+    88
+   ],
+   [
+    "CWE-125",
+    88
+   ],
+   [
+    "CWE-80",
+    83
+   ]
+  ]
+ }
+}
