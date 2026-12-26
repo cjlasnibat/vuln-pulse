@@ -1,10 +1,10 @@
 {
   "window": {
-    "start": "2026-12-19",
-    "end": "2026-12-25",
+    "start": "2026-12-20",
+    "end": "2026-12-26",
     "utc_offset": -3
   },
-  "generated_at": "2026-12-25T17:16:04.649794+00:00",
+  "generated_at": "2026-12-26T16:29:09.773729+00:00",
   "sources_status": {
     "kev": {
       "ok": true,
@@ -14,12 +14,12 @@
     "cvelist": {
       "ok": true,
       "source": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/deltaLog.json",
-      "fetched": 3720,
+      "fetched": 3574,
       "errors": 0
     },
     "epss": {
       "ok": true,
-      "scored": 3624
+      "scored": 3497
     }
   },
   "summary": {
@@ -32,20 +32,20 @@
       "ServiceNow": 1,
       "Apple": 1
     },
-    "cve_new": 3695,
-    "cve_rejected": 25,
-    "cve_updated": 6619,
+    "cve_new": 3553,
+    "cve_rejected": 21,
+    "cve_updated": 6737,
     "cve_by_severity": {
-      "HIGH": 1085,
-      "MEDIUM": 1571,
-      "LOW": 143,
-      "CRITICAL": 277,
-      "SIN_CVSS": 619
+      "MEDIUM": 1487,
+      "SIN_CVSS": 624,
+      "CRITICAL": 284,
+      "HIGH": 1034,
+      "LOW": 124
     },
-    "cve_with_cvss_pct": 83.2,
-    "ssvc_poc_or_active": 502,
-    "ssvc_automatable_total_impact": 140,
-    "epss_ge_10pct": 0,
+    "cve_with_cvss_pct": 82.4,
+    "ssvc_poc_or_active": 429,
+    "ssvc_automatable_total_impact": 135,
+    "epss_ge_10pct": 1,
     "top_vendors": [
       [
         "Linux",
@@ -60,16 +60,20 @@
         96
       ],
       [
-        "Red Hat",
-        78
-      ],
-      [
         "Tanium",
         77
       ],
       [
+        "Red Hat",
+        65
+      ],
+      [
         "Dell",
         62
+      ],
+      [
+        "n/d",
+        60
       ],
       [
         "IBM",
@@ -80,80 +84,76 @@
         57
       ],
       [
-        "n/d",
-        55
-      ],
-      [
         "Adobe",
         53
       ],
       [
-        "Samsung Mobile",
-        50
+        "n/a",
+        36
       ],
       [
         "open-webui",
         36
       ],
       [
-        "n/a",
-        35
-      ],
-      [
         "TOTOLINK",
         32
       ],
       [
-        "grokability",
-        32
+        "argoproj",
+        31
+      ],
+      [
+        "SQLite",
+        28
       ]
     ],
     "top_cwe": [
       [
         "CWE-79",
-        399
+        387
       ],
       [
         "CWE-862",
-        237
+        232
       ],
       [
         "CWE-863",
-        187
+        193
       ],
       [
         "CWE-22",
-        111
+        108
       ],
       [
         "CWE-639",
-        100
-      ],
-      [
-        "CWE-787",
-        91
-      ],
-      [
-        "CWE-89",
-        89
+        94
       ],
       [
         "CWE-78",
+        90
+      ],
+      [
+        "CWE-787",
         88
       ],
       [
         "CWE-125",
-        88
+        87
       ],
       [
-        "CWE-80",
-        83
+        "CWE-89",
+        86
+      ],
+      [
+        "CWE-306",
+        86
       ]
     ],
     "top_cna": [
       [
         "VulnCheck",
-        974
+        876
       ],
       [
         "Linux",
@@ -161,11 +161,11 @@
       ],
       [
         "VulDB",
-        358
+        355
       ],
       [
         "Patchstack",
-        305
+        315
       ],
       [
         "WPScan",
@@ -173,7 +173,7 @@
       ],
       [
         "GitHub_M",
-        114
+        120
       ],
       [
         "apache",
@@ -181,11 +181,11 @@
       ],
       [
         "Wordfence",
-        92
+        91
       ],
       [
-        "redhat",
-        79
+        "mitre",
+        80
       ],
       [
         "Tanium",
@@ -210,8 +210,8 @@
         "CWE-470"
       ],
       "epss": {
-        "epss": 0.03128,
-        "percentile": 0.88626
+        "epss": 0.03327,
+        "percentile": 0.89301
       }
     },
     {
@@ -231,7 +231,7 @@
       ],
       "epss": {
         "epss": 0.01835,
-        "percentile": 0.80217
+        "percentile": 0.80193
       }
     },
     {
@@ -251,7 +251,7 @@
       ],
       "epss": {
         "epss": 0.01143,
-        "percentile": 0.68546
+        "percentile": 0.68479
       }
     },
     {
@@ -271,7 +271,7 @@
       ],
       "epss": {
         "epss": 0.01624,
-        "percentile": 0.77597
+        "percentile": 0.7757
       }
     },
     {
@@ -291,7 +291,7 @@
       ],
       "epss": {
         "epss": 0.8246,
-        "percentile": 0.99676
+        "percentile": 0.99675
       }
     },
     {
@@ -311,7 +311,7 @@
       ],
       "epss": {
         "epss": 0.01298,
-        "percentile": 0.72121
+        "percentile": 0.72072
       }
     }
   ],
@@ -340,7 +340,7 @@
       "description": "Pheditor is a single-file editor and file manager written in PHP. In versions 2.0.1 and earlier, Pheditor's forced password-change flow checks whether the stored administrator password is still the default but does not verify the current password supplied by the requester. On an instance still using the default, an unauthenticated attacker can replace the administrator password and obtain an authe",
       "epss": {
         "epss": 0.00913,
-        "percentile": 0.6202
+        "percentile": 0.61904
       }
     },
     {
@@ -366,8 +366,8 @@
       },
       "description": "NPMplus is a fork of Nginx Proxy Manager with expanded features. In versions 2025-12-29-b1 up to but not including 2026-07-23-r1, inconsistent trailing slashes in the nginx alias for the local avatar cache allow an unauthenticated remote attacker to read files outside the cache but within its parent directory tree. These files can include JWT signing keys, the user database, and DNS provider crede",
       "epss": {
-        "epss": 0.01045,
-        "percentile": 0.66024
+        "epss": 0.01241,
+        "percentile": 0.70851
       }
     },
     {
@@ -394,7 +394,7 @@
       "description": "The Chat AI with Dispatcher WordPress plugin before 2.3 does not properly validate a user-supplied file path before deleting the referenced file, allowing unauthenticated users to delete arbitrary files on the server, which can lead to denial of service or, by removing core configuration files, a full site takeover. This requires the Chat AI with Dispatcher WordPress plugin before 2.3's public cha",
       "epss": {
         "epss": 0.00642,
-        "percentile": 0.52443
+        "percentile": 0.52204
       }
     },
     {
@@ -421,8 +421,8 @@
       },
       "description": "A vulnerability was determined in TRENDnet TEW-921DAP 2.13B02/2.18B03. Affected is the function handle_request of the file /www/json/ezmesh_connect.lua. This manipulation of the argument dpp_info causes os command injection. The attack is possible to be carried out remotely. The exploit has been publicly disclosed and may be utilized. The vendor was contacted early about this disclosure but did no",
       "epss": {
-        "epss": 0.0263,
-        "percentile": 0.86415
+        "epss": 0.12996,
+        "percentile": 0.9655
       }
     },
     {
@@ -449,8 +449,8 @@
       },
       "description": "A vulnerability was identified in TRENDnet TEW-921DAP up to 2.13B02. Affected by this vulnerability is the function download_pic of the file /www/json/get_func.lua. Such manipulation of the argument url leads to os command injection. The attack may be performed from remote. The exploit is publicly available and might be used. The vendor was contacted early about this disclosure but did not respond",
       "epss": {
-        "epss": 0.02828,
-        "percentile": 0.87425
+        "epss": 0.02919,
+        "percentile": 0.87816
       }
     },
     {
@@ -477,8 +477,8 @@
       },
       "description": "A weakness has been identified in TRENDnet TEW-921DAP up to 2.18B03. This affects the function cloud_user_list_add of the file /www/json/get_func.lua of the component JSON Dispatcher. Executing a manipulation of the argument captive_portal.config.cloud_user_list_add can lead to missing authentication. It is possible to launch the attack remotely. The exploit has been made available to the public a",
       "epss": {
-        "epss": 0.01156,
-        "percentile": 0.6889
+        "epss": 0.01363,
+        "percentile": 0.73403
       }
     },
     {
@@ -505,8 +505,8 @@
       },
       "description": "A security vulnerability has been detected in TRENDnet TEW-921DAP 2.18B03. This vulnerability affects unknown code of the file /www/cgi/ssi. The manipulation leads to missing authentication. The attack can be initiated remotely. The exploit has been disclosed publicly and may be used. The vendor was contacted early about this disclosure but did not respond in any way.",
       "epss": {
-        "epss": 0.00904,
-        "percentile": 0.6173
+        "epss": 0.01092,
+        "percentile": 0.6726
       }
     },
     {
@@ -533,8 +533,8 @@
       },
       "description": "A vulnerability was identified in Linksys MR6350 1.1.3.216612/1.1.3.216943. This impacts an unknown function of the file /usr/sbin/sct_server. The manipulation leads to os command injection. The attack is possible to be carried out remotely. The exploit is publicly available and might be used.",
       "epss": {
-        "epss": 0.02948,
-        "percentile": 0.87962
+        "epss": 0.03467,
+        "percentile": 0.89725
       }
     },
     {
@@ -562,7 +562,7 @@
       "description": "A weakness has been identified in Linksys MR6350 up to 1.1.3.216943. Affected by this vulnerability is the function verify_linksys_header of the file /usr/sbin/fwcc of the component Firmware Update. This manipulation causes improper verification of cryptographic signature. It is possible to initiate the attack remotely. The exploit has been made available to the public and could be used for attack",
       "epss": {
         "epss": 0.004,
-        "percentile": 0.3602
+        "percentile": 0.35795
       }
     },
     {
@@ -589,8 +589,8 @@
       },
       "description": "A vulnerability was determined in Symetrix Edge Audio DSP 1.26. This affects an unknown part of the component arc_mix_cgi. Executing a manipulation can lead to os command injection. The attack can be launched remotely. The vendor was contacted early about this disclosure but did not respond in any way.",
       "epss": {
-        "epss": 0.02854,
-        "percentile": 0.87551
+        "epss": 0.03357,
+        "percentile": 0.894
       }
     },
     {
@@ -618,7 +618,7 @@
       "description": "A vulnerability was identified in Symetrix Edge Audio DSP 1.26. This vulnerability affects the function IsUserAuthenticated of the component arc_mix_cgi. The manipulation of the argument Instance leads to stack-based buffer overflow. The attack may be initiated remotely. The exploit is publicly available and might be used. The vendor was contacted early about this disclosure but did not respond in",
       "epss": {
         "epss": 0.00742,
-        "percentile": 0.56559
+        "percentile": 0.5638
       }
     },
     {
@@ -644,8 +644,8 @@
       },
       "description": "A security flaw has been discovered in Symetrix Edge Audio DSP 1.26. This issue affects the function IsUserAuthenticated of the component arc_mix_cgi/arc_web_cgi/dialer_cgi. The manipulation results in improper authentication. The attack may be launched remotely. The vendor was contacted early about this disclosure but did not respond in any way.",
       "epss": {
-        "epss": 0.01241,
-        "percentile": 0.70919
+        "epss": 0.01315,
+        "percentile": 0.72406
       }
     },
     {
@@ -672,8 +672,8 @@
       },
       "description": "A security vulnerability has been detected in TOTOLINK A720R 4.1.5cu.532_B20210610. The affected element is the function UploadCustomModule of the file /cgi-bin/cstecgi.cgi. Such manipulation of the argument File leads to missing authentication. The attack can be executed remotely. The exploit has been disclosed publicly and may be used.",
       "epss": {
-        "epss": 0.00996,
-        "percentile": 0.64618
+        "epss": 0.01204,
+        "percentile": 0.69977
       }
     },
     {
@@ -699,8 +699,8 @@
       },
       "description": "A vulnerability has been found in TOTOLINK X5000R 9.1.0cu.2350_B20230313/9.1.0cu.2415_B20250515. Affected by this vulnerability is an unknown functionality of the file /cgi-bin/cstecgi.cgi. Such manipulation of the argument p leads to improper authentication. The attack may be performed from remote. The exploit has been disclosed to the public and may be used.",
       "epss": {
-        "epss": 0.01263,
-        "percentile": 0.71418
+        "epss": 0.01489,
+        "percentile": 0.75592
       }
     },
     {
@@ -727,8 +727,8 @@
       },
       "description": "A vulnerability was found in TOTOLINK A7100RU up to 7.4cu.2313_B20191024. Affected by this issue is the function setDiagnosisCfg of the file /cgi-bin/cstecgi.cgi. Performing a manipulation of the argument ip results in stack-based buffer overflow. It is possible to initiate the attack remotely. The exploit has been made public and could be used.",
       "epss": {
-        "epss": 0.00977,
-        "percentile": 0.6407
+        "epss": 0.0116,
+        "percentile": 0.68909
       }
     },
     {
@@ -755,8 +755,8 @@
       },
       "description": "A flaw has been found in Netis NC63 3.0.0.3327. The affected element is the function FUN_00402f84 of the file netis.cgi. This manipulation causes stack-based buffer overflow. Remote exploitation of the attack is possible. The exploit has been published and may be used.",
       "epss": {
-        "epss": 0.0091,
-        "percentile": 0.6192
+        "epss": 0.0108,
+        "percentile": 0.66949
       }
     },
     {
@@ -783,8 +783,8 @@
       },
       "description": "A flaw has been found in TRENDnet TEW-921DAP 2.13B02/2.18B03. This affects an unknown part of the file /www/cgi/ssi of the component Action Dispatcher. This manipulation causes missing authentication. The attack may be initiated remotely. The exploit has been published and may be used. The vendor was contacted early about this disclosure but did not respond in any way.",
       "epss": {
-        "epss": 0.0129,
-        "percentile": 0.71955
+        "epss": 0.0152,
+        "percentile": 0.76083
       }
     },
     {
@@ -812,7 +812,7 @@
       "description": "A vulnerability was detected in Linksys Velop LN1100 1.0.9.216616/1.0.1.213146/1.0.8.216033. Affected is the function sub_13778 of the file /usr/bin/btsetup of the component BLE btsetup Provisioning GATT Service. Performing a manipulation of the argument X-JNAP-Authorization results in os command injection. The attack can be initiated remotely. The exploit is now public and may be used. The vendor",
       "epss": {
         "epss": 0.03204,
-        "percentile": 0.88891
+        "percentile": 0.88878
       }
     },
     {
@@ -839,7 +839,7 @@
       "description": "A weakness has been identified in TOTOLINK CA3000X-PoE 9.4.0cu.905. This affects an unknown function of the file /usr/sbin/shttpd of the component shttpd Request Dispatcher. Executing a manipulation of the argument t/p can lead to improper authentication. The attack may be performed from remote. The exploit has been made available to the public and could be used for attacks.",
       "epss": {
         "epss": 0.01221,
-        "percentile": 0.70461
+        "percentile": 0.70402
       }
     },
     {
@@ -867,7 +867,7 @@
       "description": "A flaw has been found in D-Link DCS-933L 1.14.11. This affects the function landap_change_idpassword of the component lanconfig. This manipulation causes os command injection. The attack can be initiated remotely. The exploit has been published and may be used.",
       "epss": {
         "epss": 0.03138,
-        "percentile": 0.88665
+        "percentile": 0.88647
       }
     },
     {
@@ -894,8 +894,8 @@
       },
       "description": "A vulnerability was identified in TRENDnet TV-IP121W 1.1.1 Build 36. This impacts an unknown function. Such manipulation leads to hard-coded credentials. The attack may be performed from remote. The exploit is publicly available and might be used.",
       "epss": {
-        "epss": 0.00613,
-        "percentile": 0.51001
+        "epss": 0.00768,
+        "percentile": 0.5731
       }
     },
     {
@@ -923,7 +923,7 @@
       "description": "A security flaw has been discovered in TRENDnet TEW-751DR 1.03B03. Affected is the function genacgi_main of the file /htdocs/cgibin of the component UPnP Event Handler. Performing a manipulation of the argument service results in os command injection. It is possible to initiate the attack remotely. The exploit has been released to the public and may be used for attacks.",
       "epss": {
         "epss": 0.02535,
-        "percentile": 0.8587
+        "percentile": 0.85847
       }
     },
     {
@@ -950,8 +950,8 @@
       },
       "description": "A weakness has been identified in TRENDnet TV-IP751WIC 1.03.03. Affected by this vulnerability is the function landap_authentication of the file /bin/lanconfig. Executing a manipulation can lead to stack-based buffer overflow. It is possible to launch the attack remotely. The exploit has been made available to the public and could be used for attacks.",
       "epss": {
-        "epss": 0.01387,
-        "percentile": 0.739
+        "epss": 0.01589,
+        "percentile": 0.77087
       }
     },
     {
@@ -979,7 +979,7 @@
       "description": "A security vulnerability has been detected in D-Link DIR-868L 2.03B01/2.05B02. Affected by this issue is some unknown functionality of the file IPV4.DSLITE.php of the component DS-Lite DHCPv6 AFTR Configuration Scripts. The manipulation leads to os command injection. The attack can be initiated remotely. The exploit has been disclosed publicly and may be used.",
       "epss": {
         "epss": 0.03902,
-        "percentile": 0.90873
+        "percentile": 0.90854
       }
     },
     {
@@ -1007,7 +1007,7 @@
       "description": "A security vulnerability has been detected in TOTOLINK X6000R 9.4.0cu.1360_B20241207. Affected is an unknown function of the file /usr/sbin/cloudupdate_check. Such manipulation leads to os command injection. It is possible to launch the attack remotely. The exploit has been disclosed publicly and may be used.",
       "epss": {
         "epss": 0.03696,
-        "percentile": 0.90377
+        "percentile": 0.90358
       }
     },
     {
@@ -1034,7 +1034,7 @@
       "description": "A flaw has been found in TOTOLINK A3700R 9.1.2u.6322_20220609. Affected by this issue is some unknown functionality of the file /cgi-bin/cstecgi.cgi of the component Web Management Interface. Executing a manipulation can lead to backdoor. The attack can be launched remotely. The exploit has been published and may be used.",
       "epss": {
         "epss": 0.0086,
-        "percentile": 0.60444
+        "percentile": 0.60317
       }
     },
     {
@@ -1061,8 +1061,8 @@
       },
       "description": "A weakness has been identified in D-Link DIR-882 4.0.1. This vulnerability affects the function stun_udp_conn_req_handle of the file /sbin/tr069 of the component TR-069 CWMP Client. Executing a manipulation can lead to stack-based buffer overflow. The attack may be launched remotely. The exploit has been made available to the public and could be used for attacks.",
       "epss": {
-        "epss": 0.01473,
-        "percentile": 0.75372
+        "epss": 0.01685,
+        "percentile": 0.78367
       }
     },
     {
@@ -1089,8 +1089,8 @@
       },
       "description": "A weakness has been identified in GL.iNet GL-MT3000, GL-MT6000, GL-MG1300, GL-E5800, GL-BE3600, GL-BE9300, GL-BE14000, GL-BE6500, GL-MT3600BE, GL-MT5000, GL-BE10000, GL-AX1800, GL-SFT1200, GL-X3000, GL-XE3000, GL-AXT1800, GL-X2000, GL-MT2500, GL-MT2500A, GL-A1300, GL-X300B, GL-AR750, GL-AR300M, GL-AR300M16, GL-E750, GL-E750V2, GL-MT300N-V2, GL-XE300, GL-AR750S-EXT, GL-B1300, GL-MT1300, GL-X750, GL",
       "epss": {
-        "epss": 0.02971,
-        "percentile": 0.88043
+        "epss": 0.03494,
+        "percentile": 0.89794
       }
     },
     {
@@ -1118,7 +1118,7 @@
       "description": "A vulnerability was found in Edimax BR-6428nS 1.16. This impacts the function formUpload of the file /bin/webs of the component Web Server. The manipulation of the argument binary results in improper verification of cryptographic signature. The attack may be launched remotely. The exploit has been made public and could be used. The vendor was contacted early about this disclosure but did not respo",
       "epss": {
         "epss": 0.00439,
-        "percentile": 0.39721
+        "percentile": 0.39482
       }
     },
     {
@@ -1146,7 +1146,7 @@
       "description": "A vulnerability was determined in Edimax BR-6428NS 1.16. Affected is the function formUploadConfig of the file /bin/webs of the component Web Interface. This manipulation causes missing authentication. Remote exploitation of the attack is possible. The exploit has been publicly disclosed and may be utilized. The vendor was contacted early about this disclosure but did not respond in any way.",
       "epss": {
         "epss": 0.01225,
-        "percentile": 0.70568
+        "percentile": 0.7051
       }
     },
     {
@@ -1170,7 +1170,7 @@
       "description": "A vulnerability was identified in Four-Faith F-NR100 2.0. This issue affects some unknown processing. Such manipulation leads to hard-coded credentials. The attack can be executed remotely. The exploit is publicly available and might be used. The vendor was contacted early about this disclosure but did not respond in any way.",
       "epss": {
         "epss": 0.00711,
-        "percentile": 0.55387
+        "percentile": 0.55193
       }
     },
     {
@@ -1194,7 +1194,7 @@
       "description": "A weakness has been identified in TOTOLINK N350RT 9.3.5u.6466_B20250825/9.3.5u.6468_84ad6c0_B20250827. Impacted is an unknown function of the file cstecgi.cgi. Executing a manipulation of the argument topicurl can lead to missing authentication. It is possible to launch the attack remotely. The exploit has been made available to the public and could be used for attacks.",
       "epss": {
         "epss": 0.01518,
-        "percentile": 0.76087
+        "percentile": 0.76057
       }
     },
     {
@@ -1220,8 +1220,8 @@
       },
       "description": "A vulnerability was detected in Tenda FH1201 1.2.0.19(946). The impacted element is the function getwebuserpwd of the file /bin/httpd of the component Web Server. The manipulation of the argument mitPASSWORD results in improper authentication. The attack can be launched remotely. The exploit is now public and may be used.",
       "epss": {
-        "epss": 0.0187,
-        "percentile": 0.80614
+        "epss": 0.01932,
+        "percentile": 0.81241
       }
     },
     {
@@ -1249,7 +1249,7 @@
       "description": "A vulnerability has been found in D-Link DIR-823X 250416. This impacts an unknown function of the file /usr/sbin/goahead. Such manipulation of the argument sessionid leads to missing authentication. The attack may be launched remotely. The exploit has been disclosed to the public and may be used.",
       "epss": {
         "epss": 0.02438,
-        "percentile": 0.85261
+        "percentile": 0.85242
       }
     },
     {
@@ -1273,7 +1273,7 @@
       "description": "A vulnerability was found in Tenda AC8 02.03.01.90_multi. Affected is an unknown function of the file /goform/setWizard. Performing a manipulation of the argument wifiSSID/wifiPwd results in stack-based buffer overflow. Remote exploitation of the attack is possible. The exploit has been made public and could be used.",
       "epss": {
         "epss": 0.01124,
-        "percentile": 0.68115
+        "percentile": 0.68043
       }
     },
     {
@@ -1300,7 +1300,7 @@
       "description": "A command injection vulnerability, MTLVULN-1631, has been identified in the NuPoint Unified Messaging (NPM) component of Mitel MiCollab which, if successfully exploited, could allow an unauthenticated attacker to conduct a command injection attack due to insufficient parameter sanitization. A successful exploit of this vulnerability could allow an attacker to execute arbitrary commands within the ",
       "epss": {
         "epss": 0.05572,
-        "percentile": 0.93296
+        "percentile": 0.93287
       }
     },
     {
@@ -1327,7 +1327,7 @@
       "description": "A command injection vulnerability, MTLVULN-1666, has been identified in the Feedback Module of the MiCollab Client Service component of Mitel MiCollab and MiVoice Business Solution Virtual Instance (MiVB SVI) which, if successfully exploited, could allow an unauthenticated attacker to conduct a command injection attack due to insufficient parameter sanitization. A successful exploit of this vulner",
       "epss": {
         "epss": 0.0568,
-        "percentile": 0.93405
+        "percentile": 0.93395
       }
     },
     {
@@ -1354,7 +1354,7 @@
       "description": "A command injection vulnerability, MTLVULN-1667, has been identified in the MiCollab Client Service component of Mitel MiCollab and MiVoice Business Solution Virtual Instance (MiVB SVI) which, if successfully exploited, could allow an unauthenticated attacker to conduct a command injection attack due to improper certificate validation. A successful exploit of this vulnerability could allow an atta",
       "epss": {
         "epss": 0.03342,
-        "percentile": 0.89366
+        "percentile": 0.8935
       }
     },
     {
@@ -1377,7 +1377,7 @@
       "description": "facileManager before 6.0.11 contains a missing authentication vulnerability in the client-installer branch of admin-servers.php that allows unauthenticated attackers to retrieve stored ssh_* options. Attackers can request ssh=key_priv using the fixed default account key to obtain the SSH private key and gain root on managed servers as fm_user.",
       "epss": {
         "epss": 0.01035,
-        "percentile": 0.65735
+        "percentile": 0.65656
       }
     },
     {
@@ -1400,7 +1400,7 @@
       "description": "facileManager before 6.0.11 contains an sql injection vulnerability that allows unauthenticated attackers to inject SQL through POST parameter names in admin-servers.php client registration. Attackers can use the default account key with addserial and update_from_client to read password hashes and SSH private keys via buildconf.php and activate unapproved servers.",
       "epss": {
         "epss": 0.00838,
-        "percentile": 0.59747
+        "percentile": 0.59612
       }
     }
   ],
@@ -1429,7 +1429,7 @@
       "description": "A Cross-Site Scripting (XSS) vulnerability has been discovered in Redactror JS 4 and prior versions in the WYSIWYG editor library. The library fails to sanitize tags, attributes, and event handlers, which allows JavaScript execution within the editor.",
       "epss": {
         "epss": 0.00344,
-        "percentile": 0.29504
+        "percentile": 0.29216
       }
     },
     {
@@ -1456,7 +1456,7 @@
       "description": "A flaw was found in spice. A malicious guest using the QXL display path can submit a drawable with self_bitmap=1 and an out-of-bounds self_bitmap_area. The rectangle was never validated against the target surface, so the software canvas reads host-process heap memory outside the surface backing store when snapshotting the drawable. The captured bytes are composited into the guest-visible primary s",
       "epss": {
         "epss": 0.00258,
-        "percentile": 0.18142
+        "percentile": 0.17973
       }
     },
     {
@@ -1483,7 +1483,7 @@
       "description": "A vulnerability has been found in Xorux LPAR2RRD up to 8.07. This vulnerability affects unknown code of the file /lpar2rrd-cgi/upgrade.sh of the component Upgrade Handler. The manipulation of the argument upgfile leads to download of code without integrity check. The attack can be initiated remotely. The exploit has been disclosed to the public and may be used. Upgrading to version 8.08 is able to",
       "epss": {
         "epss": 0.00242,
-        "percentile": 0.1589
+        "percentile": 0.15729
       }
     },
     {
@@ -1509,8 +1509,8 @@
       },
       "description": "Tcpreplay is a suite of pcap tools for *NIX and Windows. In versions 4.5.4 and earlier, and version 4.6.0-beta1, Tcpreplay misjudges IPv6 header boundaries while locating the transport-layer header. Processing a capture containing malformed IPv6 packets can cause a heap out-of-bounds read and crash the program. The read occurs in get_layer4_v6 during parsing of captured traffic. Versions 4.5.5 and",
       "epss": {
-        "epss": 0.00502,
-        "percentile": 0.44504
+        "epss": 0.00495,
+        "percentile": 0.43777
       }
     },
     {
@@ -1538,7 +1538,7 @@
       "description": "A security vulnerability has been detected in Hippyll StaffManagementSystem up to e86f42664ccfff9bcc515503ae68de28d811b74f. Affected by this vulnerability is the function handlePrintStaffInfo of the file server/handleClient.c. Such manipulation of the argument staffname leads to authorization bypass. The attack may be performed from remote. The exploit has been disclosed publicly and may be used. ",
       "epss": {
         "epss": 0.00518,
-        "percentile": 0.45591
+        "percentile": 0.45351
       }
     },
     {
@@ -1565,7 +1565,7 @@
       "description": "Wiki.js 3.0.0 before 3.7.0 contains an incorrect authorization vulnerability in the GET /_api/sites/:siteId/watching route that checks read access only when a watch is created. Authenticated users who watched a page before losing read access, or before it returned to draft, can keep retrieving its current title, description, path, locale and update time.",
       "epss": {
         "epss": 0.00667,
-        "percentile": 0.53614
+        "percentile": 0.53401
       }
     },
     {
@@ -1592,7 +1592,7 @@
       "description": "PriceBuddy 1.0.50 before 1.1.2 contains a server-side request forgery vulnerability in POST /api/meta-extraction that allows authenticated token holders to reach internal hosts. Attackers can submit a public URL that redirects or DNS-rebinds to loopback, internal services, or cloud metadata, reading responses via caller-supplied regex, xpath, or json scrape strategies.",
       "epss": {
         "epss": 0.00855,
-        "percentile": 0.60309
+        "percentile": 0.60181
       }
     },
     {
@@ -1619,7 +1619,7 @@
       "description": "SolDevelo Worklogs 1.6.9-jira11 for Jira Data Center allows an authenticated user to request worklogs by issue ID through POST /rest/com.soldevelo.apps.worklogs/1.0/issue/worklogs without a per-issue Browse Projects authorization check. Worklogs from restricted projects may be returned, including comments and author information.",
       "epss": {
         "epss": 0.0087,
-        "percentile": 0.60754
+        "percentile": 0.60632
       }
     },
     {
@@ -1647,7 +1647,7 @@
       "description": "A vulnerability was determined in TOTOLINK A950RG 4.1.2cu.5268_B20221104. The impacted element is the function setWiFiWdsAddConfig of the file /lib/cste_modules/wireless.so. Executing a manipulation of the argument wdsList can lead to stack-based buffer overflow. The attack may be launched remotely. The exploit has been publicly disclosed and may be utilized.",
       "epss": {
         "epss": 0.01327,
-        "percentile": 0.72678
+        "percentile": 0.72634
       }
     },
     {
@@ -1674,7 +1674,7 @@
       "description": "agentmemory before 0.9.18 contains an origin validation error in the viewer server that allows remote attackers to reach the authenticated REST API proxy by never validating the Host header. Attackers can lure users to a malicious page and use DNS rebinding to point a hostname at 127.0.0.1, reading the full memory store or invoking write routes via proxyToRestApi().",
       "epss": {
         "epss": 0.00539,
-        "percentile": 0.46893
+        "percentile": 0.46637
       }
     },
     {
@@ -1701,7 +1701,7 @@
       "description": "HolyArrs before 1.3.20 contains an improper privilege management vulnerability that allows admin-scoped API key holders to create browser sign-in credentials through the password and two-factor setup routes. Attackers can set a first password on passwordless accounts or enroll their own two-factor secret to gain full browser sessions and lock out owners.",
       "epss": {
         "epss": 0.00721,
-        "percentile": 0.55791
+        "percentile": 0.55605
       }
     },
     {
@@ -1728,7 +1728,7 @@
       "description": "HolyArrs before 1.3.19 contains an improper case sensitivity handling vulnerability in originOf() and keyOrigin() same-server checks that lets attackers redirect stored secrets to look-alike hosts. Settings-permission users or crafted Sonarr, Radarr or Lidarr backups can use U+0130 hostnames that strings.ToLower folds to ASCII, receiving Plex tokens, API keys, qBittorrent passwords and notificatio",
       "epss": {
         "epss": 0.01082,
-        "percentile": 0.67094
+        "percentile": 0.67021
       }
     },
     {
@@ -1756,7 +1756,7 @@
       "description": "A vulnerability has been found in D-Link DIR-823X 250416. This impacts an unknown function of the file /usr/sbin/goahead. Such manipulation of the argument sessionid leads to missing authentication. The attack may be launched remotely. The exploit has been disclosed to the public and may be used.",
       "epss": {
         "epss": 0.02438,
-        "percentile": 0.85261
+        "percentile": 0.85242
       }
     },
     {
@@ -1785,7 +1785,7 @@
       "description": "Karakeep is a self-hostable bookmarking app. Before 0.35.0, avatar cleanup can pass an unvalidated image value stored during email signup to the local filesystem asset store. On installations with self-registration enabled, a low-privileged user can cause deletion outside the user’s asset directory, including other users’ files and the application’s SQLite database. S3-backed installations are not",
       "epss": {
         "epss": 0.00918,
-        "percentile": 0.62187
+        "percentile": 0.62071
       }
     },
     {
@@ -1812,7 +1812,7 @@
       "description": "Mealie is a self-hosted recipe manager and meal planner. Before 3.31.0, partial recipe updates resolve an ingredient’s referencedRecipe without checking group membership. An authenticated user with permission to edit a recipe can receive the contents of a private recipe from another group in the update response, including ingredients and instructions, even though direct access to that recipe is de",
       "epss": {
         "epss": 0.00638,
-        "percentile": 0.52264
+        "percentile": 0.52024
       }
     },
     {
@@ -1838,8 +1838,8 @@
       },
       "description": "A vulnerability was detected in Tenda FH1201 1.2.0.19(946). The impacted element is the function getwebuserpwd of the file /bin/httpd of the component Web Server. The manipulation of the argument mitPASSWORD results in improper authentication. The attack can be launched remotely. The exploit is now public and may be used.",
       "epss": {
-        "epss": 0.0187,
-        "percentile": 0.80614
+        "epss": 0.01932,
+        "percentile": 0.81241
       }
     },
     {
@@ -1866,7 +1866,7 @@
       "description": "Graphify before 0.9.70 contains a local file read vulnerability in _cpp_preprocess() that allows attackers to read victim files via crafted Fortran #include directives. Attackers can supply a repository with capital-F Fortran sources including absolute or ../ paths, inlining files like SSH keys into graph.json, reports, exports, and LLM context.",
       "epss": {
         "epss": 0.00285,
-        "percentile": 0.21995
+        "percentile": 0.21783
       }
     },
     {
@@ -1893,7 +1893,7 @@
       "description": "code-review-graph before 2.4.0 contains a path traversal vulnerability in get_review_context() that allows attackers to read arbitrary files by supplying traversal sequences or absolute paths in changed_files. Attackers can steer the MCP tool call through instructions planted in a reviewed repository to read SSH keys, tokens and configuration files returned in source_snippets.",
       "epss": {
         "epss": 0.00932,
-        "percentile": 0.62636
+        "percentile": 0.6253
       }
     },
     {
@@ -1919,8 +1919,8 @@
       },
       "description": "Osmocom libosmocore 1.13.0 through 1.14.2 contains a NULL pointer dereference vulnerability in iofd_handle_segmented_read() in src/core/osmo_io.c that passes a NULL message buffer to read callbacks. Remote unauthenticated attackers can crash osmo-bsc by sending a 3-octet IPA header declaring an oversized payload to its Abis/IP OML or RSL port.",
       "epss": {
-        "epss": 0.01639,
-        "percentile": 0.7783
+        "epss": 0.01619,
+        "percentile": 0.77495
       }
     },
     {
@@ -1946,8 +1946,8 @@
       },
       "description": "Poppler pdftohtml through 26.12.0 contains a cross-site scripting vulnerability in HtmlFontAccu::CSStyle() that writes unescaped PDF /BaseFont names into generated style elements. Attackers can craft a PDF whose font name uses #xx escapes to inject </style> and HTML markup, executing script in browsers viewing complex or single-page HTML output.",
       "epss": {
-        "epss": 0.00654,
-        "percentile": 0.53017
+        "epss": 0.00645,
+        "percentile": 0.52374
       }
     },
     {
@@ -1975,7 +1975,7 @@
       "description": "A security vulnerability has been detected in TOTOLINK N300RT V3.4.0-B20201026.2033/V3.4.0-B20250430.1049. The affected element is the function formSiteSurveyProfile of the component Boa Web Server. The manipulation of the argument ssid0 leads to os command injection. The attack can be initiated remotely. The exploit has been disclosed publicly and may be used.",
       "epss": {
         "epss": 0.02811,
-        "percentile": 0.87344
+        "percentile": 0.8732
       }
     },
     {
@@ -2002,7 +2002,7 @@
       "description": "Simple Machines Forum (SMF) 2.1.0 before 2.1.8 contains a server-side request forgery vulnerability in profileSaveAvatarData() that allows authenticated members to reach internal hosts via the userpicpersonal URL. Attackers holding the default profile_remote_avatar permission can make the server request loopback, private, or cloud metadata endpoints, probe internal services, and store image-typed ",
       "epss": {
         "epss": 0.00921,
-        "percentile": 0.62243
+        "percentile": 0.62127
       }
     },
     {
@@ -2029,7 +2029,7 @@
       "description": "Blackboard LMS from commit 97596fe through commit 9fe7d64 contains a missing authorization vulnerability in MaterialsController#index that allows authenticated users to view course materials. Attackers can request the materials listing for any course ID, bypassing policy, tenant and enrollment checks, to obtain ActiveStorage download links to other partners' files.",
       "epss": {
         "epss": 0.00765,
-        "percentile": 0.57376
+        "percentile": 0.57211
       }
     },
     {
@@ -2056,8 +2056,8 @@
       },
       "description": "A security flaw has been discovered in TOTOLINK N350RT 9.3.5u.6466_B20250825. This issue affects the function getNtpCfg of the file /cgi-bin/cstecgi.cgi of the component NTP Configuration. Performing a manipulation of the argument server results in out-of-bounds write. It is possible to initiate the attack remotely. The exploit has been released to the public and may be used for attacks.",
       "epss": {
-        "epss": 0.00841,
-        "percentile": 0.59852
+        "epss": 0.00924,
+        "percentile": 0.62214
       }
     },
     {
@@ -2084,7 +2084,7 @@
       "description": "A Regular Expression Denial of Service (ReDoS) vulnerability exists in nltk/nltk version 3.9.4, specifically in the ReviewsCorpusReader module. The vulnerability arises from an unbounded feature-label sub-pattern in the FEATURES regex, which backtracks quadratically on a long bracket-less line. This allows an attacker to craft a single malicious line in a reviews corpus that causes the reviews(), ",
       "epss": {
         "epss": 0.00422,
-        "percentile": 0.38238
+        "percentile": 0.37998
       }
     },
     {
@@ -2111,7 +2111,7 @@
       "description": "A vulnerability in NKJPCorpusReader in nltk/nltk version 3.9.4 allows for path traversal and symlink following, enabling out-of-sandbox arbitrary file reads. The issue arises because caller-supplied fileids or root values are concatenated and opened with the built-in open() function without containment checks. This bypasses the nltk.pathsec sandbox, even when ENFORCE=True is set. Attackers can exp",
       "epss": {
         "epss": 0.0024,
-        "percentile": 0.15736
+        "percentile": 0.15575
       }
     },
     {
@@ -2138,7 +2138,7 @@
       "description": "A vulnerability in nltk version 3.9.4 allows for path traversal in the FramenetCorpusReader.frame() method. The caller-supplied frame name is interpolated into a file path that is read using the built-in open() function, bypassing the nltk.pathsec sandbox, even when ENFORCE=True is set. This allows an attacker to read arbitrary XML files outside the intended corpus root, with their parsed content ",
       "epss": {
         "epss": 0.00293,
-        "percentile": 0.2302
+        "percentile": 0.22816
       }
     },
     {
@@ -2165,7 +2165,7 @@
       "description": "A vulnerability in nltk version 3.9.4 allows a DNS rebinding attack to bypass the SSRF filter in `nltk.pathsec.urlopen`, which is used by `nltk.download` and `nltk.data.load`. The SSRF filter, even in strict ENFORCE mode, fails to prevent this bypass due to independent hostname resolution during validation and connection phases. An attacker controlling DNS for a hostname can return a public IP dur",
       "epss": {
         "epss": 0.00416,
-        "percentile": 0.37648
+        "percentile": 0.37408
       }
     },
     {
@@ -2192,7 +2192,7 @@
       "description": "In huggingface/transformers versions prior to 5.12.0, a vulnerability in the `generate()` function allows arbitrary code execution when the `custom_generate` parameter is set to a local directory. The function imports and executes the `custom_generate/generate.py` file from the specified directory without requiring the `trust_remote_code` flag to be set to `True`. This bypasses the documented secu",
       "epss": {
         "epss": 0.00511,
-        "percentile": 0.45096
+        "percentile": 0.44882
       }
     },
     {
@@ -2218,8 +2218,8 @@
       },
       "description": "A Regular Expression Denial of Service (ReDoS) vulnerability exists in the TextTilingTokenizer component of nltk version 3.10.0. The tokenize() method of TextTilingTokenizer uses a paragraph-break regex to identify paragraph breaks in input text. When processing input containing a long run of horizontal whitespace without a blank line, the regex's finditer function exhibits quadratic backtracking ",
       "epss": {
-        "epss": 0.00931,
-        "percentile": 0.62562
+        "epss": 0.00932,
+        "percentile": 0.62516
       }
     },
     {
@@ -2246,7 +2246,7 @@
       "description": "NLTK version 3.10.0 is vulnerable to a denial of service (DoS) attack due to improper handling of highly compressed data. The library does not enforce limits on uncompressed size or compression ratio when reading or extracting zip members. This allows a small, maliciously crafted archive to expand to arbitrary memory or disk usage. Memory exhaustion can occur when the zip path pointer's open() met",
       "epss": {
         "epss": 0.00223,
-        "percentile": 0.13263
+        "percentile": 0.13101
       }
     },
     {
@@ -2273,7 +2273,7 @@
       "description": "A Regular Expression Denial of Service (ReDoS) vulnerability exists in NLTK version 3.10.0 within the SensevalCorpusReader._fixXML function. The vulnerability arises from a quadratic regular expression substitution in the _fixXML() helper function, which is used to normalize Senseval's pseudo-XML before parsing. This substitution can lead to excessive CPU consumption when processing specially craf",
       "epss": {
         "epss": 0.00385,
-        "percentile": 0.34375
+        "percentile": 0.34163
       }
     },
     {
@@ -2300,7 +2300,7 @@
       "description": "NLTK version 3.10.0 is vulnerable to a denial of service (DoS) attack due to XML entity expansion in its corpus readers. The vulnerability arises from the use of the standard library xml.etree.ElementTree for parsing untrusted corpus XML files, which allows internal entity expansion. This can lead to a Billion-Laughs attack, causing memory exhaustion. Affected methods include `xml()`, `words()`, a",
       "epss": {
         "epss": 0.00269,
-        "percentile": 0.19737
+        "percentile": 0.19598
       }
     },
     {
@@ -2326,8 +2326,8 @@
       },
       "description": "A vulnerability in NLTK version 3.10.0 allows for remote code execution due to the way the MaltParser component handles the current working directory search path. Specifically, the application collects all JAR files in the current working directory and adds them to the Java classpath before executing the MaltParser main class. An attacker with the ability to write to the application's current work",
       "epss": {
-        "epss": 0.00503,
-        "percentile": 0.44611
+        "epss": 0.00504,
+        "percentile": 0.44397
       }
     },
     {
@@ -2353,8 +2353,8 @@
       },
       "description": "NLTK version 3.10.0 is vulnerable to a denial of service (DoS) attack due to uncontrolled recursion in its recursive-descent parsers and tree traversals. The vulnerability allows attacker-supplied input to cause unbounded recursion, leading to an uncaught RecursionError that crashes the application. Affected components include the logic parser, feature-structure reader, feature-grammar reader, dep",
       "epss": {
-        "epss": 0.00575,
-        "percentile": 0.49007
+        "epss": 0.00576,
+        "percentile": 0.48779
       }
     },
     {
@@ -2380,8 +2380,8 @@
       },
       "description": "NLTK version 3.10.0-rc1 contains a vulnerability in its downloader module where a lexical containment check fails to resolve symbolic links. This allows an attacker to create a symlink within the download directory that points outside of it, enabling arbitrary file writes with attacker-controlled content. The vulnerability can lead to remote code execution by writing malicious content to sensitive",
       "epss": {
-        "epss": 0.01178,
-        "percentile": 0.69456
+        "epss": 0.01179,
+        "percentile": 0.69419
       }
     },
     {
@@ -2407,8 +2407,8 @@
       },
       "description": "NLTK version 3.10.0-rc1 contains a vulnerability in the ReppTokenizer module where an untrusted search path is used to execute an external REPP binary. The program path is constructed by joining a chosen directory and a fixed subpath, which includes a separator. This causes the subprocess call to execute the binary relative to the current working directory instead of searching the PATH. An attacke",
       "epss": {
-        "epss": 0.00345,
-        "percentile": 0.29676
+        "epss": 0.00357,
+        "percentile": 0.30852
       }
     },
     {
@@ -2434,8 +2434,8 @@
       },
       "description": "A vulnerability in NLTK version 3.10.0-rc1 allows for arbitrary code execution due to an untrusted search path in the Weka classifier module. The module prioritizes the current working directory when searching for the weka.jar file, allowing an attacker to place a malicious weka.jar in the working directory. This malicious file is executed by the Java Virtual Machine (JVM) when the Weka classifier",
       "epss": {
-        "epss": 0.00242,
-        "percentile": 0.15975
+        "epss": 0.00251,
+        "percentile": 0.16962
       }
     },
     {
@@ -2461,8 +2461,8 @@
       },
       "description": "A vulnerability in the NLTK library, version 3.10.0-rc1, allows for arbitrary native code execution due to an untrusted search path issue in the Senna pipeline. The pipeline constructs the path to the external Senna executable by combining a caller-supplied directory with a fixed platform-specific binary name and executes it using a subprocess call. If the caller-supplied directory is a relative p",
       "epss": {
-        "epss": 0.00345,
-        "percentile": 0.29676
+        "epss": 0.00357,
+        "percentile": 0.30851
       }
     },
     {
@@ -2488,10 +2488,39 @@
       },
       "description": "A vulnerability in NLTK version 3.10.0-rc1 allows arbitrary native code execution when the Boxer module is configured with a relative bin_dir. Boxer locates its external candc and boxer executables from the caller-supplied bin_dir constructor argument and executes them using a subprocess call. If bin_dir is a relative path, the resulting program path contains a path separator, leading to the execu",
       "epss": {
-        "epss": 0.00366,
-        "percentile": 0.32207
+        "epss": 0.00379,
+        "percentile": 0.33453
       }
     }
   ],
-  "high_epss": []
+  "high_epss": [
+    {
+      "cve_id": "CVE-2026-155980",
+      "state": "PUBLISHED",
+      "assigner": "VulDB",
+      "date_published": "2026-12-20T06:45:08.094Z",
+      "vendor": "TRENDnet",
+      "product": "TEW-921DAP",
+      "cvss": {
+        "version": "cvssV4_0",
+        "score": 10,
+        "severity": "CRITICAL",
+        "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H/E:P"
+      },
+      "cwe": [
+        "CWE-77",
+        "CWE-78"
+      ],
+      "ssvc": {
+        "exploitation": "none",
+        "automatable": "yes",
+        "technical_impact": "total"
+      },
+      "description": "A vulnerability was determined in TRENDnet TEW-921DAP 2.13B02/2.18B03. Affected is the function handle_request of the file /www/json/ezmesh_connect.lua. This manipulation of the argument dpp_info causes os command injection. The attack is possible to be carried out remotely. The exploit has been publicly disclosed and may be utilized. The vendor was contacted early about this disclosure but did no",
+      "epss": {
+        "epss": 0.12996,
+        "percentile": 0.9655
+      }
+    }
+  ]
 }
